@@ -1,0 +1,20 @@
+export const THEME = {
+  bgMidnight: "#090F24",
+  bgCard: "rgba(9, 15, 36, 0.84)",
+  emerald: "#10B981",
+  emeraldBright: "#34D399",
+  gold: "#F59E0B",
+  goldBright: "#FDE047",
+  crimson: "#EF4444",
+  crimsonSoft: "#F87171",
+  cream: "#F8FAFC",
+  slate: "#94A3B8",
+  suitDark: "#111C3A",
+  suitMid: "#1E2D56",
+  suitLight: "#2A3E72",
+  skinBase: "#F4C29F",
+  skinShadow: "#DF9F77",
+  hairDark: "#0F172A",
+  fontFamily:
+    "'Inter', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif",
+} as const;

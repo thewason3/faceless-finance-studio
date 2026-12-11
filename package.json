@@ -1,0 +1,25 @@
+{
+  "name": "faceless-finance-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hybrid Pro Flat 2D Faceless Video Studio (16:9 + 9:16) for finance, betting math, and money storytelling in Remotion.",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "sfx": "python3 scripts/generate-sfx.py",
+    "render:16x9": "remotion render src/index.ts Pilot16x9 out/pilot_16x9.mp4 --codec=h264 --browser-executable=/usr/bin/google-chrome",
+    "render:9x16": "remotion render src/index.ts Pilot9x16 out/pilot_9x16.mp4 --codec=h264 --browser-executable=/usr/bin/google-chrome",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.242",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "^4.0.242"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.12",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
