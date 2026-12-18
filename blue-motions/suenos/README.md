@@ -1,31 +1,47 @@
-# En mi mundo · El cachorro del refugio
+# En mi mundo · El sueño del cachorro
 
-Preproducción de una serie independiente de Mundos imposibles. [Guion de una voz para ElevenLabs](voz.txt). Mantener la sorpresa en «¡La mía!» y dejar una pausa antes de la última frase. Duración orientativa de un minuto, pendiente de la grabación.
+[Video vertical](../../videos/El_sueno_del_cachorro.mp4) · [Portada](portada.png) · [36 planos](planos.jpg) · [Narración](voz.mp3) · [Texto grabado](voz.txt) · [Subtítulos](guion.srt)
 
-## Regla y explicación
+## Publicación
 
-La fantasía convierte el olvido en algo visible. El recuerdo de un sueño puede ser frágil y difícil de recuperar al cambiar la atención al despertar. Hay varios mecanismos posibles. No atribuirlo a un borrado deliberado ni a un único proceso. El dibujo y el sueño del cachorro pertenecen a la ficción.
+**Título recomendado** — Apareció un cachorro en mi cama… ¿por qué desaparezco yo? 🐶
 
-## Puesta en escena
+**Alternativas**
 
-1. Una ballena de papel nada entre casas de playa. Un vecino mira el móvil y la ballena se deshace en confeti. Una pieza blanca se convierte en la oreja del cachorro.
-2. Dormitorio bajo un tejado de madera, luz de mañana y sábanas color menta. El cachorro estornuda. Al fondo asoma la esquina de un papel con marcas de dientes.
-3. Durante la explicación, el espejo del baño contiene un viaje en barco de papel. Cuando el niño se lava la cara, el barco pierde sus pliegues y el agua se lleva el dibujo. Volvemos a la hoja del escritorio.
-4. La punta del lápiz traza una mancha. El cachorro sigue perfectamente sólido. Al levantar la cámara, el lápiz flota entre los dedos que se están borrando. Cortar la música en «¡La mía!».
-5. Seguimiento a ras del suelo por un paseo costero de toldos coral y cometas de papel. Se pierden las huellas del niño en la arena húmeda. El perro atraviesa una puerta azul.
-6. Refugio. Un dibujo arrugado muestra al niño de gorra roja lanzando una pelota. Una huella de pata hace de firma. Tras la última frase, el cachorro apoya la pata sobre la mano transparente y los dedos recuperan el color. Sin diálogo adicional.
+- En mi mundo, todo lo que sueñas aparece al despertar
+- Intenté salvar a este perrito y empecé a desaparecer
 
-## Publicación propuesta
+**Descripción** — Si olvidas un sueño, lo que apareció al despertar se esfuma. Esta mañana encontré un cachorro en mi almohada. Solo había un problema… no recuerdo haber soñado con él.
 
-**En mi mundo, si olvidas un sueño… desaparece 🐾**
+**Etiquetas temáticas** — #Shorts #Animacion3D #Perritos #Sueños #BlueMotions
 
-- Desperté con un cachorro y empecé a desaparecer
-- Tenía que recordar mi sueño antes de que fuera tarde
+Google Trends devolvió un error 403. Las etiquetas se eligieron por su relación con la historia. Su popularidad actual queda sin verificar.
 
-Descripción — Al despertar, un niño intenta salvar a un cachorro escribiendo todo lo que recuerda. ¿Por qué un sueño tan claro puede desvanecerse en minutos?
+**Comentario fijado** — ¿En qué momento te diste cuenta de quién estaba soñando? 👀
 
-Portada — Un lápiz suspendido en una mano transparente frente a un cachorro con una mancha en el ojo. Reservar el dibujo para el final.
+## Dirección y montaje
 
-Comentario fijado — ¿Qué detalle de un sueño todavía recuerdas después de años?
+| Tiempo | Decisión |
+| --- | --- |
+| 0–19 s | Abrir con el cachorro en primer plano. El auto que se esfuma y el vecino que camina explican la regla con un chiste visual. |
+| 19–32 s | El dormitorio menta, las miradas y la carrera del niño llevan al cuaderno. |
+| 32–41 s | El velero coral se desarma cuando aparece el teléfono. Una distracción al despertar puede dificultar recordar un sueño. El velero es una metáfora y las desapariciones son ficción. |
+| 41–48 s | Plano cenital con cinco dedos modelados, texto arriba y partículas de bordes definidos. La música se interrumpe y el lápiz cae. |
+| 48–59 s | El cachorro se mantiene visible mientras el niño se desvanece. La misma partitura vuelve más lenta. |
+| 59–69 s | El perro despierta en el refugio. Se abren las puertas y vuelve la luz cálida. Tras la última palabra grabada, «familia», la pregunta sobre la adopción aparece solo en pantalla. |
 
-Etiquetas sugeridas por tema, pendientes de verificación antes de publicar — #Sueños #Animacion3D #Shorts #BlueMotions
+El dormitorio, el pueblo, la escuela, el mar y el refugio se construyeron para esta historia. Frente a la cancha espacial, la ciudad helada y el desfiladero del reloj, el giro depende de un gesto pequeño en un cuaderno. El protagonista conserva la gorra roja y la camiseta amarilla. La portada es una ilustración promocional generada con ImageGen.
+
+## Reproducción
+
+Preparar las [dependencias del estudio](../README.md) y ejecutar desde blue-motions con el entorno activo.
+
+```bash
+bash producir.sh suenos check
+bash producir.sh suenos
+python subtitulos.py
+```
+
+[film.py](film.py) usa Python, ModernGL, GLSL y Pillow para generar los modelos, las cámaras y los subtítulos. Se eliminó el barrido global en este episodio. Revisar de 43 a 48 s cuadro a cuadro, incluida la separación entre dedos y lápiz.
+
+[score.py](score.py) mezcla la narración de Mario aportada por el creador con arpegios, cuerdas, pulsos y efectos sintetizados con NumPy y SciPy. FFmpeg genera salida/suenos/suenos.mp4 en H.264 y AAC estéreo a 30 fps, 1080 × 1920. El guion anterior se conserva en [borrador.md](borrador.md).
