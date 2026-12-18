@@ -2,15 +2,16 @@
 
 ![Portada del canal](marca/PC.jpg)
 
-Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los archivos para publicar. Los dos cortos se hicieron en Python con geometría 3D programada y shaders GLSL. El proyecto Remotion de la raíz es independiente.
+Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los archivos para publicar. Los tres cortos se hicieron en Python con geometría 3D programada y shaders GLSL. El proyecto Remotion de la raíz es independiente.
 
 | Producción | Ver / descargar | Fuentes | Planos |
 | --- | --- | --- | --- |
 | Piloto · Penal cósmico | [22 s · 720 × 1280](../videos/Penal_Cosmico.mp4) | [Animación](penal/film.py) · [Sonido](penal/score.py) | [Contacto](penal/planos.jpg) |
 | 01 · El niño que robó el Sol | [53 s · 1080 × 1920](../videos/El_nino_que_robo_el_Sol.mp4) | [Animación](sol/film.py) · [Sonido](sol/score.py) · [Voz](sol/voz.mp3) | [Contacto](sol/planos.jpg) |
+| 02 · El niño que rompió el tiempo | [56 s · 1080 × 1920](../videos/El_nino_que_rompio_el_tiempo.mp4) | [Producción](tiempo/README.md) · [Animación](tiempo/film.py) · [Sonido](tiempo/score.py) | [Contacto](tiempo/planos.jpg) |
 | Estudio de movimiento · Tiempo suspendido | [6 s · 720 × 1280](prueba/Tiempo_suspendido.mp4) | [Cámara](prueba/film.py) · [Sonido](prueba/score.py) | [Contacto](prueba/planos.jpg) |
 
-La prueba explora el episodio 02. [Guion y plan de escenas del episodio 02](tiempo/README.md) en preproducción. Si GitHub no reproduce un MP4, usa **Download raw file**.
+La prueba explora el episodio 02. [Guion y plan de escenas del episodio 02](tiempo/README.md). Si GitHub no reproduce un MP4, usa **Download raw file**.
 
 ## Regla editorial · Cada historia tiene su propio mundo
 
@@ -20,6 +21,7 @@ Conservamos al protagonista de gorra roja y las herramientas. Diseñamos desde c
 | --- | --- | --- |
 | Penal cósmico | Cancha verde y espacio violeta | El encuadre cambia de escala con cada gol |
 | El niño que robó el Sol | Ciudad helada, central y montaña en azul y oro | La cámara persigue la esfera hasta el amanecer |
+| El niño que rompió el tiempo | Desfiladero de jade, cascada y taller de cobre | El guante oculta el robo y el paso del agua nos lleva a treinta años de recuerdos |
 | Prueba del tiempo | Puente flotante, esferas de reloj verde petróleo y engranajes de latón | Una órbita revela que las agujas y la lluvia se han detenido |
 
 Antes del render largo, comparar sin sonido ni texto los planos de inicio, clímax y cierre con las hojas de los episodios anteriores. Si parecen intercambiables, rediseñar la secuencia. Guardar en esta tabla qué hace única a la nueva historia. Esta regla creativa no garantiza resultados de audiencia ni de monetización.
@@ -39,10 +41,11 @@ python -m pip check
 # Contacto de varios planos para revisar la composición
 bash producir.sh sol check
 
-# Los tres renders son independientes
+# Los cuatro renders son independientes
 bash producir.sh prueba
 bash producir.sh penal
 bash producir.sh sol
+bash producir.sh tiempo
 ```
 
 En una máquina sin GPU, si falla EGL, prueba con `export LIBGL_ALWAYS_SOFTWARE=1` y confirma que está instalado Mesa. El render funciona sin abrir una ventana. No hace falta una cuenta de ElevenLabs para reproducir el montaje archivado.
@@ -53,7 +56,7 @@ Las versiones nuevas pueden variar por GPU, fuentes y codificador. El Sol public
 
 ## Dónde editar
 
-Los guiones de pantalla de [Penal cósmico](penal/guion.srt) y [El niño que robó el Sol](sol/guion.srt) se exportan con `python subtitulos.py`. Edita los tiempos en los archivos film.py y vuelve a exportarlos. Los videos ya llevan el texto integrado.
+Los guiones de pantalla de [Penal cósmico](penal/guion.srt), [El niño que robó el Sol](sol/guion.srt) y [El niño que rompió el tiempo](tiempo/guion.srt) se exportan con `python subtitulos.py`. Edita los tiempos en los archivos film.py y vuelve a exportarlos. Los videos ya llevan el texto integrado.
 
 - **Geometría y luz.** ModernGL y glcontext crean el contexto EGL. Los shaders al inicio de cada film.py colorean cubos y esferas. M construye transformaciones locales, box añade instancias y cam define posición, objetivo, zoom y, en el Sol, inclinación. NumPy calcula matrices y muestras.
 - **Personajes.** En penal/film.py, dude controla al delantero y al portero. En sol/film.py, kid controla carrera, mirada, brazos, párpados y saludo. La gorra roja, el pañuelo y la ropa amarilla identifican al protagonista. La hermana viste de rosa.
@@ -74,7 +77,7 @@ Los guiones de pantalla de [Penal cósmico](penal/guion.srt) y [El niño que rob
 | 38,32–44,51 s | El niño cierra los ojos. Una columna de luz devuelve el Sol al cielo. |
 | 44,51–53 s | Amanecer, habitación cálida y saludo de la hermana. |
 
-## Antes del episodio 02
+## Prueba técnica previa al episodio 02
 
 ![Seis instantes de la cámara orbital](prueba/planos.jpg)
 
