@@ -1,3 +1,7 @@
+**[BLUE-MOTIONS · Estudio de animación 3D](blue-motions/README.md)** — [Videos](videos/) · [Prueba de cámara](blue-motions/prueba/Tiempo_suspendido.mp4) · [Identidad visual](blue-motions/marca/)
+
+---
+
 # Faceless Finance Studio — Pruebas de Video (Remotion + Código)
 
 Repositorio con el estudio base y las **3 pruebas renderizadas en `.mp4`** + fotogramas de vista previa.

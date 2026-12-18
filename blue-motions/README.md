@@ -1,0 +1,99 @@
+# BLUE-MOTIONS | Cómo producimos los cortos
+
+![Portada del canal](marca/PC.jpg)
+
+Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los archivos para publicar. Los dos cortos se hicieron en Python con geometría 3D programada y shaders GLSL. El proyecto Remotion de la raíz es independiente.
+
+| Producción | Ver / descargar | Fuentes | Planos |
+| --- | --- | --- | --- |
+| Piloto · Penal cósmico | [22 s · 720 × 1280](../videos/Penal_Cosmico.mp4) | [Animación](penal/film.py) · [Sonido](penal/score.py) | [Contacto](penal/planos.jpg) |
+| 01 · El niño que robó el Sol | [53 s · 1080 × 1920](../videos/El_nino_que_robo_el_Sol.mp4) | [Animación](sol/film.py) · [Sonido](sol/score.py) · [Voz](sol/voz.mp3) | [Contacto](sol/planos.jpg) |
+| Estudio de movimiento · Tiempo suspendido | [6 s · 720 × 1280](prueba/Tiempo_suspendido.mp4) | [Cámara](prueba/film.py) · [Sonido](prueba/score.py) | [Contacto](prueba/planos.jpg) |
+
+La prueba explora el episodio 02. El episodio completo sigue en desarrollo. Si GitHub no reproduce un MP4, usa **Download raw file**.
+
+## Regla editorial · Cada historia tiene su propio mundo
+
+Conservamos al protagonista de gorra roja y las herramientas. Diseñamos desde cero la localización, la acción principal, la puesta en escena y la música de cada corto. Cambiar solo el color, los textos o la voz de una secuencia anterior incumple esta regla del canal.
+
+| Historia | Mundo y paleta | Movimiento que cuenta la historia |
+| --- | --- | --- |
+| Penal cósmico | Cancha verde y espacio violeta | El encuadre cambia de escala con cada gol |
+| El niño que robó el Sol | Ciudad helada, central y montaña en azul y oro | La cámara persigue la esfera hasta el amanecer |
+| Prueba del tiempo | Puente flotante, esferas de reloj verde petróleo y engranajes de latón | Una órbita revela que las agujas y la lluvia se han detenido |
+
+Antes del render largo, comparar sin sonido ni texto los planos de inicio, clímax y cierre con las hojas de los episodios anteriores. Si parecen intercambiables, rediseñar la secuencia. Guardar en esta tabla qué hace única a la nueva historia. Esta regla creativa no garantiza resultados de audiencia ni de monetización.
+
+
+## Reproducir los videos
+
+Desde la raíz del repositorio, usa Linux con Python 3.12, Bash, FFmpeg con libx264 y AAC, ffprobe, Mesa con EGL y OpenGL 3.3, y las fuentes DejaVu Sans Bold y Condensed Bold. En Debian los paquetes del sistema incluyen ffmpeg, libegl1, libegl-mesa0, libgl1-mesa-dri, fonts-dejavu-core y fonts-dejavu-extra. Python necesita el módulo venv. Probado con Python 3.12.14 y FFmpeg 7.1.5.
+
+```bash
+cd blue-motions
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pip check
+
+# Contacto de varios planos para revisar la composición
+bash producir.sh sol check
+
+# Los tres renders son independientes
+bash producir.sh prueba
+bash producir.sh penal
+bash producir.sh sol
+```
+
+En una máquina sin GPU, si falla EGL, prueba con `export LIBGL_ALWAYS_SOFTWARE=1` y confirma que está instalado Mesa. El render funciona sin abrir una ventana. No hace falta una cuenta de ElevenLabs para reproducir el montaje archivado.
+
+Los resultados quedan en `salida/<proyecto>/`. El modo `check` crea una hoja de planos en JPEG. El modo de video crea la mezcla WAV y el MP4 vertical a 24 fps con reproducción progresiva. El script decodifica imagen y audio y comprueba resolución, número de cuadros, duración y códecs antes de reemplazar la copia local de salida. Ejecuta un solo proceso por proyecto a la vez. El script nunca reemplaza los videos publicados.
+
+Las versiones nuevas pueden variar por GPU, fuentes y codificador. El Sol publicado en GitHub tuvo una compresión adicional a CRF 21 para reducir su peso. El generador conserva la calidad de la primera exportación a CRF 17.
+
+## Dónde editar
+
+Los guiones de pantalla de [Penal cósmico](penal/guion.srt) y [El niño que robó el Sol](sol/guion.srt) se exportan con `python subtitulos.py`. Edita los tiempos en los archivos film.py y vuelve a exportarlos. Los videos ya llevan el texto integrado.
+
+- **Geometría y luz.** ModernGL y glcontext crean el contexto EGL. Los shaders al inicio de cada film.py colorean cubos y esferas. M construye transformaciones locales, box añade instancias y cam define posición, objetivo, zoom y, en el Sol, inclinación. NumPy calcula matrices y muestras.
+- **Personajes.** En penal/film.py, dude controla al delantero y al portero. En sol/film.py, kid controla carrera, mirada, brazos, párpados y saludo. La gorra roja, el pañuelo y la ropa amarilla identifican al protagonista. La hermana viste de rosa.
+- **Montaje.** En sol/film.py, scene elige el plano según el segundo t. E suaviza entradas y salidas. draw obtiene la imagen, finish aplica resplandor, destellos, barridos y subtítulos con OpenCV y Pillow. La lista subs contiene segundos de entrada y líneas separadas con |. En el piloto, render reúne estas operaciones.
+- **Narración.** El MP3 del Sol lo aportó el creador desde ElevenLabs, voz Mario. FFmpeg lo convierte a mono a 44,1 kHz. En sol/score.py, points indica para cada corte el segundo original y la pausa acumulada. Si cambias la voz, reajusta también subs, scene y la duración del render. La despedida de la hermana se lee en pantalla.
+- **Música y efectos.** NumPy y SciPy sintetizan notas, golpes, ruido filtrado y ambientes en score.py. El piloto y la prueba no llevan narrador. Las semillas permiten repetir los efectos. Los WAV intermedios se regeneran localmente.
+- **Marca.** [Banner TV](marca/Banner.jpg) · [Móvil](marca/Movil.jpg) · [PC](marca/PC.jpg) · [Perfil](marca/Perfil.png). Los originales de imagen generados con ImageGen se guardan en marca. El banner de 2560 × 1440 y el perfil de 800 × 800 son los archivos para subir. Los recortes son simulaciones.
+
+## Guía del episodio 01
+
+| Tiempo | Acción y propósito |
+| --- | --- |
+| 0–4 s | El niño huye con el Sol. El acercamiento a la esfera oculta el salto al pasado. |
+| 4–12,75 s | Ciudad helada, central, última moneda y habitación de la hermana. |
+| 12,75–19,28 s | Entrada entre láseres, anillos y robo. Regreso a la persecución. |
+| 19,28–28,66 s | Huida en moto, drones, bosque y llegada a la montaña. |
+| 28,66–38,32 s | La luz pierde intensidad. El corazón y la foto explican la decisión. |
+| 38,32–44,51 s | El niño cierra los ojos. Una columna de luz devuelve el Sol al cielo. |
+| 44,51–53 s | Amanecer, habitación cálida y saludo de la hermana. |
+
+## Antes del episodio 02
+
+![Seis instantes de la cámara orbital](prueba/planos.jpg)
+
+El [escenario original](prueba/reloj.py) usa dos tiempos de animación. El tiempo del mundo se frena de 1,4 a 1,8 s y se reanuda en el segundo 5. El tiempo de cámara y del niño sigue avanzando. El sonido pasa de lluvia a pulsos de reloj. La trayectoria es continua y se calculan dos muestras 3D por fotograma para suavizar el movimiento.
+
+| Área | Ya disponible | Próximo paso |
+| --- | --- | --- |
+| Cámara | Órbita, seguimiento, inclinación y sacudida de impacto | Plano de dron que conecte con la mirada del niño |
+| Iluminación | Luz puntual, atmósfera por distancia y sombra de contacto aproximada | Sombras proyectadas, reflejos y haces volumétricos |
+| Acción | Explosiones y fragmentos con trayectorias programadas | Humo, ondas expansivas y colisiones con el escenario |
+| Personajes | Rotaciones de extremidades, parpadeo y expresiones | Codos y rodillas articulados, apoyos de pies y lágrimas |
+| Transiciones | Destellos, barridos y continuidad por movimiento | Ocultar un corte al cruzar una gota suspendida |
+| Sonido | Música original, ambientes, latidos y cambios de intensidad | Respiración y capas de sonido con perspectiva |
+| Posproducción | Resplandor, ajuste de contraste y muestreo temporal en la prueba | Profundidad de campo por distancia y color por secuencia |
+
+## Archivo de cada producción
+
+1. Crear una carpeta propia y guardar guion, planos, tiempos, fuentes de los recursos y narración autorizada. Conservar los parámetros creativos sin claves ni credenciales.
+2. Añadir el proyecto al script de producción. Revisar la hoja de planos, el movimiento a velocidad real, los subtítulos en móvil y el balance de música y voz.
+3. Guardar el MP4 aprobado en videos, conservar aparte las pruebas y enlazar las fuentes y el resultado desde esta tabla. Evitar duplicar cachés, dependencias y fotogramas intermedios.
+4. Preparar título, alternativas, descripción, hashtags, propuesta de miniatura y comentario fijado. Consultar [la ficha editorial](marca/Publicaciones.txt). Confirmar tendencias con fecha, país y fuente o marcar las etiquetas como propuestas.
+5. Revisar el cambio, subir solo los archivos de la producción al GitHub del canal y comprobar la referencia remota. El render local no sube archivos automáticamente.

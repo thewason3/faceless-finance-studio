@@ -1,0 +1,39 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+base=$PWD
+ep=${1:-}
+mode=${2:-video}
+case $ep in
+  penal) size=720x1280; seconds=22; crf=16 ;;
+  sol) size=1080x1920; seconds=53; crf=17 ;;
+  prueba) size=720x1280; seconds=6; crf=17 ;;
+  *) echo "Uso: bash producir.sh {penal|sol|prueba} [check|video]" >&2; exit 2 ;;
+esac
+[[ $mode == check || $mode == video ]] || exit 2
+mkdir -p "salida/$ep"
+cd "salida/$ep"
+export PYTHONPATH="$base${PYTHONPATH:+:$PYTHONPATH}"
+export MESA_SHADER_CACHE_DIR="$base/salida/cache"
+src="$base/$ep"
+if [[ $mode == check ]]; then
+  python "$src/film.py" check
+  exit
+fi
+if [[ $ep == sol ]]; then
+  ffmpeg -v error -y -i "$src/voz.mp3" -ac 1 -ar 44100 voice.wav
+fi
+python "$src/score.py"
+ffmpeg_opts=(-v error -y -f rawvideo -pix_fmt rgb24 -s "$size" -r 24 -i -)
+python "$src/film.py" | ffmpeg "${ffmpeg_opts[@]}" -i mix.wav -c:v libx264 -preset veryfast -pix_fmt yuv420p -crf "$crf" -c:a aac -b:a 192k -movflags +faststart nuevo.mp4
+ffmpeg -v error -xerror -i nuevo.mp4 -map 0:v -map 0:a -f null -
+python - "$seconds" "$size" <<'PY'
+import json, subprocess, sys
+duration=int(sys.argv[1])
+streams=json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-of','json','nuevo.mp4']))['streams']
+v,a=streams
+if (v['codec_name'],a['codec_name'],v['nb_frames'],f"{v['width']}x{v['height']}") != ('h264','aac',str(duration*24),sys.argv[2]) or any(abs(float(s['duration'])-duration)>.05 for s in streams):
+    raise SystemExit('Revisar duración, códecs o dimensiones')
+PY
+mv nuevo.mp4 "$ep.mp4"
+echo "$PWD/$ep.mp4"
