@@ -13,6 +13,8 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 
 La prueba explora el episodio 02. [Guion y plan de escenas del episodio 02](tiempo/README.md). Si GitHub no reproduce un MP4, usa **Download raw file**.
 
+**En preproducción · Nueva serie En mi mundo** — [El cachorro del refugio](suenos/README.md) · [Texto para ElevenLabs](suenos/voz.txt)
+
 ## Regla editorial · Cada historia tiene su propio mundo
 
 Conservamos al protagonista de gorra roja y las herramientas. Diseñamos desde cero la localización, la acción principal, la puesta en escena y la música de cada corto. Cambiar solo el color, los textos o la voz de una secuencia anterior incumple esta regla del canal.
