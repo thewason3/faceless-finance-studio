@@ -10,7 +10,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 | 01 · El niño que robó el Sol | [53 s · 1080 × 1920](../videos/El_nino_que_robo_el_Sol.mp4) | [Animación](sol/film.py) · [Sonido](sol/score.py) · [Voz](sol/voz.mp3) | [Contacto](sol/planos.jpg) |
 | Estudio de movimiento · Tiempo suspendido | [6 s · 720 × 1280](prueba/Tiempo_suspendido.mp4) | [Cámara](prueba/film.py) · [Sonido](prueba/score.py) | [Contacto](prueba/planos.jpg) |
 
-La prueba explora el episodio 02. El episodio completo sigue en desarrollo. Si GitHub no reproduce un MP4, usa **Download raw file**.
+La prueba explora el episodio 02. [Guion y plan de escenas del episodio 02](tiempo/README.md) en preproducción. Si GitHub no reproduce un MP4, usa **Download raw file**.
 
 ## Regla editorial · Cada historia tiene su propio mundo
 
