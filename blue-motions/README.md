@@ -16,6 +16,10 @@ La prueba explora el episodio 02. [Guion y plan de escenas del episodio 02](tiem
 
 **Control de manos** — Revisar dedos, muñeca y objetos en movimiento en el MP4 a tamaño completo. Mantener las manos fuera de barridos de desenfoque y subtítulos cuando cuenten la acción.
 
+## Primeros cuatro segundos
+
+Abrir en plena acción con una imagen que plantee una pregunta concreta. La primera frase y el sonido deben ayudar a entenderla. Antes de exportar, probar los cuatro segundos en vertical con y sin sonido y comprobar que se entiende el conflicto sin revelar el desenlace.
+
 ## Regla editorial · Cada historia tiene su propio mundo
 
 Conservamos al protagonista de gorra roja y las herramientas. Diseñamos desde cero la localización, la acción principal, la puesta en escena y la música de cada corto. Cambiar solo el color, los textos o la voz de una secuencia anterior incumple esta regla del canal.

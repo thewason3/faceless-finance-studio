@@ -5,3 +5,7 @@ Para los trabajos del canal, consulta README.md y conserva las versiones anterio
 ## Regla creativa permanente del canal
 
 Diseña un mundo propio para cada historia. No recicles ciudades, escenarios, tomas, coreografías, secuencias de cámara ni pistas terminadas de episodios anteriores. Se pueden compartir el protagonista, la identidad de marca y las herramientas de producción. Antes de renderizar, compara la hoja de planos con las anteriores y comprueba que se distinguen sin leer los subtítulos. Documenta las diferencias en el README. Es una decisión editorial del creador.
+
+## Primeros cuatro segundos
+
+Priorizar la retención desde el primer fotograma en cada corto. Diseñar juntos acción, primera frase y sonido. Antes del segundo cuatro debe entenderse qué despierta curiosidad, incluso al verlo en silencio. Revisar ese tramo en formato móvil con y sin audio. Reservar la explicación para la historia.
