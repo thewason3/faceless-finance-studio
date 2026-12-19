@@ -48,3 +48,9 @@ python subtitulos.py
 - [film.py](film.py) usa ModernGL y GLSL para el mar, las luces, los personajes y la animación a 30 fps. Las palmeras se mueven con la isla. La boya marca la distancia que recorre. Tras la persecución, la cámara gira sobre el bote, sigue el ancla bajo el agua y vuelve a sumergirse al abrirse el ojo.
 - La hermana lleva trenzas y un chaleco naranja. La cubierta, los pies y los dos cuerpos comparten la inclinación del bote. Los remos parten de la posición de las manos. El agarre del brazo se representa en un plano detalle. Los contactos están coreografiados. No hay un motor general de colisiones ni simulación hidrodinámica.
 - [score.py](score.py) genera música y efectos en estéreo con NumPy y SciPy. Motivo de tres notas al principio, pulsos graves en la noche y cuerdas tras la revelación. Se conservó la toma de BLUE completa a su velocidad original. FFmpeg codifica H.264 y AAC en salida/isla/isla.mp4.
+
+## Prueba independiente de actuación facial
+
+[Ver la prueba de 5,4 s](Prueba_gestos.mp4). El montaje original permanece intacto. Ejecutar `bash isla/prueba.sh` desde blue-motions con el entorno del estudio activo. El resultado se genera en salida/isla/gestos.mp4.
+
+[gestos.py](gestos.py) define manualmente las aperturas y la forma de la boca según las sílabas de la hermana. Incluye dientes, lengua, mirada lateral, parpadeos, movimiento de cejas e inclinación de la cabeza. Se usa el audio del montaje original y se prolonga el plano del hermano para mostrar su reacción. Las marcas de tiempo corresponden solo a este diálogo.

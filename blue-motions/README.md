@@ -11,6 +11,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 | 02 · El niño que rompió el tiempo | [56 s · 1080 × 1920](../videos/El_nino_que_rompio_el_tiempo.mp4) | [Producción](tiempo/README.md) · [Animación](tiempo/film.py) · [Sonido](tiempo/score.py) | [Contacto](tiempo/planos.jpg) |
 | En mi mundo · El sueño del cachorro | [69 s · 1080 × 1920](../videos/El_sueno_del_cachorro.mp4) | [Producción](suenos/README.md) · [Animación](suenos/film.py) · [Sonido](suenos/score.py) | [Contacto](suenos/planos.jpg) |
 | La isla que nos seguía | [61 s · 1080 × 1920](../videos/La_isla_que_nos_seguia.mp4) | [Producción y créditos](isla/README.md) · [Animación](isla/film.py) · [Sonido](isla/score.py) | [Contacto](isla/planos.jpg) |
+| Prueba facial · Puerto | [5,4 s · 1080 × 1920](isla/Prueba_gestos.mp4) | [Gestos](isla/gestos.py) · [Instrucciones](isla/README.md) | Diálogo y reacción |
 | Estudio de movimiento · Tiempo suspendido | [6 s · 720 × 1280](prueba/Tiempo_suspendido.mp4) | [Cámara](prueba/film.py) · [Sonido](prueba/score.py) | [Contacto](prueba/planos.jpg) |
 
 La prueba explora el episodio 02. [Guion y plan de escenas del episodio 02](tiempo/README.md). Si GitHub no reproduce un MP4, usa **Download raw file**.

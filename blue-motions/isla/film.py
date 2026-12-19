@@ -196,6 +196,11 @@ def rod(g, start, end, w, k):
     B(0, 0, 0, w, np.linalg.norm(v), w, k, g=g @ A)
 
 
+demo = "gestos" in sys.argv
+if demo:
+    import gestos
+
+
 def actor(G, girl=False, sad=0, look=0, shut=False, row=0, point=False):
     def B(*args):
         box(*args, g=G)
@@ -258,6 +263,9 @@ def actor(G, girl=False, sad=0, look=0, shut=False, row=0, point=False):
         b=0.08 * sin(t * 3),
         a=0.07 * sin(t * 2),
     )
+    if demo:
+        r, b, a = gestos.pose(t, girl, E)
+        G = G @ M(r=r, b=b, a=a)
     B(0, 0, 0, 1.42, 1.24, 1.22, skin)
     B(0, 0.55, 0, 1.55, 0.38, 1.34, black)
     for i in range(5):
@@ -280,6 +288,9 @@ def actor(G, girl=False, sad=0, look=0, shut=False, row=0, point=False):
         B(0, 0.82, 0, 1.58, 0.37, 1.41, red)
         B(-0.14, 0.68, -0.26, 1.85, 0.13, 1.87, red)
         B(0, 0.84, 0.72, 0.4, 0.17, 0.035, white)
+    if demo:
+        gestos.face(t, girl, G, B, box, M, E)
+        return
     for i in (-1, 1):
         if shut or (t % 3.63 > 3.51):
             B(i * 0.34, -0.08, 0.622, 0.35, 0.05, 0.05, black)
@@ -751,9 +762,17 @@ def scene():
         else:
             port()
             cam((-3, 7, 17 - 2 * (t - 53.37)), (0, 2, 0), 1.48)
-    elif t < 59.41:
+    elif t < 59.41 or demo:
         port()
         boat(G, False, False, 0)
+        if demo:
+            x = 1 if t < 59.19 else -1
+            cam(
+                (x * 0.68, 2.89, 4.36 - 0.94 * E(55.41, 56.96)),
+                (x * 0.96, 2.72, 0),
+                1.58,
+            )
+            return
         x = 1 - 2 * E(58.61, 59.21)
         cam(
             (x * 0.48, 2.86, 4.8 - 1.02 * E(56.14, 57.6)),
@@ -927,5 +946,5 @@ if __name__ == "__main__":
             sheet.paste(render(v).resize((180, 320)), (180 * (i % 6), 320 * (i // 6)))
         sheet.save("check.jpg", quality=94)
     else:
-        for i in range(61 * 30):
+        for i in range(1657, 1819) if demo else range(61 * 30):
             sys.stdout.buffer.write(render(i / 30).tobytes())
