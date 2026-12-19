@@ -1,6 +1,15 @@
 # La isla que nos seguía
 
-Propuesta de guion para BLUE-MOTIONS, pendiente de aprobación y voz. [Texto para Mario](voz.txt). Aproximadamente un minuto según las pausas. Una sola voz, con la última línea en tono de burla cariñosa.
+Preproducción con [narración de BLUE](voz.mp3) y [guion](voz.txt). Toma completa de ElevenLabs aportada por el creador, 59,44 s de audio decodificado. Animación y mezcla pendientes.
+
+## Notas para el montaje de voz
+
+- 0,00–2,96 s. Dejar libre el acento en «TRES». Usar el paso de la isla junto a la boya para reforzar «persiguiéndonos». La siguiente frase empieza a los 3,24 s.
+- 21,81 s. En «A las tres de la mañana» la voz baja. Reducir el oleaje para conservar el susurro.
+- 30,23–30,55 s. Aprovechar el hueco tras «Entonces» para el primer golpe fuerte bajo la mochila.
+- 40,99–43,14 s. «La playa abrió un ojo». La pausa previa dura unos 0,20 s. Probar un corte de música desde «la playa» y sincronizar el párpado con «ojo».
+- 47,21 s. Al repetir «tres días», enlazar con el plano de la persecución desde el punto de vista de la madre.
+- 56,97 s. «¿Ves?». Mantener la pausa de la toma antes de «Ella sí sabe llegar» y cortar a la reacción del hermano.
 
 ## Apertura propuesta · 0 a 4 s
 
