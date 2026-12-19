@@ -1,6 +1,8 @@
 # La isla que nos seguía
 
-Preproducción con [narración de BLUE](voz.mp3) y [guion](voz.txt). Toma completa de ElevenLabs aportada por el creador, 59,44 s de audio decodificado. Animación y mezcla pendientes.
+[Corto](../../videos/La_isla_que_nos_seguia.mp4) · [Portada](portada.png) · [48 vistas](planos.jpg) · [Subtítulos](guion.srt)
+
+Producción con [narración de BLUE](voz.mp3) y [guion](voz.txt). Toma completa de ElevenLabs aportada por el creador, 59,44 s de audio decodificado. Duración del montaje de 61 s.
 
 ## Notas para el montaje de voz
 
@@ -11,22 +13,38 @@ Preproducción con [narración de BLUE](voz.mp3) y [guion](voz.txt). Toma comple
 - 47,21 s. Al repetir «tres días», enlazar con el plano de la persecución desde el punto de vista de la madre.
 - 56,97 s. «¿Ves?». Mantener la pausa de la toma antes de «Ella sí sabe llegar» y cortar a la reacción del hermano.
 
-## Apertura propuesta · 0 a 4 s
+## Publicación
 
-- 0–1 s. Desde la popa vemos los remos levantar espuma. La hermana señala hacia atrás. La voz entra de inmediato.
-- 1–3 s. Cámara fija sobre una boya roja. El bote pasa junto a ella y la isla cruza la misma referencia levantando una ola. Subtítulo en dos golpes, «Esa isla» y «¡lleva tres días persiguiéndonos!».
-- 3–4 s. La ola salpica la cámara y enlaza con el primer intento de fuga. Ocultar todo lo que hay bajo la arena.
+**Título** — ¡Una isla nos persiguió durante 3 días! 🏝️
 
-Ajustar los cortes a la grabación. La escena del ancla confirma lo que vimos y acerca el peligro.
+Dos alternativas
 
-## Dirección
+- Soltamos el ancla… y la playa se acercó sola
+- Mi hermana decía que yo remaba en círculos. Hasta las 3 de la mañana.
 
-- Tras la apertura, volver al primer amanecer desde el interior del bote. El niño levanta la mirada y el coco cae en primer plano. Repetir el encuadre con otro amanecer.
-- La hermana lleva trenzas y un chaleco naranja. Ella sospecha del rumbo, propone comprobarlo con el ancla y remata el chiste en el puerto.
-- Sembrar dos golpes huecos bajo la mochila desde el primer plano. Por la noche, seguir la cadena al fondo y subir a un plano aéreo con el bote fijo sobre una roca clara y la isla avanzando hacia él. Separar la arena del plano de agua para animarla.
-- Silenciar la música al abrirse el ojo. Pasar bajo el agua para revelar a madre e hija juntas. Mostrar cómo recogen el ancla antes del viaje al puerto.
-- Añadir bote, personajes, utilería, tortugas, fondo marino extendido y puerto. El GLB es estático. Preparar colisiones del casco, bancos, mochila y cuerpos. Comprobar que las manos sigan los remos y que los pies permanezcan apoyados durante el balanceo. Revisar contactos cuadro a cuadro.
+**Descripción para copiar**
 
-## Crédito para la descripción
+Cada mañana despertábamos en la misma playa. Mi hermana le echaba la culpa a mi forma de remar. Esa noche echamos el ancla y esperamos a ver qué pasaba. Una aventura de BLUE-MOTIONS.
 
-[Low Poly Island](https://sketchfab.com/3d-models/low-poly-island-5942986ea47e42a2a6e1586d5e795280) de [EdwinRC](https://sketchfab.com/Edwin3D), licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Archivo original aportado por el creador del canal. Al publicar, indicar las modificaciones realizadas.
+Modelo 3D «Low Poly Island» de EdwinRC (https://sketchfab.com/Edwin3D), bajo CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Original en https://sketchfab.com/3d-models/low-poly-island-5942986ea47e42a2a6e1586d5e795280. Adaptamos la arena y las palmeras, cambiamos escala, materiales y movimiento y sustituimos el agua.
+
+#Shorts #Animacion3D #Aventura #BlueMotions
+
+**Comentario fijado** — ¿Qué creías que había debajo de la isla antes de que se abriera el ojo? 👀
+
+Etiquetas temáticas. No se pudo verificar su popularidad en YouTube México mediante Google Trends por un error de acceso 403. La portada es una ilustración promocional de ImageGen. El fotograma de 2,6 s sirve como alternativa dentro del selector de Shorts.
+
+## Producción
+
+Desde blue-motions con el [entorno del estudio](../README.md) activo y Blender 4.3.2 en PATH, ejecutar lo siguiente.
+
+```bash
+bash producir.sh isla check
+bash producir.sh isla
+python subtitulos.py
+```
+
+- [extraer.py](extraer.py) lee el [GLB original](low_poly_island.glb) en Blender y genera la malla temporal de la playa y la vegetación en salida/isla/palmas.npy.
+- [film.py](film.py) usa ModernGL y GLSL para el mar, las luces, los personajes y la animación a 30 fps. Las palmeras se mueven con la isla. La boya marca la distancia que recorre. Tras la persecución, la cámara gira sobre el bote, sigue el ancla bajo el agua y vuelve a sumergirse al abrirse el ojo.
+- La hermana lleva trenzas y un chaleco naranja. La cubierta, los pies y los dos cuerpos comparten la inclinación del bote. Los remos parten de la posición de las manos. El agarre del brazo se representa en un plano detalle. Los contactos están coreografiados. No hay un motor general de colisiones ni simulación hidrodinámica.
+- [score.py](score.py) genera música y efectos en estéreo con NumPy y SciPy. Motivo de tres notas al principio, pulsos graves en la noche y cuerdas tras la revelación. Se conservó la toma de BLUE completa a su velocidad original. FFmpeg codifica H.264 y AAC en salida/isla/isla.mp4.

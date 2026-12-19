@@ -10,8 +10,9 @@ case $ep in
   sol) size=1080x1920; seconds=53; crf=17 ;;
   tiempo) size=1080x1920; seconds=56; crf=20 ;;
   suenos) size=1080x1920; seconds=69; crf=17; fps=30 ;;
+  isla) size=1080x1920; seconds=61; crf=22; fps=30 ;;
   prueba) size=720x1280; seconds=6; crf=17 ;;
-  *) echo "Uso: bash producir.sh {penal|sol|prueba|tiempo|suenos} [check|video]" >&2; exit 2 ;;
+  *) echo "Uso: bash producir.sh {penal|sol|prueba|tiempo|suenos|isla} [check|video]" >&2; exit 2 ;;
 esac
 [[ $mode == check || $mode == video ]] || exit 2
 mkdir -p "salida/$ep"
@@ -19,11 +20,12 @@ cd "salida/$ep"
 export PYTHONPATH="$base${PYTHONPATH:+:$PYTHONPATH}"
 export MESA_SHADER_CACHE_DIR="$base/salida/cache"
 src="$base/$ep"
+if [[ $ep == isla ]]; then blender -b --factory-startup --python-exit-code 1 -P "$src/extraer.py"; fi
 if [[ $mode == check ]]; then
   python "$src/film.py" check
   exit
 fi
-if [[ $ep == sol || $ep == tiempo || $ep == suenos ]]; then
+if [[ $ep == sol || $ep == tiempo || $ep == suenos || $ep == isla ]]; then
   ffmpeg -v error -y -i "$src/voz.mp3" -ac 1 -ar 44100 voice.wav
 fi
 python "$src/score.py"

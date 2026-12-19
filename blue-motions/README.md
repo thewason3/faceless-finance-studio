@@ -10,6 +10,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 | 01 · El niño que robó el Sol | [53 s · 1080 × 1920](../videos/El_nino_que_robo_el_Sol.mp4) | [Animación](sol/film.py) · [Sonido](sol/score.py) · [Voz](sol/voz.mp3) | [Contacto](sol/planos.jpg) |
 | 02 · El niño que rompió el tiempo | [56 s · 1080 × 1920](../videos/El_nino_que_rompio_el_tiempo.mp4) | [Producción](tiempo/README.md) · [Animación](tiempo/film.py) · [Sonido](tiempo/score.py) | [Contacto](tiempo/planos.jpg) |
 | En mi mundo · El sueño del cachorro | [69 s · 1080 × 1920](../videos/El_sueno_del_cachorro.mp4) | [Producción](suenos/README.md) · [Animación](suenos/film.py) · [Sonido](suenos/score.py) | [Contacto](suenos/planos.jpg) |
+| La isla que nos seguía | [61 s · 1080 × 1920](../videos/La_isla_que_nos_seguia.mp4) | [Producción y créditos](isla/README.md) · [Animación](isla/film.py) · [Sonido](isla/score.py) | [Contacto](isla/planos.jpg) |
 | Estudio de movimiento · Tiempo suspendido | [6 s · 720 × 1280](prueba/Tiempo_suspendido.mp4) | [Cámara](prueba/film.py) · [Sonido](prueba/score.py) | [Contacto](prueba/planos.jpg) |
 
 La prueba explora el episodio 02. [Guion y plan de escenas del episodio 02](tiempo/README.md). Si GitHub no reproduce un MP4, usa **Download raw file**.
@@ -30,6 +31,7 @@ Conservamos al protagonista de gorra roja y las herramientas. Diseñamos desde c
 | El niño que robó el Sol | Ciudad helada, central y montaña en azul y oro | La cámara persigue la esfera hasta el amanecer |
 | El niño que rompió el tiempo | Desfiladero de jade, cascada y taller de cobre | El guante oculta el robo y el paso del agua nos lleva a treinta años de recuerdos |
 | El sueño del cachorro | Dormitorio menta, velero coral y refugio azul | Los dedos dejan caer el lápiz y la puerta del refugio se abre hacia el niño |
+| La isla que nos seguía | Mar turquesa, noche índigo, puerto coral | La isla alcanza al bote y una inmersión revela qué hay bajo la arena |
 | Prueba del tiempo | Puente flotante, esferas de reloj verde petróleo y engranajes de latón | Una órbita revela que las agujas y la lluvia se han detenido |
 
 Antes del render largo, comparar sin sonido ni texto los planos de inicio, clímax y cierre con las hojas de los episodios anteriores. Si parecen intercambiables, rediseñar la secuencia. Guardar en esta tabla qué hace única a la nueva historia. Esta regla creativa no garantiza resultados de audiencia ni de monetización.
@@ -55,17 +57,19 @@ bash producir.sh penal
 bash producir.sh sol
 bash producir.sh tiempo
 bash producir.sh suenos
+# La isla también requiere Blender 4.3.2 con el importador glTF
+bash producir.sh isla
 ```
 
 En una máquina sin GPU, si falla EGL, prueba con `export LIBGL_ALWAYS_SOFTWARE=1` y confirma que está instalado Mesa. El render funciona sin abrir una ventana. No hace falta una cuenta de ElevenLabs para reproducir el montaje archivado.
 
-Los resultados quedan en `salida/<proyecto>/`. El modo `check` crea una hoja de planos en JPEG. El modo de video crea la mezcla WAV y el MP4 vertical a 30 fps para suenos y a 24 fps para los demás, con reproducción progresiva. El script decodifica imagen y audio y comprueba resolución, número de cuadros, duración y códecs antes de reemplazar la copia local de salida. Ejecuta un solo proceso por proyecto a la vez. El script nunca reemplaza los videos publicados.
+Los resultados quedan en `salida/<proyecto>/`. El modo `check` crea una hoja de planos en JPEG. El modo de video crea la mezcla WAV y el MP4 vertical a 30 fps para suenos e isla y a 24 fps para los demás, con reproducción progresiva. El script decodifica imagen y audio y comprueba resolución, número de cuadros, duración y códecs antes de reemplazar la copia local de salida. Ejecuta un solo proceso por proyecto a la vez. El script nunca reemplaza los videos publicados.
 
 Las versiones nuevas pueden variar por GPU, fuentes y codificador. El Sol publicado en GitHub tuvo una compresión adicional a CRF 21 para reducir su peso. El generador conserva la calidad de la primera exportación a CRF 17.
 
 ## Dónde editar
 
-Los guiones de pantalla de [Penal cósmico](penal/guion.srt), [El niño que robó el Sol](sol/guion.srt), [El niño que rompió el tiempo](tiempo/guion.srt) y [El sueño del cachorro](suenos/guion.srt) se exportan con `python subtitulos.py`. Edita los tiempos en los archivos film.py y vuelve a exportarlos. Los videos ya llevan el texto integrado.
+Los guiones de pantalla de [Penal cósmico](penal/guion.srt), [El niño que robó el Sol](sol/guion.srt), [El niño que rompió el tiempo](tiempo/guion.srt), [El sueño del cachorro](suenos/guion.srt) y [La isla que nos seguía](isla/guion.srt) se exportan con `python subtitulos.py`. Edita los tiempos en los archivos film.py y vuelve a exportarlos. Los videos ya llevan el texto integrado.
 
 - **Geometría y luz.** ModernGL y glcontext crean el contexto EGL. Los shaders al inicio de cada film.py colorean cubos y esferas. M construye transformaciones locales, box añade instancias y cam define posición, objetivo, zoom y, en el Sol, inclinación. NumPy calcula matrices y muestras.
 - **Personajes.** En penal/film.py, dude controla al delantero y al portero. En sol/film.py, kid controla carrera, mirada, brazos, párpados y saludo. La gorra roja, el pañuelo y la ropa amarilla identifican al protagonista. La hermana viste de rosa.
