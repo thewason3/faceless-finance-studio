@@ -1,0 +1,5 @@
+# TODO Componer motivos, ambientes y golpes propios con tone, noise, bend y mix.
+if len(voice) > len(track):
+    raise ValueError("La duración recorta la narración")
+track[:len(voice)] += voice[:, None].astype(float) / 32768
+write("mix.wav", R, (np.tanh(track) * 30000).astype("int16"))

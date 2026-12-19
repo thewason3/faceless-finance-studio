@@ -1,0 +1,4 @@
+interface:
+  display_name: "BLUE-MOTIONS · Cortos 3D"
+  short_description: "Guion, animación, sonido y entrega de Shorts 3D"
+  default_prompt: "Usa $blue-motions para producir un Short original en español con BLUE, revisarlo y preparar los archivos de entrega."

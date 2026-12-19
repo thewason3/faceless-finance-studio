@@ -1,0 +1,46 @@
+
+SECONDS = @SEGUNDOS@
+FPS = 30
+subs = """0 PRUEBA DE CÁMARA
+1.5"""
+destacados = set()
+
+
+def scene():
+    # TODO Sustituir este plano de calibración por el mundo y las acciones del guion.
+    B(0, -.12, 0, 16, .24, 12, "ffca88")
+    B(0, 4, -5, 20, 12, .25, "40aabd")
+    kid(M(), 0, mood=.6, look=sin(3*t), arms=(0, 1.7+.3*sin(5*t)))
+    cam((.52*sin(t), 2.4, 6.25), (0, 1.85, 0))
+
+
+def render(T):
+    global objs, t
+    t = T
+    objs = [[], []]
+    scene()
+    im = draw()
+    text = next(line.partition(" ")[2] for line in reversed(subs.splitlines())
+                if float(line.split()[0]) <= t)
+    if text and "clean" not in sys.argv:
+        pen = ImageDraw.Draw(im)
+        for j, row in enumerate(text.split("|")):
+            size = int(.078*W)
+            face_font = font(int(size*min(1, .80*W/max(1, font(size).getlength(row)))))
+            pen.text((W*.475, H*(.675+.055*j)), row, font=face_font, anchor="mm",
+                     fill="#ffdb23" if row in destacados else "white",
+                     stroke_width=round(.0065*W), stroke_fill="#201530")
+    return im
+
+
+if __name__ == "__main__":
+    if "check" in sys.argv:
+        sheet = Image.new("RGB", (1080, 1920))
+        times = np.r_[np.linspace(0, min(3.98, SECONDS-1/FPS), 6),
+                      np.linspace(min(4, SECONDS-1/FPS), SECONDS-1/FPS, 30)]
+        for i, moment in enumerate(times):
+            sheet.paste(render(moment).resize((180, 320)), ((i%6)*180, (i//6)*320))
+        sheet.save("clean.jpg" if "clean" in sys.argv else "check.jpg", quality=95)
+    else:
+        for i in range(SECONDS*FPS):
+            sys.stdout.buffer.write(render(i/FPS).tobytes())

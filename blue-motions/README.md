@@ -19,6 +19,14 @@ La prueba explora el episodio 02. [Guion y plan de escenas del episodio 02](tiem
 
 **Control de manos** — Revisar dedos, muñeca y objetos en movimiento en el MP4 a tamaño completo. Mantener las manos fuera de barridos de desenfoque y subtítulos cuando cuenten la acción.
 
+## Encargar un episodio a otro agente
+
+Abre el repositorio completo. En un agente compatible, usa `$blue-motions`. En otros agentes, abre [SKILL.md](../.agents/skills/blue-motions/SKILL.md) y sigue sus referencias. La skill utiliza el motor y las herramientas de este repositorio.
+
+> Usa $blue-motions con la narración adjunta. Crea un corto 3D original desde el guion hasta el MP4, con reparto expresivo, portada y ficha para YouTube. Verifica el resultado y guarda la producción en este repositorio. Deja la publicación en YouTube en mis manos.
+
+[Guía técnica y comandos](../.agents/skills/blue-motions/references/produccion.md) · [Dirección creativa](../.agents/skills/blue-motions/references/direccion.md) · [Control y entrega](../.agents/skills/blue-motions/references/entrega.md)
+
 ## Primeros cuatro segundos
 
 Abrir en plena acción con una imagen que plantee una pregunta concreta. La primera frase y el sonido deben ayudar a entenderla. Antes de exportar, probar los cuatro segundos en vertical con y sin sonido y comprobar que se entiende el conflicto sin revelar el desenlace.
@@ -54,7 +62,7 @@ python -m pip check
 # Contacto de varios planos para revisar la composición
 bash producir.sh sol check
 
-# Los cuatro renders son independientes
+# Los renders son independientes
 bash producir.sh prueba
 bash producir.sh penal
 bash producir.sh sol
