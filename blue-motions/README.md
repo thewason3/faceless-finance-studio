@@ -13,6 +13,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 | La isla que nos seguía | [61 s · 1080 × 1920](../videos/La_isla_que_nos_seguia.mp4) | [Producción y créditos](isla/README.md) · [Animación](isla/film.py) · [Sonido](isla/score.py) | [Contacto](isla/planos.jpg) |
 | En mi escuela, si mientes te inflas | [49 s · 1080 × 1920](../videos/Si_mientes_te_inflas.mp4) | [Producción](escuela/README.md) · [Animación](escuela/film.py) · [Sonido](escuela/score.py) | [Contacto](escuela/planos.jpg) |
 | La heladería donde pagas con tu estatura | [46 s · 1080 × 1920](../videos/La_heladeria_de_la_estatura.mp4) | [Producción](heladeria/README.md) · [Animación](heladeria/film.py) · [Sonido](heladeria/score.py) | [Contacto](heladeria/planos.jpg) |
+| $10,000,000 sobre mi cabeza (Motor PBR v2) | [52 s · 1080 × 1920](../videos/Diez_millones_sobre_mi_cabeza.mp4) | [Producción](deuda/README.md) · [Animación](deuda/film.py) · [Sonido](deuda/score.py) | [Contacto](deuda/planos.jpg) |
 | Prueba facial · Puerto | [5,4 s · 1080 × 1920](isla/Prueba_gestos.mp4) | [Gestos](isla/gestos.py) · [Instrucciones](isla/README.md) | Diálogo y reacción |
 | Estudio de movimiento · Tiempo suspendido | [6 s · 720 × 1280](prueba/Tiempo_suspendido.mp4) | [Cámara](prueba/film.py) · [Sonido](prueba/score.py) | [Contacto](prueba/planos.jpg) |
 
@@ -45,6 +46,7 @@ Conservamos al protagonista de gorra roja y las herramientas. Diseñamos desde c
 | La isla que nos seguía | Mar turquesa, noche índigo, puerto coral | La isla alcanza al bote y una inmersión revela qué hay bajo la arena |
 | Si mientes, te inflas | Aula de tonos miel, casilleros de colores y patio escolar | Nico se eleva entre pupitres, BLUE sale por la ventana y la profesora lo alcanza en el aire |
 | La heladería donde pagas con tu estatura | Heladería retro al atardecer melocotón-lavanda, damero menta/crema y mesa de brócoli | Mateo se encoge frente a la regla, BLUE baja en tres cobros hasta el tamaño de una cuchara y queda frente a una montaña de brócoli |
+| $10,000,000 sobre mi cabeza | Avenida urbana al atardecer dorado y oficina corporativa de madera y cristal (Motor PBR v2) | Números flotantes sobre cabezas (`$50`, `$0`, `$10,000,000`) guían a BLUE hasta el escritorio del jefe y el contador sube a `$10,000,050` en vivo |
 | Prueba del tiempo | Puente flotante, esferas de reloj verde petróleo y engranajes de latón | Una órbita revela que las agujas y la lluvia se han detenido |
 
 Antes del render largo, comparar sin sonido ni texto los planos de inicio, clímax y cierre con las hojas de los episodios anteriores. Si parecen intercambiables, rediseñar la secuencia. Guardar en esta tabla qué hace única a la nueva historia. Esta regla creativa no garantiza resultados de audiencia ni de monetización.

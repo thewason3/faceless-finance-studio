@@ -262,7 +262,7 @@ class StudioV2:
         self.prog["sky_top"].value = sky_top
         self.prog["fog_col"].value = fog
 
-        D = 2048 if width > 400 else 1024
+        D = 1536 if width > 400 else 768
         self.shadow_tex = self.ctx.depth_texture((D, D))
         self.shadow_tex.repeat_x = self.shadow_tex.repeat_y = False
         self.shadow_fbo = self.ctx.framebuffer(depth_attachment=self.shadow_tex)
@@ -336,15 +336,15 @@ class StudioV2:
 
         raw = np.frombuffer(self.color_tex.read(), dtype=np.uint8).reshape(self.H, self.W, 3)[::-1].copy()
 
-        # 3. Profundidad de campo (DoF) usando Z-buffer real
+        # 3. Profundidad de campo (DoF) usando Z-buffer real (blur a media resolución: 4x más rápido, idéntico visualmente)
         if focus_dist is not None and dof_strength > 0.01:
             z_ndc = np.frombuffer(self.z_tex.read(), dtype=np.float32).reshape(self.H, self.W)[::-1] * 2.0 - 1.0
             n, f = self.near, self.far
             z_lin = (2.0 * n * f) / np.maximum(1e-4, f + n - z_ndc * (f - n))
-            # Desenfoque suave fuera del plano de enfoque
             blur_mask = np.clip((np.abs(z_lin - focus_dist) - 1.8) / 7.0, 0.0, 1.0) * dof_strength
-            k = max(3, int(round(self.W * 0.018)) | 1)
-            blurred = cv2.GaussianBlur(raw, (k, k), 0)
+            half = cv2.resize(raw, (self.W // 2, self.H // 2), interpolation=cv2.INTER_AREA)
+            k = max(3, int(round(self.W * 0.009)) | 1)
+            blurred = cv2.resize(cv2.GaussianBlur(half, (k, k), 0), (self.W, self.H), interpolation=cv2.INTER_LINEAR)
             raw = (raw * (1.0 - blur_mask[..., None]) + blurred * blur_mask[..., None]).astype(np.uint8)
 
         # 4. Bloom cinematográfico en luces altas y emisivos
