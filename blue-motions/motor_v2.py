@@ -288,6 +288,11 @@ class StudioV2:
     def clear(self):
         self.objs = [[], []]
 
+    def set_sky(self, sky_bot, sky_top, fog):
+        self.prog["sky_bot"].value = sky_bot
+        self.prog["sky_top"].value = sky_top
+        self.prog["fog_col"].value = fog
+
     def box(self, x, y, z, l, h, d, k, s=0, g=I, rough=0.45, metal=0.0, tex=0):
         A = g.copy()
         A[:, 3] = g @ [x, y, z, 1.0]
@@ -469,35 +474,43 @@ def draw_character_v2(
     lean=0.0,
     torso_yaw=0.0,
     phase=0.0,
+    tired=0.0,
+    shut=0.0,
+    sitting=False,
 ):
-    """Rig oficial v2 estilo Roblox R15 joven adulto con vida constante (respiración, peso, codos/rodillas)."""
+    """Rig oficial v2 estilo Roblox R15 joven adulto con vida constante, dedos articulados, ojeras y párpados."""
     B = studio.box
     skin, shirt, hair, accent, pants = palette
     white, black = "f8faff", "12101f"
     glow_eye = (1.0, -0.96, 0.85)
     neon_cyan = (0.30, -0.95, 1.0)
 
-    # Vida orgánica constante (respiración + micro-oscilación para que nunca parezca estatua)
     breath = sin(t * 2.9 + phase)
-    walk_bob = 0.085 * abs(run)
+    walk_bob = 0.085 * abs(run) if not sitting else 0.0
     dyn_stretch = stretch * (1.0 + 0.014 * breath)
     inv = 1.0 / sqrt(max(0.65, dyn_stretch))
     S = G @ M(0, walk_bob, 0, sx=inv, sy=dyn_stretch, sz=inv)
 
     hip = 1.32
-    # Piernas estilo Roblox R15 (muslo + pantorrilla con flexión real de rodilla al caminar)
     for i in [-1, 1]:
-        leg_ang = run * i
-        knee_ang = max(0.08, -leg_ang * 0.85) if abs(run) > 0.05 else 0.04
-        L1 = S @ M(i * 0.25, hip, 0, r=leg_ang)
-        B(0, -0.32, 0, 0.42, 0.64, 0.44, pants, g=L1, rough=0.65, tex=3)
-        L2 = L1 @ M(0, -0.62, 0, r=knee_ang)
-        B(0, -0.31, 0, 0.40, 0.60, 0.42, pants, g=L2, rough=0.65, tex=3)
-        B(0, -0.62, 0.08, 0.43, 0.23, 0.70, shirt if is_blue else accent, g=L2, rough=0.32)
-        B(0, -0.71, 0.08, 0.44, 0.08, 0.72, white, g=L2, rough=0.25)
+        if sitting:
+            L1 = S @ M(i * 0.28, hip, 0, r=-1.45, b=i * 0.18)
+            B(0, -0.32, 0, 0.42, 0.64, 0.44, pants, g=L1, rough=0.65, tex=3)
+            L2 = L1 @ M(0, -0.60, 0, r=0.45)
+            B(0, -0.30, 0, 0.40, 0.60, 0.42, pants, g=L2, rough=0.65, tex=3)
+            B(0, -0.60, 0.08, 0.43, 0.23, 0.70, shirt if is_blue else accent, g=L2, rough=0.32)
+            B(0, -0.69, 0.08, 0.44, 0.08, 0.72, white, g=L2, rough=0.25)
+        else:
+            leg_ang = run * i
+            knee_ang = max(0.08, -leg_ang * 0.85) if abs(run) > 0.05 else 0.04
+            L1 = S @ M(i * 0.25, hip, 0, r=leg_ang)
+            B(0, -0.32, 0, 0.42, 0.64, 0.44, pants, g=L1, rough=0.65, tex=3)
+            L2 = L1 @ M(0, -0.62, 0, r=knee_ang)
+            B(0, -0.31, 0, 0.40, 0.60, 0.42, pants, g=L2, rough=0.65, tex=3)
+            B(0, -0.62, 0.08, 0.43, 0.23, 0.70, shirt if is_blue else accent, g=L2, rough=0.32)
+            B(0, -0.71, 0.08, 0.44, 0.08, 0.72, white, g=L2, rough=0.25)
 
-    # Torso articulado desde la cadera (permite inclinación hacia adelante/atrás y giro independiente!)
-    T_lean = lean + 0.10 * abs(run) + 0.015 * breath
+    T_lean = lean + (0.10 * abs(run) if not sitting else 0.0) + 0.015 * breath
     T = S @ M(0, hip, 0, r=T_lean, b=torso_yaw + 0.03 * sin(t * 1.9 + phase))
 
     def A(*a, **kw):
@@ -506,7 +519,6 @@ def draw_character_v2(
     chest_rel = 0.64
     neck_rel = 1.26
 
-    # Torso atlético
     A(0, chest_rel, 0, 1.12, 1.22, 0.62, shirt, rough=0.62, tex=3)
     A(0, chest_rel - 0.54, 0, 1.14, 0.14, 0.64, "1138a8" if is_blue else pants, rough=0.58, tex=3)
 
@@ -519,7 +531,7 @@ def draw_character_v2(
         for i in [-1, 1]:
             A(i * 0.24, neck_rel - 0.22, 0.33, 0.045, 0.22, 0.04, white, rough=0.30)
 
-    # Brazos articulados con micro-balanceo orgánico
+    # Brazos articulados + manos con 4 dedos separados y pulgar (estilo La isla)
     la, ra = arms
     le, re = elbows
     idle_arm = 0.05 * sin(t * 2.5 + phase)
@@ -528,10 +540,13 @@ def draw_character_v2(
         B(0, -0.25, 0, 0.32, 0.52, 0.34, shirt, g=U, rough=0.62, tex=3)
         F = U @ M(0, -0.49, 0, r=elb)
         B(0, -0.23, 0, 0.29, 0.46, 0.30, "1448d6" if is_blue else shirt, g=F, rough=0.62, tex=3)
-        B(0, -0.46, 0.01, 0.27, 0.24, 0.26, skin, g=F, rough=0.44)
-        B(-i * 0.13, -0.43, 0.09, 0.09, 0.12, 0.09, skin, g=F, rough=0.44)
+        # Palma + 4 dedos articulados + pulgar
+        B(0, -0.45, 0.01, 0.25, 0.17, 0.18, skin, g=F, rough=0.44)
+        for fi in range(4):
+            fx = (fi - 1.5) * 0.062
+            B(fx, -0.57, 0.03, 0.048, 0.13, 0.06, skin, g=F, rough=0.44)
+        B(-i * 0.14, -0.46, 0.09, 0.075, 0.11, 0.07, skin, g=F, rough=0.44)
 
-    # Cabeza con micro-movimiento de vida y giro independiente del torso
     HG = T @ M(0, neck_rel + 0.56, 0, r=tilt + 0.02 * sin(t * 2.2 + phase), b=yaw)
 
     def H(*a, **kw):
@@ -551,9 +566,8 @@ def draw_character_v2(
         for i in range(5):
             H((i - 2) * 0.21, 0.39 + 0.04 * sin(i * 7), 0.48, 0.22, 0.18, 0.16, hair, rough=0.50)
 
-    # Parpadeo automático si no se sobreescribe
     auto_blink = 1.0 - exp(-(((t - (1.2 + phase + 3.3 * round((t - 1.2 - phase) / 3.3))) / 0.06) ** 2))
-    eff_blink = min(blink, auto_blink)
+    eff_blink = max(0.0, min(blink, auto_blink) * (1.0 - shut))
     lift = max(0.0, -mood)
     for i in [-1, 1]:
         if eff_blink > 0.15:
@@ -562,8 +576,11 @@ def draw_character_v2(
             H(ex, -0.02, 0.56, 0.155, 0.23 * eff_blink, 0.08, black, 1, rough=0.06)
             H(ex - 0.024, 0.03 * eff_blink, 0.60, 0.060, 0.065 * eff_blink, 0.03, glow_eye, 1)
         else:
-            H(i * 0.24, -0.04, 0.52, 0.28, 0.04, 0.04, black)
-        B(0, 0, 0, 0.30, 0.058, 0.048, hair, g=HG @ M(0.24 * i, 0.17 + 0.06 * lift, 0.57, a=i * (-0.16 * mood + 0.15 * lift)), rough=0.5)
+            H(i * 0.24, -0.04, 0.52, 0.28, 0.045, 0.05, black)
+        # Ojeras visibles cuando tired > 0 (4 días sin dormir)
+        if tired > 0.1:
+            H(i * 0.24, -0.17, 0.518, 0.26, 0.065 * tired, 0.025, "634c75", rough=0.7)
+        B(0, 0, 0, 0.30, 0.058, 0.048, hair, g=HG @ M(0.24 * i, 0.17 + 0.06 * lift - 0.06 * shut, 0.57, a=i * (-0.16 * mood + 0.15 * lift)), rough=0.5)
         H(0.39 * i, -0.20, 0.51, 0.14, 0.045, 0.02, "e6725c", rough=0.6)
 
     if viseme is not None:
