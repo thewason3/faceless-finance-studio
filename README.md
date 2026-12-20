@@ -1,3 +1,5 @@
+**[Red-Motions · Perfil, portada y propuesta para el canal](red-motions/README.md)**
+
 **[BLUE-MOTIONS · Estudio de animación 3D](blue-motions/README.md)** — [Videos](videos/) · [Prueba de cámara](blue-motions/prueba/Tiempo_suspendido.mp4) · [Identidad visual](blue-motions/marca/)
 
 [Skill para agentes · Crear cortos con BLUE](.agents/skills/blue-motions/SKILL.md)
