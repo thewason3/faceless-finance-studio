@@ -13,7 +13,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 | La isla que nos seguía | [61 s · 1080 × 1920](../videos/La_isla_que_nos_seguia.mp4) | [Producción y créditos](isla/README.md) · [Animación](isla/film.py) · [Sonido](isla/score.py) | [Contacto](isla/planos.jpg) |
 | En mi escuela, si mientes te inflas | [49 s · 1080 × 1920](../videos/Si_mientes_te_inflas.mp4) | [Producción](escuela/README.md) · [Animación](escuela/film.py) · [Sonido](escuela/score.py) | [Contacto](escuela/planos.jpg) |
 | La heladería donde pagas con tu estatura | [46 s · 1080 × 1920](../videos/La_heladeria_de_la_estatura.mp4) | [Producción](heladeria/README.md) · [Animación](heladeria/film.py) · [Sonido](heladeria/score.py) | [Contacto](heladeria/planos.jpg) |
-| $10,000,000 sobre mi cabeza (Motor PBR v2) | [52 s · 1080 × 1920](../videos/Diez_millones_sobre_mi_cabeza.mp4) | [Producción](deuda/README.md) · [Animación](deuda/film.py) · [Sonido](deuda/score.py) | [Contacto](deuda/planos.jpg) |
+| $10,000,000 sobre mi cabeza (Motor PBR v2 · dinámico) | [52 s · 1080 × 1920](../videos/Diez_millones_sobre_mi_cabeza_v2.mp4) | [Producción](deuda/README.md) · [Animación](deuda/film.py) · [Sonido](deuda/score.py) | [Contacto](deuda/planos.jpg) |
 | Prueba facial · Puerto | [5,4 s · 1080 × 1920](isla/Prueba_gestos.mp4) | [Gestos](isla/gestos.py) · [Instrucciones](isla/README.md) | Diálogo y reacción |
 | Estudio de movimiento · Tiempo suspendido | [6 s · 720 × 1280](prueba/Tiempo_suspendido.mp4) | [Cámara](prueba/film.py) · [Sonido](prueba/score.py) | [Contacto](prueba/planos.jpg) |
 

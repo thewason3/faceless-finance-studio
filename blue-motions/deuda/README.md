@@ -1,8 +1,8 @@
 # BLUE-MOTIONS · $10,000,000 sobre mi cabeza
 
-**Estado** · Entrega verificada de 52 s (1080 × 1920, 30 fps, Motor 3D PBR v2).
+**Estado** · Entrega verificada **v2 dinámica** de 52 s (1080 × 1920, 30 fps, Motor 3D PBR v2 con 22 planos en movimiento y transiciones *whip-pan* / *zoom-blur*).
 
-[Ver el corto](../../videos/Diez_millones_sobre_mi_cabeza.mp4) · [Portada](portada.png) · [Hoja de planos](planos.jpg) · [Narración](voz.mp3) · [Texto](voz.txt) · [Subtítulos](guion.srt) · [Escenas](film.py) · [Sonido](score.py) · [Visemas](visemas.json)
+[Ver el corto v2 (dinámico)](../../videos/Diez_millones_sobre_mi_cabeza_v2.mp4) · [Versión v1 inicial](../../videos/Diez_millones_sobre_mi_cabeza.mp4) · [Portada](portada.png) · [Hoja de planos](planos.jpg) · [Narración](voz.mp3) · [Texto](voz.txt) · [Subtítulos](guion.srt) · [Escenas](film.py) · [Sonido](score.py) · [Visemas](visemas.json)
 
 ## Historia y puesta en escena
 

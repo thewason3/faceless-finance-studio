@@ -402,6 +402,48 @@ def master_audio_lufs(track, voice, rate=44100, target_lufs=-14.0):
     return np.int16(np.clip(mixed, -0.95, 0.95) * 32767)
 
 
+def elastic_pop(u):
+    """Curva elástica con overshoot para entradas de etiquetas, saltos y gestos."""
+    u = sat(u)
+    if u <= 0.0:
+        return 0.0
+    if u >= 1.0:
+        return 1.0
+    return 1.0 + 0.32 * sin(u * pi * 2.5) * exp(-4.2 * u)
+
+
+def whip_pan_blur(im, amount, vertical=False):
+    """Aplica desenfoque direccional real (whip-pan) en transiciones rápidas de cámara."""
+    if amount <= 0.02:
+        return im
+    arr = np.asarray(im)
+    k = max(3, int(round(im.width * 0.055 * amount)) | 1)
+    kernel = np.zeros((k, k), dtype=np.float32)
+    if vertical:
+        kernel[:, k // 2] = 1.0 / k
+    else:
+        kernel[k // 2, :] = 1.0 / k
+    blurred = cv2.filter2D(arr, -1, kernel)
+    return Image.fromarray(blurred, "RGB")
+
+
+def zoom_blur(im, amount):
+    """Aplica desenfoque radial de velocidad (zoom-blur) para saltos rápidos de escena."""
+    if amount <= 0.02:
+        return im
+    arr = np.asarray(im, dtype=np.float32)
+    h, w = arr.shape[:2]
+    acc = arr.copy()
+    steps = 4
+    for s in range(1, steps + 1):
+        scale = 1.0 + amount * 0.06 * s
+        nw, nh = int(w * scale), int(h * scale)
+        z = cv2.resize(arr, (nw, nh), interpolation=cv2.INTER_LINEAR)
+        x0, y0 = (nw - w) // 2, (nh - h) // 2
+        acc += z[y0 : y0 + h, x0 : x0 + w]
+    return Image.fromarray(np.clip(acc / (steps + 1), 0, 255).astype(np.uint8), "RGB")
+
+
 # Paleta oficial BLUE v2 (joven adulto estilo Roblox moderno, ropa azul)
 # (piel, ropa_principal, cabello, acento/gorra, pantalon)
 BLUE_V2_PALETTE = ("f5a46b", "1a5cff", "171324", "00c8ff", "1d2438")
@@ -423,64 +465,74 @@ def draw_character_v2(
     blink=1.0,
     viseme=None,
     sweat=False,
+    t=0.0,
+    lean=0.0,
+    torso_yaw=0.0,
+    phase=0.0,
 ):
-    """Rig oficial v2 estilo Roblox R15 joven adulto (audiencia 25-38 años).
-
-    Proporción madura (~1:3.6), biseles PBR, codos/rodillas articulados y ropa azul para BLUE.
-    """
+    """Rig oficial v2 estilo Roblox R15 joven adulto con vida constante (respiración, peso, codos/rodillas)."""
     B = studio.box
     skin, shirt, hair, accent, pants = palette
     white, black = "f8faff", "12101f"
     glow_eye = (1.0, -0.96, 0.85)
     neon_cyan = (0.30, -0.95, 1.0)
 
-    inv = 1.0 / sqrt(max(0.65, stretch))
-    S = G @ M(0, 0, 0, sx=inv, sy=stretch, sz=inv)
+    # Vida orgánica constante (respiración + micro-oscilación para que nunca parezca estatua)
+    breath = sin(t * 2.9 + phase)
+    walk_bob = 0.085 * abs(run)
+    dyn_stretch = stretch * (1.0 + 0.014 * breath)
+    inv = 1.0 / sqrt(max(0.65, dyn_stretch))
+    S = G @ M(0, walk_bob, 0, sx=inv, sy=dyn_stretch, sz=inv)
 
-    def A(*a, **kw):
-        B(*a, g=S, **kw)
-
-    hip, chest, neck = 1.32, 1.96, 2.58
-
-    # Piernas estilo Roblox R15 (muslo + pantorrilla articulados + sneakers azul/blanco)
+    hip = 1.32
+    # Piernas estilo Roblox R15 (muslo + pantorrilla con flexión real de rodilla al caminar)
     for i in [-1, 1]:
-        L1 = S @ M(i * 0.25, hip, 0, r=run * i)
+        leg_ang = run * i
+        knee_ang = max(0.08, -leg_ang * 0.85) if abs(run) > 0.05 else 0.04
+        L1 = S @ M(i * 0.25, hip, 0, r=leg_ang)
         B(0, -0.32, 0, 0.42, 0.64, 0.44, pants, g=L1, rough=0.65, tex=3)
-        L2 = L1 @ M(0, -0.62, 0, r=max(0.0, -run * i * 0.65))
+        L2 = L1 @ M(0, -0.62, 0, r=knee_ang)
         B(0, -0.31, 0, 0.40, 0.60, 0.42, pants, g=L2, rough=0.65, tex=3)
-        # Sneakers modernos
         B(0, -0.62, 0.08, 0.43, 0.23, 0.70, shirt if is_blue else accent, g=L2, rough=0.32)
         B(0, -0.71, 0.08, 0.44, 0.08, 0.72, white, g=L2, rough=0.25)
 
-    # Torso atlético (hoodie / chaqueta urbana azul cobalto para BLUE)
-    A(0, chest, 0, 1.12, 1.22, 0.62, shirt, rough=0.62, tex=3)
-    # Cintura / borde inferior del hoodie
-    A(0, chest - 0.54, 0, 1.14, 0.14, 0.64, "1138a8" if is_blue else pants, rough=0.58, tex=3)
+    # Torso articulado desde la cadera (permite inclinación hacia adelante/atrás y giro independiente!)
+    T_lean = lean + 0.10 * abs(run) + 0.015 * breath
+    T = S @ M(0, hip, 0, r=T_lean, b=torso_yaw + 0.03 * sin(t * 1.9 + phase))
+
+    def A(*a, **kw):
+        B(*a, g=T, **kw)
+
+    chest_rel = 0.64
+    neck_rel = 1.26
+
+    # Torso atlético
+    A(0, chest_rel, 0, 1.12, 1.22, 0.62, shirt, rough=0.62, tex=3)
+    A(0, chest_rel - 0.54, 0, 1.14, 0.14, 0.64, "1138a8" if is_blue else pants, rough=0.58, tex=3)
 
     if is_blue:
-        # Bolsillo canguro frontal sutil + franja deportiva lateral + emblema "1" blanco nítido
-        A(0, chest - 0.34, 0.32, 0.62, 0.24, 0.06, "1448d6", rough=0.62, tex=3)
-        A(0, chest + 0.10, 0.33, 0.14, 0.36, 0.05, white, rough=0.25)
-        A(-0.08, chest + 0.22, 0.33, 0.14, 0.10, 0.05, white, rough=0.25)
-        A(0, chest - 0.05, 0.33, 0.28, 0.08, 0.05, white, rough=0.25)
-        # Cuello de sudadera azul + cordones blancos cortos bien separados del "1"
-        A(0, neck - 0.08, 0.0, 0.96, 0.20, 0.68, "1244c7", rough=0.60, tex=3)
+        A(0, chest_rel - 0.34, 0.32, 0.62, 0.24, 0.06, "1448d6", rough=0.62, tex=3)
+        A(0, chest_rel + 0.10, 0.33, 0.14, 0.36, 0.05, white, rough=0.25)
+        A(-0.08, chest_rel + 0.22, 0.33, 0.14, 0.10, 0.05, white, rough=0.25)
+        A(0, chest_rel - 0.05, 0.33, 0.28, 0.08, 0.05, white, rough=0.25)
+        A(0, neck_rel - 0.08, 0.0, 0.96, 0.20, 0.68, "1244c7", rough=0.60, tex=3)
         for i in [-1, 1]:
-            A(i * 0.24, neck - 0.22, 0.33, 0.045, 0.22, 0.04, white, rough=0.30)
+            A(i * 0.24, neck_rel - 0.22, 0.33, 0.045, 0.22, 0.04, white, rough=0.30)
 
-    # Brazos articulados estilo R15 (hombro + antebrazo + mano suave con pulgar)
+    # Brazos articulados con micro-balanceo orgánico
     la, ra = arms
     le, re = elbows
-    for i, ang, elb in [(-1, la, le), (1, ra, re)]:
-        U = S @ M(i * 0.74, chest + 0.44, 0, r=ang, a=i * 0.08)
+    idle_arm = 0.05 * sin(t * 2.5 + phase)
+    for i, ang, elb in [(-1, la + idle_arm, le), (1, ra - idle_arm, re)]:
+        U = T @ M(i * 0.74, chest_rel + 0.44, 0, r=ang, a=i * (0.09 + 0.02 * breath))
         B(0, -0.25, 0, 0.32, 0.52, 0.34, shirt, g=U, rough=0.62, tex=3)
         F = U @ M(0, -0.49, 0, r=elb)
         B(0, -0.23, 0, 0.29, 0.46, 0.30, "1448d6" if is_blue else shirt, g=F, rough=0.62, tex=3)
         B(0, -0.46, 0.01, 0.27, 0.24, 0.26, skin, g=F, rough=0.44)
         B(-i * 0.13, -0.43, 0.09, 0.09, 0.12, 0.09, skin, g=F, rough=0.44)
 
-    # Cabeza proporcionada estilo Roblox estilizado (1.06 x 1.04 x 1.02)
-    HG = S @ M(0, neck + 0.56, 0, r=tilt, b=yaw)
+    # Cabeza con micro-movimiento de vida y giro independiente del torso
+    HG = T @ M(0, neck_rel + 0.56, 0, r=tilt + 0.02 * sin(t * 2.2 + phase), b=yaw)
 
     def H(*a, **kw):
         B(*a, g=HG, **kw)
@@ -493,27 +545,27 @@ def draw_character_v2(
         H(0.54 * i, 0.18, -0.05, 0.10, 0.44, 0.94, hair, rough=0.52)
 
     if is_blue:
-        # Gorra urbana azul cobalto hacia atrás con visera azul eléctrico y placa blanca
         H(0, 0.65, 0, 1.18, 0.26, 1.10, shirt, rough=0.46, tex=3)
         H(-0.04, 0.55, -0.28, 1.32, 0.10, 1.50, "1138a8", rough=0.42, tex=3)
         H(0, 0.67, 0.56, 0.34, 0.11, 0.04, accent, rough=0.22)
         for i in range(5):
             H((i - 2) * 0.21, 0.39 + 0.04 * sin(i * 7), 0.48, 0.22, 0.18, 0.16, hair, rough=0.50)
 
-    # Ojos y cejas expresivos
+    # Parpadeo automático si no se sobreescribe
+    auto_blink = 1.0 - exp(-(((t - (1.2 + phase + 3.3 * round((t - 1.2 - phase) / 3.3))) / 0.06) ** 2))
+    eff_blink = min(blink, auto_blink)
     lift = max(0.0, -mood)
     for i in [-1, 1]:
-        if blink > 0.15:
-            H(i * 0.24, -0.02, 0.51, 0.28, 0.30 * blink * (1 + 0.12 * lift), 0.10, white, 1, rough=0.10)
-            ex = i * 0.23 + 0.05 * look
-            H(ex, -0.02, 0.56, 0.155, 0.23 * blink, 0.08, black, 1, rough=0.06)
-            H(ex - 0.024, 0.03 * blink, 0.60, 0.060, 0.065 * blink, 0.03, glow_eye, 1)
+        if eff_blink > 0.15:
+            H(i * 0.24, -0.02, 0.51, 0.28, 0.30 * eff_blink * (1 + 0.12 * lift), 0.10, white, 1, rough=0.10)
+            ex = i * 0.23 + 0.055 * look
+            H(ex, -0.02, 0.56, 0.155, 0.23 * eff_blink, 0.08, black, 1, rough=0.06)
+            H(ex - 0.024, 0.03 * eff_blink, 0.60, 0.060, 0.065 * eff_blink, 0.03, glow_eye, 1)
         else:
             H(i * 0.24, -0.04, 0.52, 0.28, 0.04, 0.04, black)
         B(0, 0, 0, 0.30, 0.058, 0.048, hair, g=HG @ M(0.24 * i, 0.17 + 0.06 * lift, 0.57, a=i * (-0.16 * mood + 0.15 * lift)), rough=0.5)
         H(0.39 * i, -0.20, 0.51, 0.14, 0.045, 0.02, "e6725c", rough=0.6)
 
-    # Boca (por visema o emoción)
     if viseme is not None:
         h, w = viseme_from_char(viseme)
     else:
@@ -531,5 +583,5 @@ def draw_character_v2(
             H(x, y - 0.28 * d, 0.541, w / 18, 0.24 * d, 0.012, "f25c7a", rough=0.25)
 
     if sweat:
-        H(0.46, 0.08, 0.56, 0.09, 0.16, 0.08, neon_cyan, 1)
+        H(0.46, 0.12 - 0.34 * ((t * 1.6 + phase) % 1), 0.56, 0.09, 0.16, 0.08, neon_cyan, 1)
 
