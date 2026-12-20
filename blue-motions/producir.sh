@@ -12,8 +12,9 @@ case $ep in
   suenos) size=1080x1920; seconds=69; crf=17; fps=30 ;;
   isla) size=1080x1920; seconds=61; crf=22; fps=30 ;;
   escuela) size=1080x1920; seconds=49; crf=19; fps=30 ;;
+  heladeria) size=1080x1920; seconds=46; crf=19; fps=30 ;;
   prueba) size=720x1280; seconds=6; crf=17 ;;
-  *) echo "Uso: bash producir.sh {penal|sol|prueba|tiempo|suenos|isla|escuela} [check|video]" >&2; exit 2 ;;
+  *) echo "Uso: bash producir.sh {penal|sol|prueba|tiempo|suenos|isla|escuela|heladeria} [check|video]" >&2; exit 2 ;;
 esac
 [[ $mode == check || $mode == video ]] || exit 2
 mkdir -p "salida/$ep"
@@ -26,7 +27,7 @@ if [[ $mode == check ]]; then
   python "$src/film.py" check
   exit
 fi
-if [[ $ep == sol || $ep == tiempo || $ep == suenos || $ep == isla || $ep == escuela ]]; then
+if [[ $ep == sol || $ep == tiempo || $ep == suenos || $ep == isla || $ep == escuela || $ep == heladeria ]]; then
   ffmpeg -v error -y -i "$src/voz.mp3" -ac 1 -ar 44100 voice.wav
 fi
 python "$src/score.py"
