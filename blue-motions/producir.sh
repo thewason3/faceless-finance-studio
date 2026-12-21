@@ -15,8 +15,9 @@ case $ep in
   heladeria) size=1080x1920; seconds=46; crf=19; fps=30 ;;
   deuda) size=1080x1920; seconds=52; crf=19; fps=30 ;;
   insomnio) size=1080x1920; seconds=57; crf=19; fps=30 ;;
+  boton) size=720x1280; seconds=48; crf=17 ;;
   prueba) size=720x1280; seconds=6; crf=17 ;;
-  *) echo "Uso: bash producir.sh {penal|sol|prueba|tiempo|suenos|isla|escuela|heladeria|deuda|insomnio} [check|video]" >&2; exit 2 ;;
+  *) echo "Uso: bash producir.sh {penal|sol|prueba|tiempo|suenos|isla|escuela|heladeria|deuda|insomnio|boton} [check|video]" >&2; exit 2 ;;
 esac
 [[ $mode == check || $mode == video ]] || exit 2
 mkdir -p "salida/$ep"
@@ -34,7 +35,10 @@ if [[ $ep == sol || $ep == tiempo || $ep == suenos || $ep == isla || $ep == escu
 fi
 python "$src/score.py"
 ffmpeg_opts=(-v error -y -f rawvideo -pix_fmt rgb24 -s "$size" -r "$fps" -i -)
-python "$src/film.py" | ffmpeg "${ffmpeg_opts[@]}" -i mix.wav -c:v libx264 -preset veryfast -pix_fmt yuv420p -crf "$crf" -c:a aac -b:a 192k -movflags +faststart nuevo.mp4
+acabado() {
+  if [[ $ep == boton ]]; then python "$src/optica.py"; else cat; fi
+}
+python "$src/film.py" | acabado | ffmpeg "${ffmpeg_opts[@]}" -i mix.wav -c:v libx264 -preset veryfast -pix_fmt yuv420p -crf "$crf" -c:a aac -b:a 192k -movflags +faststart nuevo.mp4
 ffmpeg -v error -xerror -i nuevo.mp4 -map 0:v -map 0:a -f null -
 python - "$seconds" "$size" "$fps" <<'PY'
 import json, subprocess, sys
