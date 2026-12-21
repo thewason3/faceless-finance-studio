@@ -35,10 +35,12 @@ if [[ $ep == sol || $ep == tiempo || $ep == suenos || $ep == isla || $ep == escu
 fi
 python "$src/score.py"
 ffmpeg_opts=(-v error -y -f rawvideo -pix_fmt rgb24 -s "$size" -r "$fps" -i -)
+audio_opts=(-b:a 192k)
+if [[ $ep == boton ]]; then audio_opts=(-b:a 256k -af alimiter=limit=0.48:attack=5:release=80:level=0:latency=1); fi
 acabado() {
   if [[ $ep == boton ]]; then python "$src/optica.py"; else cat; fi
 }
-python "$src/film.py" | acabado | ffmpeg "${ffmpeg_opts[@]}" -i mix.wav -c:v libx264 -preset veryfast -pix_fmt yuv420p -crf "$crf" -c:a aac -b:a 192k -movflags +faststart nuevo.mp4
+python "$src/film.py" | acabado | ffmpeg "${ffmpeg_opts[@]}" -i mix.wav -c:v libx264 -preset veryfast -pix_fmt yuv420p -crf "$crf" -c:a aac "${audio_opts[@]}" -movflags +faststart nuevo.mp4
 ffmpeg -v error -xerror -i nuevo.mp4 -map 0:v -map 0:a -f null -
 python - "$seconds" "$size" "$fps" <<'PY'
 import json, subprocess, sys

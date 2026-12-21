@@ -57,3 +57,5 @@ python ../.agents/skills/blue-motions/scripts/verificar.py salida/boton/boton.mp
 ## Pauta para próximos episodios
 
 Antes de cada producción, contrastar una mejora técnica con un plano anterior, probarla a escala de teléfono y documentar qué cambia. En esta historia se compararon Insomnio y Deuda con el puente, la aproximación al botón y el rostro envejecido. La siguiente prueba debería fijar los pies al pavimento durante cada apoyo y usar objetivos de agarre compartidos para las dos manos.
+
+La prueba final se verificó por decodificación completa y revisión visual de muestras. Contiene 1152 cuadros y 32 bloques de subtítulos. Tras limitar los transitorios y codificar AAC a 256 kbps se midieron −16,6 LUFS y −3 dBTP.
