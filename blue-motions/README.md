@@ -27,6 +27,10 @@ La prueba explora el episodio 02. [Guion y plan de escenas del episodio 02](tiem
 **Control de manos** — Revisar dedos, muñeca y objetos en movimiento en el MP4 a tamaño completo. Mantener las manos fuera de barridos de desenfoque y subtítulos cuando cuenten la acción.
 
 
+## En desarrollo
+
+[Compré a mi mejor amigo por un peso](oferta/README.md) · [Referencias externas y prueba de audiencia](oferta/competencia.md) · [Guion propuesto](oferta/voz.txt)
+
 ## Encargar un episodio a otro agente
 
 Abre el repositorio completo. En un agente compatible, usa `$blue-motions`. En otros agentes, abre [SKILL.md](../.agents/skills/blue-motions/SKILL.md) y sigue sus referencias. La skill utiliza el motor y las herramientas de este repositorio.
