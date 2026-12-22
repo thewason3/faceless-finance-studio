@@ -6,6 +6,7 @@ ep=${1:-}
 mode=${2:-video}
 fps=24
 case $ep in
+  boton2) exec bash boton2/render.sh "${2:-todo}" ;;
   penal) size=720x1280; seconds=22; crf=16 ;;
   sol) size=1080x1920; seconds=53; crf=17 ;;
   tiempo) size=1080x1920; seconds=56; crf=20 ;;
@@ -17,7 +18,7 @@ case $ep in
   insomnio) size=1080x1920; seconds=57; crf=19; fps=30 ;;
   boton) size=720x1280; seconds=48; crf=17 ;;
   prueba) size=720x1280; seconds=6; crf=17 ;;
-  *) echo "Uso: bash producir.sh {penal|sol|prueba|tiempo|suenos|isla|escuela|heladeria|deuda|insomnio|boton} [check|video]" >&2; exit 2 ;;
+  *) echo "Uso: bash producir.sh {penal|sol|prueba|tiempo|suenos|isla|escuela|heladeria|deuda|insomnio|boton|boton2} [check|video]" >&2; exit 2 ;;
 esac
 [[ $mode == check || $mode == video ]] || exit 2
 mkdir -p "salida/$ep"

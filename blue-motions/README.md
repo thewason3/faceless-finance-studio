@@ -16,6 +16,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 | $10,000,000 sobre mi cabeza (Motor PBR v2 · dinámico) | [52 s · 1080 × 1920](../videos/Diez_millones_sobre_mi_cabeza_v2.mp4) | [Producción](deuda/README.md) · [Animación](deuda/film.py) · [Sonido](deuda/score.py) | [Contacto](deuda/planos.jpg) |
 | En esta ciudad está prohibido dormir | [57 s · 1080 × 1920](../videos/Prohibido_dormir.mp4) | [Producción](insomnio/README.md) · [Animación](insomnio/film.py) · [Sonido](insomnio/score.py) | [Contacto](insomnio/planos.jpg) |
 | ¿Qué harías tú? · El botón de los 46 años | [Prueba sin narración · 48 s](../videos/BLUE_Boton_46_previo.mp4) | [Producción](boton/README.md) · [Portada](boton/portada.png) | [Planos](boton/planos.jpg) |
+| El botón de los 46 años · Voz de BLUE | [50 s · 1080 × 1920 · 30 fps](../videos/BLUE_El_boton_de_los_46_anos.mp4) | [Producción final](boton2/README.md) · [Audio](boton2/voz.mp3) | [Planos](boton2/planos.jpg) |
 | Prueba facial · Puerto | [5,4 s · 1080 × 1920](isla/Prueba_gestos.mp4) | [Gestos](isla/gestos.py) · [Instrucciones](isla/README.md) | Diálogo y reacción |
 | Estudio de movimiento · Tiempo suspendido | [6 s · 720 × 1280](prueba/Tiempo_suspendido.mp4) | [Cámara](prueba/film.py) · [Sonido](prueba/score.py) | [Contacto](prueba/planos.jpg) |
 

@@ -10,7 +10,7 @@ def marca(t):
     return f"00:{minutos:02}:{seg:02},{ms:03}"
 
 
-for proyecto, nombre, final in [("penal", "lines", 22), ("sol", "subs", 53), ("tiempo", "subs", 56), ("suenos", "subs", 69), ("isla", "subs", 61), ("escuela", "subs", 49), ("heladeria", "subs", 46), ("deuda", "subs", 52), ("insomnio", "subs", 57), ("boton", "subs", 48)]:
+for proyecto, nombre, final in [("penal", "lines", 22), ("sol", "subs", 53), ("tiempo", "subs", 56), ("suenos", "subs", 69), ("isla", "subs", 61), ("escuela", "subs", 49), ("heladeria", "subs", 46), ("deuda", "subs", 52), ("insomnio", "subs", 57), ("boton", "subs", 48), ("boton2", "subs", 50)]:
     ruta = Path(__file__).parent / proyecto
     arbol = ast.parse((ruta / "film.py").read_text(encoding="utf8"))
     origen = next(
