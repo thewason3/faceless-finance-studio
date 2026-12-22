@@ -19,6 +19,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 | El botón de los 46 años · Voz de BLUE | [50 s · 1080 × 1920 · 30 fps](../videos/BLUE_El_boton_de_los_46_anos.mp4) | [Producción final](boton2/README.md) · [Audio](boton2/voz.mp3) | [Planos](boton2/planos.jpg) |
 | En este pueblo te caes al cielo | [53 s · 1080 × 1920 · 30 fps](../videos/BLUE_Te_caes_al_cielo.mp4) | [Producción](gravedad/README.md) · [Portada](gravedad/portada.png) | [Planos](gravedad/planos.jpg) |
 | ¿Cómo le meto un gol a 1.024 porteros? | [38 s · 1080 × 1920 · 30 fps](../videos/BLUE_1024_porteros.mp4) | [Producción](porteros/README.md) · [Portada](porteros/portada.png) | [Planos](porteros/planos.jpg) |
+| Desperté y era el único habitante de mi ciudad | [56 s · 1080 × 1920 · 30 fps](../videos/BLUE_Ciudad_vacia.mp4) | [Producción](solo/README.md) · [Portada](solo/portada.png) | [Planos](solo/planos.jpg) |
 | Prueba facial · Puerto | [5,4 s · 1080 × 1920](isla/Prueba_gestos.mp4) | [Gestos](isla/gestos.py) · [Instrucciones](isla/README.md) | Diálogo y reacción |
 | Estudio de movimiento · Tiempo suspendido | [6 s · 720 × 1280](prueba/Tiempo_suspendido.mp4) | [Cámara](prueba/film.py) · [Sonido](prueba/score.py) | [Contacto](prueba/planos.jpg) |
 
@@ -61,6 +62,7 @@ Conservamos al protagonista de gorra roja y las herramientas. Diseñamos desde c
 | El botón de los 46 años | Metro de luz ámbar y puente de acero rojo bajo la lluvia | El botón detiene el tráfico mientras el rostro de BLUE envejece al rescatar a su hermana |
 | En este pueblo te caes al cielo | Aldea de tejados rojos y plaza de cúpulas turquesas | La gravedad eleva a BLUE, la cámara gira con él y los dos pueblos se enfrentan a través de las nubes |
 | El reto de los 1.024 porteros | Estadio de playa al atardecer y defensa verde lima | La cámara revela la multitud, sigue la chilena y baja hasta la línea para la atajada |
+| Desperté solo | Avenida de cristal azul, tienda de dulces, parque y azotea índigo | Una grúa de cámara revela el cruce vacío y las bengalas conectan las ciudades |
 | Prueba del tiempo | Puente flotante, esferas de reloj verde petróleo y engranajes de latón | Una órbita revela que las agujas y la lluvia se han detenido |
 
 Antes del render largo, comparar sin sonido ni texto los planos de inicio, clímax y cierre con las hojas de los episodios anteriores. Si parecen intercambiables, rediseñar la secuencia. Guardar en esta tabla qué hace única a la nueva historia. Esta regla creativa no garantiza resultados de audiencia ni de monetización.
