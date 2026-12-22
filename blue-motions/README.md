@@ -17,6 +17,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 | En esta ciudad está prohibido dormir | [57 s · 1080 × 1920](../videos/Prohibido_dormir.mp4) | [Producción](insomnio/README.md) · [Animación](insomnio/film.py) · [Sonido](insomnio/score.py) | [Contacto](insomnio/planos.jpg) |
 | ¿Qué harías tú? · El botón de los 46 años | [Prueba sin narración · 48 s](../videos/BLUE_Boton_46_previo.mp4) | [Producción](boton/README.md) · [Portada](boton/portada.png) | [Planos](boton/planos.jpg) |
 | El botón de los 46 años · Voz de BLUE | [50 s · 1080 × 1920 · 30 fps](../videos/BLUE_El_boton_de_los_46_anos.mp4) | [Producción final](boton2/README.md) · [Audio](boton2/voz.mp3) | [Planos](boton2/planos.jpg) |
+| En este pueblo te caes al cielo | [53 s · 1080 × 1920 · 30 fps](../videos/BLUE_Te_caes_al_cielo.mp4) | [Producción](gravedad/README.md) · [Portada](gravedad/portada.png) | [Planos](gravedad/planos.jpg) |
 | Prueba facial · Puerto | [5,4 s · 1080 × 1920](isla/Prueba_gestos.mp4) | [Gestos](isla/gestos.py) · [Instrucciones](isla/README.md) | Diálogo y reacción |
 | Estudio de movimiento · Tiempo suspendido | [6 s · 720 × 1280](prueba/Tiempo_suspendido.mp4) | [Cámara](prueba/film.py) · [Sonido](prueba/score.py) | [Contacto](prueba/planos.jpg) |
 
@@ -52,6 +53,7 @@ Conservamos al protagonista de gorra roja y las herramientas. Diseñamos desde c
 | $10,000,000 sobre mi cabeza | Avenida urbana al atardecer dorado y oficina corporativa de madera y cristal (Motor PBR v2) | Números flotantes sobre cabezas (`$50`, `$0`, `$10,000,000`) guían a BLUE hasta el escritorio del jefe y el contador sube a `$10,000,050` en vivo |
 | En esta ciudad está prohibido dormir | Ciudad nocturna 24/7 bajo reflectores y drones, azotea oscura y valle orgánico real al amanecer dorado | Un dron hace desaparecer al vecino dejando caer su taza, BLUE huye a la azotea, cierra los ojos y despierta fuera de la cúpula |
 | El botón de los 46 años | Metro de luz ámbar y puente de acero rojo bajo la lluvia | El botón detiene el tráfico mientras el rostro de BLUE envejece al rescatar a su hermana |
+| En este pueblo te caes al cielo | Aldea de tejados rojos y plaza de cúpulas turquesas | La gravedad eleva a BLUE, la cámara gira con él y los dos pueblos se enfrentan a través de las nubes |
 | Prueba del tiempo | Puente flotante, esferas de reloj verde petróleo y engranajes de latón | Una órbita revela que las agujas y la lluvia se han detenido |
 
 Antes del render largo, comparar sin sonido ni texto los planos de inicio, clímax y cierre con las hojas de los episodios anteriores. Si parecen intercambiables, rediseñar la secuencia. Guardar en esta tabla qué hace única a la nueva historia. Esta regla creativa no garantiza resultados de audiencia ni de monetización.
