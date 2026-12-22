@@ -6,6 +6,7 @@ ep=${1:-}
 mode=${2:-video}
 fps=24
 case $ep in
+  porteros) size=1080x1920; seconds=38; crf=18; fps=30 ;;
   gravedad) size=1080x1920; seconds=53; crf=19; fps=30 ;;
   boton2) exec bash boton2/render.sh "${2:-todo}" ;;
   penal) size=720x1280; seconds=22; crf=16 ;;
@@ -19,7 +20,7 @@ case $ep in
   insomnio) size=1080x1920; seconds=57; crf=19; fps=30 ;;
   boton) size=720x1280; seconds=48; crf=17 ;;
   prueba) size=720x1280; seconds=6; crf=17 ;;
-  *) echo "Uso: bash producir.sh {penal|sol|prueba|tiempo|suenos|isla|escuela|heladeria|deuda|insomnio|boton|boton2|gravedad} [check|video]" >&2; exit 2 ;;
+  *) echo "Uso: bash producir.sh {penal|sol|prueba|tiempo|suenos|isla|escuela|heladeria|deuda|insomnio|boton|boton2|gravedad|porteros} [check|video]" >&2; exit 2 ;;
 esac
 [[ $mode == check || $mode == video ]] || exit 2
 mkdir -p "salida/$ep"
@@ -38,7 +39,7 @@ fi
 python "$src/score.py"
 ffmpeg_opts=(-v error -y -f rawvideo -pix_fmt rgb24 -s "$size" -r "$fps" -i -)
 audio_opts=(-b:a 192k)
-if [[ $ep == gravedad ]]; then audio_opts=(-b:a 256k -maxrate 13M -bufsize 18M); fi
+if [[ $ep == gravedad || $ep == porteros ]]; then audio_opts=(-b:a 256k -maxrate 13M -bufsize 18M); fi
 if [[ $ep == boton ]]; then audio_opts=(-b:a 256k -af alimiter=limit=0.48:attack=5:release=80:level=0:latency=1); fi
 acabado() {
   if [[ $ep == boton ]]; then python "$src/optica.py"; else cat; fi
