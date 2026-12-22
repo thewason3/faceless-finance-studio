@@ -25,6 +25,8 @@ La prueba explora el episodio 02. [Guion y plan de escenas del episodio 02](tiem
 
 **Control de manos** — Revisar dedos, muñeca y objetos en movimiento en el MP4 a tamaño completo. Mantener las manos fuera de barridos de desenfoque y subtítulos cuando cuenten la acción.
 
+**En preproducción** · [¿Cómo le meto un gol a 1.024 porteros?](porteros/README.md)
+
 ## Encargar un episodio a otro agente
 
 Abre el repositorio completo. En un agente compatible, usa `$blue-motions`. En otros agentes, abre [SKILL.md](../.agents/skills/blue-motions/SKILL.md) y sigue sus referencias. La skill utiliza el motor y las herramientas de este repositorio.
