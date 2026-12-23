@@ -1,6 +1,6 @@
 # Navidad con BLUE · 23 de diciembre de 2026
 
-Preproducción. Dos tomas independientes con la voz habitual de BLUE. Los tiempos se adaptarán a los MP3. Horarios de prueba en Ciudad de México, elegida por el público mexicano de las capturas históricas. No hay datos horarios actuales ni ingresos garantizados.
+[Deseos terminado](deseos/README.md). Santa sigue en preproducción. Horarios de prueba en Ciudad de México, elegida por el público mexicano de las capturas históricas. No hay datos horarios actuales ni ingresos garantizados.
 
 ## 13:00 · En mi mundo todos los deseos de Navidad se cumplen 🎄🦖
 

@@ -21,6 +21,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 | ¿Cómo le meto un gol a 1.024 porteros? | [38 s · 1080 × 1920 · 30 fps](../videos/BLUE_1024_porteros.mp4) | [Producción](porteros/README.md) · [Portada](porteros/portada.png) | [Planos](porteros/planos.jpg) |
 | Desperté y era el único habitante de mi ciudad | [56 s · 1080 × 1920 · 30 fps](../videos/BLUE_Ciudad_vacia.mp4) | [Producción](solo/README.md) · [Portada](solo/portada.png) | [Planos](solo/planos.jpg) |
 | ¿Puedo marcar un gol desde el espacio? | [53,4 s · 1080 × 1920 · 30 fps](../videos/BLUE_Gol_desde_el_espacio.mp4) | [Producción](orbita/README.md) · [Portada](orbita/portada.png) | [Capturas](orbita/revision.jpg) |
+| En mi mundo todos los deseos de Navidad se cumplen | [48,4 s · 1080 × 1920 · 30 fps](../videos/BLUE_Navidad_deseos.mp4) | [Producción](navidad/deseos/README.md) · [Portada](navidad/deseos/portada.png) | [Capturas](navidad/deseos/revision.jpg) |
 | Prueba facial · Puerto | [5,4 s · 1080 × 1920](isla/Prueba_gestos.mp4) | [Gestos](isla/gestos.py) · [Instrucciones](isla/README.md) | Diálogo y reacción |
 | Estudio de movimiento · Tiempo suspendido | [6 s · 720 × 1280](prueba/Tiempo_suspendido.mp4) | [Cámara](prueba/film.py) · [Sonido](prueba/score.py) | [Contacto](prueba/planos.jpg) |
 
@@ -31,7 +32,7 @@ La prueba explora el episodio 02. [Guion y plan de escenas del episodio 02](tiem
 
 ## En desarrollo
 
-[Navidad con BLUE · Deseos y Santa](navidad/README.md) · Dos guiones para grabar
+[Navidad con BLUE · Deseos y Santa](navidad/README.md) · Deseos terminado · Santa en preproducción
 
 [Compré a mi mejor amigo por un peso](oferta/README.md) · [Referencias externas y prueba de audiencia](oferta/competencia.md) · [Guion propuesto](oferta/voz.txt)
 
@@ -67,6 +68,7 @@ Conservamos al protagonista de gorra roja y las herramientas. Diseñamos desde c
 | El reto de los 1.024 porteros | Estadio de playa al atardecer y defensa verde lima | La cámara revela la multitud, sigue la chilena y baja hasta la línea para la atajada |
 | Desperté solo | Avenida de cristal azul, tienda de dulces, parque y azotea índigo | Una grúa de cámara revela el cruce vacío y las bengalas conectan las ciudades |
 | Gol desde el espacio | Estadio verde entre torres, ala de avión y Tierra azul | Cuatro tiros desde alturas crecientes y un portero que reconoce el mismo rebote |
+| Deseos de Navidad | Casa alpina, patio nevado y pinos iluminados | La cámara pasa del ojo del dinosaurio al regalo y revela el tamaño de su madre |
 | Prueba del tiempo | Puente flotante, esferas de reloj verde petróleo y engranajes de latón | Una órbita revela que las agujas y la lluvia se han detenido |
 
 Antes del render largo, comparar sin sonido ni texto los planos de inicio, clímax y cierre con las hojas de los episodios anteriores. Si parecen intercambiables, rediseñar la secuencia. Guardar en esta tabla qué hace única a la nueva historia. Esta regla creativa no garantiza resultados de audiencia ni de monetización.

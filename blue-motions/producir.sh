@@ -6,6 +6,7 @@ ep=${1:-}
 mode=${2:-video}
 fps=24
 case $ep in
+  navidad/deseos) size=1080x1920; seconds=48.4; crf=18; fps=30 ;;
   orbita) size=1080x1920; seconds=53.4; crf=18; fps=30 ;;
   solo) size=1080x1920; seconds=56; crf=18; fps=30 ;;
   porteros) size=1080x1920; seconds=38; crf=18; fps=30 ;;
@@ -22,7 +23,7 @@ case $ep in
   insomnio) size=1080x1920; seconds=57; crf=19; fps=30 ;;
   boton) size=720x1280; seconds=48; crf=17 ;;
   prueba) size=720x1280; seconds=6; crf=17 ;;
-  *) echo "Uso: bash producir.sh {penal|sol|prueba|tiempo|suenos|isla|escuela|heladeria|deuda|insomnio|boton|boton2|gravedad|porteros|solo|orbita} [check|video]" >&2; exit 2 ;;
+  *) echo "Uso: bash producir.sh {penal|sol|prueba|tiempo|suenos|isla|escuela|heladeria|deuda|insomnio|boton|boton2|gravedad|porteros|solo|orbita|navidad/deseos} [check|video]" >&2; exit 2 ;;
 esac
 [[ $mode == check || $mode == video ]] || exit 2
 mkdir -p "salida/$ep"
@@ -41,7 +42,7 @@ fi
 python "$src/score.py"
 ffmpeg_opts=(-v error -y -f rawvideo -pix_fmt rgb24 -s "$size" -r "$fps" -i -)
 audio_opts=(-b:a 192k)
-if [[ $ep == gravedad || $ep == solo || $ep == orbita || $ep == porteros ]]; then audio_opts=(-b:a 256k -maxrate 13M -bufsize 18M); fi
+if [[ $ep == gravedad || $ep == solo || $ep == navidad/deseos || $ep == orbita || $ep == porteros ]]; then audio_opts=(-b:a 256k -maxrate 13M -bufsize 18M); fi
 if [[ $ep == boton ]]; then audio_opts=(-b:a 256k -af alimiter=limit=0.48:attack=5:release=80:level=0:latency=1); fi
 acabado() {
   if [[ $ep == boton ]]; then python "$src/optica.py"; else cat; fi
@@ -56,5 +57,5 @@ v,a=streams
 if (v['codec_name'],a['codec_name'],v['nb_frames'],f"{v['width']}x{v['height']}") != ('h264','aac',str(round(duration*int(sys.argv[3]))),sys.argv[2]) or any(abs(float(s['duration'])-duration)>.05 for s in streams):
     raise SystemExit('Revisar duración, códecs o dimensiones')
 PY
-mv nuevo.mp4 "$ep.mp4"
-echo "$PWD/$ep.mp4"
+mv nuevo.mp4 "${ep##*/}.mp4"
+echo "$PWD/${ep##*/}.mp4"
