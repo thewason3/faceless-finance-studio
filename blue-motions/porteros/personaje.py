@@ -26,6 +26,7 @@ def draw_character_v2(
     shut=0.0,
     sitting=False,
     gait=None,
+    arm_curl=0.0,
 ):
     """Rig oficial v2 estilo Roblox R15 joven adulto con vida constante, dedos articulados, ojeras y párpados."""
     B = studio.box
@@ -168,6 +169,8 @@ def draw_character_v2(
             B(i * 0.125, -0.25, 0.166, 0.052, 0.49, 0.027, white, g=U)
             B(0, -0.396, 0, 0.33, 0.062, 0.351, white, g=U)
         F = U @ M(0, -0.49, 0, r=elb)
+        if arm_curl and i == 1:
+            F = F @ M(a=-arm_curl)
         B(
             0,
             -0.23,

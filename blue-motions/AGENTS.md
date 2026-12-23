@@ -13,3 +13,7 @@ Priorizar la retención desde el primer fotograma en cada corto. Diseñar juntos
 ## Actuación facial
 
 En diálogos visibles, sincronizar la forma de la boca con las sílabas y las pausas. Distinguir la voz en off del habla en escena. Animar también a quien escucha con mirada, cejas, parpadeos y gestos de cabeza acordes a cada emoción. Revisar los primeros planos con audio y en silencio. Ver la prueba de isla/gestos.py.
+
+## Evolución de cada estreno
+
+El creador quiere seguir mejorando incluso cuando una entrega funciona. Elegir una mejora concreta, comprobarla en el MP4 y documentar el resultado y el siguiente punto débil. Contrastar las portadas y los títulos recientes antes de proponer otros. Cambiar composición, protagonista visual y construcción de la frase cuando repitan un patrón. Evitar promesas de monetización o alcance.

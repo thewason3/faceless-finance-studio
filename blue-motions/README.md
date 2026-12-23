@@ -22,6 +22,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 | Desperté y era el único habitante de mi ciudad | [56 s · 1080 × 1920 · 30 fps](../videos/BLUE_Ciudad_vacia.mp4) | [Producción](solo/README.md) · [Portada](solo/portada.png) | [Planos](solo/planos.jpg) |
 | ¿Puedo marcar un gol desde el espacio? | [53,4 s · 1080 × 1920 · 30 fps](../videos/BLUE_Gol_desde_el_espacio.mp4) | [Producción](orbita/README.md) · [Portada](orbita/portada.png) | [Capturas](orbita/revision.jpg) |
 | En mi mundo todos los deseos de Navidad se cumplen | [48,4 s · 1080 × 1920 · 30 fps](../videos/BLUE_Navidad_deseos.mp4) | [Producción](navidad/deseos/README.md) · [Portada](navidad/deseos/portada.png) | [Capturas](navidad/deseos/revision.jpg) |
+| Santa, a este ritmo terminamos en julio | [43,2 s · 1080 × 1920 · 30 fps](../videos/BLUE_Santa_julio.mp4) | [Producción](navidad/santa/README.md) · [Portada](navidad/santa/portada.png) | [Capturas](navidad/santa/revision.jpg) |
 | Prueba facial · Puerto | [5,4 s · 1080 × 1920](isla/Prueba_gestos.mp4) | [Gestos](isla/gestos.py) · [Instrucciones](isla/README.md) | Diálogo y reacción |
 | Estudio de movimiento · Tiempo suspendido | [6 s · 720 × 1280](prueba/Tiempo_suspendido.mp4) | [Cámara](prueba/film.py) · [Sonido](prueba/score.py) | [Contacto](prueba/planos.jpg) |
 
@@ -30,9 +31,15 @@ La prueba explora el episodio 02. [Guion y plan de escenas del episodio 02](tiem
 **Control de manos** — Revisar dedos, muñeca y objetos en movimiento en el MP4 a tamaño completo. Mantener las manos fuera de barridos de desenfoque y subtítulos cuando cuenten la acción.
 
 
-## En desarrollo
+[Especial de Navidad con BLUE · Deseos y Santa](navidad/README.md)
 
-[Navidad con BLUE · Deseos y Santa](navidad/README.md) · Deseos terminado · Santa en preproducción
+## Mejora continua
+
+En cada episodio, elegir un detalle del anterior que se pueda mejorar. Probarlo en movimiento y comprobarlo en el archivo comprimido, también en pantalla pequeña. Registrar en el README del corto qué cambió y qué falta por pulir.
+
+Comparar título y portada con los últimos estrenos. Variar el punto de vista, la silueta, el color dominante y el tipo de frase según el conflicto. Para Santa elegimos una réplica de BLUE y un reloj comestible. La identidad puede seguir en los personajes. La originalidad también debe verse en el guion y la puesta en escena. [Política de monetización de YouTube](https://support.google.com/youtube/answer/1311392?hl=es).
+
+## En desarrollo
 
 [Compré a mi mejor amigo por un peso](oferta/README.md) · [Referencias externas y prueba de audiencia](oferta/competencia.md) · [Guion propuesto](oferta/voz.txt)
 
@@ -69,6 +76,7 @@ Conservamos al protagonista de gorra roja y las herramientas. Diseñamos desde c
 | Desperté solo | Avenida de cristal azul, tienda de dulces, parque y azotea índigo | Una grúa de cámara revela el cruce vacío y las bengalas conectan las ciudades |
 | Gol desde el espacio | Estadio verde entre torres, ala de avión y Tierra azul | Cuatro tiros desde alturas crecientes y un portero que reconoce el mismo rebote |
 | Deseos de Navidad | Casa alpina, patio nevado y pinos iluminados | La cámara pasa del ojo del dinosaurio al regalo y revela el tamaño de su madre |
+| Santa en julio | Puerto nevado y dos paradas para merendar | De una galleta que da la hora a una formación aérea de trineos y un doble de BLUE |
 | Prueba del tiempo | Puente flotante, esferas de reloj verde petróleo y engranajes de latón | Una órbita revela que las agujas y la lluvia se han detenido |
 
 Antes del render largo, comparar sin sonido ni texto los planos de inicio, clímax y cierre con las hojas de los episodios anteriores. Si parecen intercambiables, rediseñar la secuencia. Guardar en esta tabla qué hace única a la nueva historia. Esta regla creativa no garantiza resultados de audiencia ni de monetización.

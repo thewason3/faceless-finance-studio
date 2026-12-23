@@ -1,6 +1,6 @@
 # Navidad con BLUE · 23 de diciembre de 2026
 
-[Deseos terminado](deseos/README.md). Santa sigue en preproducción. Horarios de prueba en Ciudad de México, elegida por el público mexicano de las capturas históricas. No hay datos horarios actuales ni ingresos garantizados.
+[Deseos terminado](deseos/README.md). [Santa terminado](santa/README.md). Horarios de prueba en Ciudad de México, elegida por el público mexicano de las capturas históricas. No hay datos horarios actuales ni ingresos garantizados.
 
 ## 13:00 · En mi mundo todos los deseos de Navidad se cumplen 🎄🦖
 
@@ -16,15 +16,15 @@ Descripción sugerida · Guardé mi último deseo por si algo salía mal. Entonc
 
 #Navidad #Dinosaurios #Animacion3D #BlueMotions
 
-## 19:00 · ¿Puede Santa repartir todos los regalos en una noche? 🎅
+## 19:00 · Santa, a este ritmo terminamos en julio
 
 [Texto para ElevenLabs](santa/voz.txt). Arrancar con urgencia. Decir «julio» con toda seriedad y terminar indignado.
 
-- 0–4 s. El trineo se lanza en picada por encima de los techos de un puerto helado. BLUE intenta sujetar un saco que se abre. Contador de casas pendientes.
-- 4–15 s. Ruta sobre el mapa de luces. Mostrar la hipótesis y después la división. 100.000.000 / 36.000 = 2.777,78 casas por segundo. Las cifras plantean un reto ficticio.
-- 15–27 s. Dos cocinas distintas, migas sobre el reloj y leche humeante. Cortar la percusión al morder la galleta.
-- 27–39 s. BLUE gira al escuchar otro cascabel. La cámara rebasa su hombro y descubre un cielo de trineos en formación sobre el mar. Cada uno sigue una ruta distinta.
-- Cierre. Otro BLUE saluda con la galleta que el protagonista lleva mirando desde la primera cocina. Primer plano del mordisco y reacción del original.
+- 0–4 s. La cámara se aleja de BLUE y Santa mientras vuelan los regalos sobre los tejados.
+- 4–15 s. Plano cenital y cálculo hipotético de 100.000.000 de casas en 36.000 segundos. El resultado redondeado es 2.778 casas por segundo.
+- 15–27 s. Galleta, leche humeante y un reloj de chocolate que da pie al reclamo de BLUE.
+- 27–39 s. Santa señala la formación. Un segundo trineo se coloca a la par.
+- Cierre. El doble come la galleta. Corte a la cara del original.
 
 Descripción sugerida · Hice las cuentas y Santa iba tardísimo. Hasta que me enseñó quién iba detrás del trineo.
 
