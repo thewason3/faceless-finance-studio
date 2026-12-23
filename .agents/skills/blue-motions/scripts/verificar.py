@@ -26,7 +26,7 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("video", type=Path)
     p.add_argument("srt", type=Path)
-    p.add_argument("segundos", type=int)
+    p.add_argument("segundos", type=Fraction)
     p.add_argument("--fps", type=int, default=30)
     p.add_argument("--size", default="1080x1920")
     args = p.parse_args()
