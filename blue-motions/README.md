@@ -31,6 +31,8 @@ La prueba explora el episodio 02. [Guion y plan de escenas del episodio 02](tiem
 
 ## En desarrollo
 
+[Navidad con BLUE · Deseos y Santa](navidad/README.md) · Dos guiones para grabar
+
 [Compré a mi mejor amigo por un peso](oferta/README.md) · [Referencias externas y prueba de audiencia](oferta/competencia.md) · [Guion propuesto](oferta/voz.txt)
 
 ## Encargar un episodio a otro agente
