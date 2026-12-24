@@ -37,3 +37,9 @@ Etiquetas temáticas sin verificación de tendencia. Música original separada p
 [Partido de Navidad](atajada/README.md) · [Capturas](atajada/revision.jpg) · [Voz y guion](atajada/voz.txt)
 
 La apertura muestra la estirada de Lucas antes del contacto. La carta reaparece al final. Comparar por separado el abandono en los primeros dos segundos y la retención durante la lectura de la carta.
+
+## Especial del 25 · En mi ciudad, cada regalo de Navidad te da un superpoder
+
+[Corto y ficha](poderes/README.md) · [Portada](poderes/portada.png) · [Capturas](poderes/revision.jpg)
+
+El especial abre con el amigo de BLUE atravesando el techo. Cada demostración prepara una parte del rescate de la ciudad. La portada se centra en el botón rojo y deja el último regalo como sorpresa.
