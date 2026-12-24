@@ -60,3 +60,7 @@ cp salida/casa/movil.mp4 ../videos/BLUE_Casa_movil.mp4
 ```
 
 El script verifica ambas resoluciones con el verificador del estudio. Para regenerar la prueba muda usar `bash casa/previo.sh`.
+
+## Prueba de estilo en Blender
+
+[El umbral · fotograma y escena editable](nivel3/README.md). Se conserva aparte del video original.

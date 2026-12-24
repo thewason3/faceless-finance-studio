@@ -34,6 +34,8 @@ La prueba explora el episodio 02. [Guion y plan de escenas del episodio 02](tiem
 
 [Especial de Navidad con BLUE · Deseos y Santa](navidad/README.md)
 
+[Prueba 3D · El umbral](casa/nivel3/README.md) · Fotograma del policía creado en Python y Blender, con escena editable.
+
 ## Mejora continua
 
 En cada episodio, elegir un detalle del anterior que se pueda mejorar. Probarlo en movimiento y comprobarlo en el archivo comprimido, también en pantalla pequeña. Registrar en el README del corto qué cambió y qué falta por pulir.
