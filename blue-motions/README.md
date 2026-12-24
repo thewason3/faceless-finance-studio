@@ -24,6 +24,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 | En mi mundo todos los deseos de Navidad se cumplen | [48,4 s · 1080 × 1920 · 30 fps](../videos/BLUE_Navidad_deseos.mp4) | [Producción](navidad/deseos/README.md) · [Portada](navidad/deseos/portada.png) | [Capturas](navidad/deseos/revision.jpg) |
 | Santa, a este ritmo terminamos en julio | [43,2 s · 1080 × 1920 · 30 fps](../videos/BLUE_Santa_julio.mp4) | [Producción](navidad/santa/README.md) · [Portada](navidad/santa/portada.png) | [Capturas](navidad/santa/revision.jpg) |
 | El policía mintió sobre una cosa. La foto lo delató | [34,6 s · 1080 × 1920 · 30 fps](../videos/BLUE_Casa.mp4) · [Móvil](../videos/BLUE_Casa_movil.mp4) | [Producción](casa/README.md) · [Portada](casa/portada.png) | [Capturas](casa/revision.jpg) |
+| Mi hermanito le pidió a Santa que yo fallara | [44,8 s · Full HD](../videos/BLUE_Penal_Navidad.mp4) · [Móvil](../videos/BLUE_Penal_Navidad_movil.mp4) | [Producción](navidad/atajada/README.md) · [Portada](navidad/atajada/portada.png) | [Capturas](navidad/atajada/revision.jpg) |
 | Prueba facial · Puerto | [5,4 s · 1080 × 1920](isla/Prueba_gestos.mp4) | [Gestos](isla/gestos.py) · [Instrucciones](isla/README.md) | Diálogo y reacción |
 | Estudio de movimiento · Tiempo suspendido | [6 s · 720 × 1280](prueba/Tiempo_suspendido.mp4) | [Cámara](prueba/film.py) · [Sonido](prueba/score.py) | [Contacto](prueba/planos.jpg) |
 
@@ -81,6 +82,7 @@ Conservamos al protagonista de gorra roja y las herramientas. Diseñamos desde c
 | Deseos de Navidad | Casa alpina, patio nevado y pinos iluminados | La cámara pasa del ojo del dinosaurio al regalo y revela el tamaño de su madre |
 | Santa en julio | Puerto nevado y dos paradas para merendar | De una galleta que da la hora a una formación aérea de trineos y un doble de BLUE |
 | Casa del abuelo | Vivienda costera, morgue y obra | El retrato de la identificación reaparece en una foto familiar |
+| Penal de Navidad | Cancha esmeralda, gradas de luces, pinos nevados y sala con chimenea | El balón ocupa el encuadre y da paso al sello de la carta. El hermano se lanza de costado y sujeta el balón. |
 | Prueba del tiempo | Puente flotante, esferas de reloj verde petróleo y engranajes de latón | Una órbita revela que las agujas y la lluvia se han detenido |
 
 Antes del render largo, comparar sin sonido ni texto los planos de inicio, clímax y cierre con las hojas de los episodios anteriores. Si parecen intercambiables, rediseñar la secuencia. Guardar en esta tabla qué hace única a la nueva historia. Esta regla creativa no garantiza resultados de audiencia ni de monetización.

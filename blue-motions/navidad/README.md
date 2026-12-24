@@ -31,3 +31,9 @@ Descripción sugerida · Hice las cuentas y Santa iba tardísimo. Hasta que me e
 #Navidad #SantaClaus #QuePasariaSi #BlueMotions
 
 Etiquetas temáticas sin verificación de tendencia. Música original separada para cada corto. Comparar a 24 y 72 horas las vistas interesadas, el porcentaje visto y los ingresos estimados cuando Studio los haya procesado, si el canal monetiza Shorts. No atribuir la diferencia al horario con dos temas distintos.
+
+## Tercer corto · Mi hermanito le pidió a Santa que yo fallara
+
+[Partido de Navidad](atajada/README.md) · [Capturas](atajada/revision.jpg) · [Voz y guion](atajada/voz.txt)
+
+La apertura muestra la estirada de Lucas antes del contacto. La carta reaparece al final. Comparar por separado el abandono en los primeros dos segundos y la retención durante la lectura de la carta.
