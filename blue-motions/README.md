@@ -23,7 +23,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 | ¿Puedo marcar un gol desde el espacio? | [53,4 s · 1080 × 1920 · 30 fps](../videos/BLUE_Gol_desde_el_espacio.mp4) | [Producción](orbita/README.md) · [Portada](orbita/portada.png) | [Capturas](orbita/revision.jpg) |
 | En mi mundo todos los deseos de Navidad se cumplen | [48,4 s · 1080 × 1920 · 30 fps](../videos/BLUE_Navidad_deseos.mp4) | [Producción](navidad/deseos/README.md) · [Portada](navidad/deseos/portada.png) | [Capturas](navidad/deseos/revision.jpg) |
 | Santa, a este ritmo terminamos en julio | [43,2 s · 1080 × 1920 · 30 fps](../videos/BLUE_Santa_julio.mp4) | [Producción](navidad/santa/README.md) · [Portada](navidad/santa/portada.png) | [Capturas](navidad/santa/revision.jpg) |
-| El policía que se quedó con la casa | [Prueba sin audio · 32,6 s](../videos/BLUE_Casa_previo.mp4) | [Producción](casa/README.md) · [Guion](casa/voz.txt) | [Capturas](casa/revision.jpg) |
+| El policía mintió sobre una cosa. La foto lo delató | [34,6 s · 1080 × 1920 · 30 fps](../videos/BLUE_Casa.mp4) · [Móvil](../videos/BLUE_Casa_movil.mp4) | [Producción](casa/README.md) · [Portada](casa/portada.png) | [Capturas](casa/revision.jpg) |
 | Prueba facial · Puerto | [5,4 s · 1080 × 1920](isla/Prueba_gestos.mp4) | [Gestos](isla/gestos.py) · [Instrucciones](isla/README.md) | Diálogo y reacción |
 | Estudio de movimiento · Tiempo suspendido | [6 s · 720 × 1280](prueba/Tiempo_suspendido.mp4) | [Cámara](prueba/film.py) · [Sonido](prueba/score.py) | [Contacto](prueba/planos.jpg) |
 

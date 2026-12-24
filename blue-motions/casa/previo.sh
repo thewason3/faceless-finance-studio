@@ -5,5 +5,5 @@ export PYTHONPATH=$PWD
 export MESA_SHADER_CACHE_DIR="$PWD/salida/cache"
 mkdir -p salida/casa
 cd salida/casa
-python ../../casa/film.py check
-python ../../casa/film.py | ffmpeg -loglevel error -y -f rawvideo -pix_fmt rgb24 -s 720x1280 -r 30 -i - -an -c:v libx264 -pix_fmt yuv420p -crf 18 -preset veryfast -movflags +faststart casa.mp4
+python ../../casa/previo.py check
+python ../../casa/previo.py | ffmpeg -loglevel error -y -f rawvideo -pix_fmt rgb24 -s 720x1280 -r 30 -i - -an -c:v libx264 -pix_fmt yuv420p -crf 18 -preset veryfast -movflags +faststart casa.mp4

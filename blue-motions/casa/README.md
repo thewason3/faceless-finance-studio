@@ -1,24 +1,62 @@
-# El policía que se quedó con la casa
+# El policía mintió sobre una cosa. La foto lo delató
 
-[Prueba visual sin audio](../../videos/BLUE_Casa_previo.mp4) · [Toma para ElevenLabs](voz.txt) · [Planos](revision.jpg) · [Subtítulos provisionales](guion.srt)
+[Video Full HD](../../videos/BLUE_Casa.mp4) · [Móvil](../../videos/BLUE_Casa_movil.mp4) · [Portada](portada.png) · [20 capturas](revision.jpg) · [Fotogramas completos](capturas/)
 
-Ficción inspirada en el corto aportado por el creador. BLUE interpreta al nieto. La foto y el encuentro en la puerta son recursos dramáticos inventados. No se verificó un caso real. El montaje se construyó en 3D, sin reutilizar planos, música ni voz de la referencia.
+Versión de 34,6 s para revisión del creador. 1080 × 1920, 30 fps, H.264 y AAC. Se conserva la [prueba anterior sin audio](../../videos/BLUE_Casa_previo.mp4), su [montaje](previo.py), [subtítulos](previo.srt) y [planos](revision_previo.jpg).
 
-## Voz y montaje
+## Publicación sugerida
 
-Probar la voz BLUE oficial, narrador externo, español latino. Lectura ágil, contenida y curiosa. Marcar «muerto», «familia» y «foto». Bajar la velocidad en «de mi abuelo» y rematar con tono seco. La referencia de ritmo es de unas 175 palabras por minuto. Ajustar los cortes, la boca y los subtítulos cuando llegue el MP3. Duración provisional de 32,6 segundos a 30 fps.
+**El policía mintió sobre una cosa. La foto lo delató**
 
-| Tramo | Movimiento |
+Alternativas
+
+- La casa que un policía creyó que nadie reclamaría
+- «¿Qué hace usted en la casa de mi abuelo?»
+
+**Descripción**
+
+Un policía aseguró que el dueño de la casa no tenía familia. Años después sonó el timbre y alguien le enseñó una foto.
+
+Adaptación de ficción de BLUE-MOTIONS inspirada en el relato de @zackdfilms92. Animación 3D propia y narración de BLUE con ElevenLabs.
+
+#Animacion3D #Misterio #BlueMotions
+
+Etiquetas temáticas, sin verificación de tendencias. Categoría sugerida de Cine y animación. Para el selector de fotogramas de Shorts, [la llave a los 7,16 s](capturas/06_llave.jpg). La portada promocional está renderizada aparte.
+
+**Comentario fijado** · ¿En qué momento sospechaste del policía?
+
+## Montaje con voz
+
+[Guion](voz.txt) · [Narración del creador](voz.mp3) · [Subtítulos](guion.srt) · [Animación](film.py)
+
+La referencia aportada por el creador describe el caso de un policía. La identidad del nieto y el encuentro con la foto son invenciones de esta versión. No se comprobó un caso real. La referencia sirvió para estudiar el cambio de punto de vista. Se construyeron los planos en el motor 3D del canal. La única pista sonora es la toma BLUE del 24 de diciembre a la 01:15:05. Se normaliza el volumen y se conserva su ritmo. No se reutilizó el audio del video de referencia.
+
+| Intervalo | Qué cambia |
 | --- | --- |
-| 0–6,4 s | Entrada por detrás, descenso hacia el hallazgo y sonrisa con la llave en la mano |
-| 6,4–11,76 s | Cambio de eje en la morgue y mirada del empleado |
-| 11,76–18,54 s | La identificación ocupa la pantalla. Cajas, permiso y aprobación |
-| 18,54–22,84 s | Cambio de fachada y acercamiento al timbre |
-| 22,84–29,66 s | La foto muestra al mismo hombre de la identificación junto a BLUE |
-| 29,66–32,6 s | Arresto con luces de patrulla |
+| 0–1,55 s | La mano y el pomo giran unidos en detalle. Corte a la espalda del policía al soltar la puerta. |
+| 1,55–5,35 s | Vista subjetiva, contraplano desde el suelo, vista superior y reacción. El interior y el umbral comparten coordenadas e iluminación. |
+| 5,35–7,62 s | La expresión cambia y el encuadre sigue la llave. |
+| 7,62–12,79 s | Camilla en movimiento, interlocutores y casilla del formulario al oír «familia». |
+| 12,79–17,13 s | Regreso vestido de civil, identificación y mudanza. El lunar y el bigote identifican al agente. |
+| 17,13–23,65 s | Paso de años, permiso, reforma de la fachada y cambio de puerta. |
+| 23,65–29,21 s | Timbre, llegada de BLUE y foto del mismo hombre de la identificación. El silencio previo a la pregunta deja tiempo para la reacción. |
+| 29,21–34,6 s | Boca de BLUE animada por tramos de la frase. Reacción del agente, cadena de las esposas y arresto. |
 
-## Revisión
+La cámara utiliza el reloj de la toma de voz. Se conservan poses de la prueba mediante una correspondencia por tramos entre el tiempo de narración y el de la animación. Se añadieron planos en los intervalos nuevos. Para otra toma habrá que volver a marcar pausas y sílabas.
 
-La mejora a probar es la continuidad de la pista gráfica entre documentos separados por doce segundos. La cara, el bigote y el color de la camisa deben reconocerse en móvil. Revisar en la siguiente pasada el contacto de dedos con los objetos, el paso del policía y las esposas. El cambio de fachada usa un corte de color. La mano del timbre es un inserto independiente.
+Los gestos y los contactos se animan a mano. El giro de la cerradura usa un inserto de la mano. La suelta se resuelve con el corte. La cadena es una curva entre las muñecas y los labios usan tiempos aproximados. El siguiente ensayo puede incorporar dedos que se cierren individualmente sobre los objetos.
 
-Desde el [estudio](../README.md) con el entorno activo ejecutar `python subtitulos.py` y `bash casa/previo.sh`. El MP4 de prueba queda en `salida/casa/casa.mp4`. Aún falta grabar y sincronizar la narración antes de considerar la entrega para publicación.
+## Reproducir
+
+Desde [blue-motions](../README.md) con el entorno activo
+
+```bash
+python subtitulos.py
+bash casa/render.sh
+python casa/portada.py
+python casa/capturas.py salida/casa/final.mp4
+cp salida/casa/final.mp4 ../videos/BLUE_Casa.mp4
+cp salida/casa/movil.mp4 ../videos/BLUE_Casa_movil.mp4
+```
+
+El script verifica ambas resoluciones con el verificador del estudio. Para regenerar la prueba muda usar `bash casa/previo.sh`.

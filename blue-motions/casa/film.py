@@ -9,7 +9,7 @@ from motor_v2 import M, I, sat
 from porteros.personaje import draw_character_v2
 
 check = "check" in sys.argv
-W = 360 if check else 720
+W = 360 if check else 1080
 H = W * 16 // 9
 # Iluminación de dos colores y sombra direccional. El cielo se dibuja al final.
 m.FRAG_SHADER = """#version 330
@@ -38,7 +38,16 @@ void main(){
   rgb+=rim*rim*mix(vec3(.13,.39,.66),vec3(.91,.47,.15),.5-.5*n.x);
   rgb+=vec3(.92,.71,.53)*vis*(1.-MP.x)*pow(max(0.,dot(n,normalize(v+vec3(-.42,.84,.34)))),24.)*.37;
   if(MP.z>2.5 && MP.z<3.5)rgb*=.985+.026*sin(140.*Q.x)*cos(153.*Q.y);
-  vec3 l=magic-P;
+  if (MP.z>4.5) {
+ float grain=sin(81.*P.x+sin(3.*P.z)+.29*sin(13.*P.z));
+ rgb*=.92+.038*grain+.018*sin(221.*P.x+grain);
+ }
+ if(magic.z < -80.){
+ float strip=clamp((1.3+.24*abs(P.z)-abs(P.x-.35*P.z))*4.,0.,1.);
+ rgb*=vec3(.65,.69,.79)+strip*vec3(.47,.39,.23)*smoothstep(-5.,.2,P.z);
+ rgb+=vec3(.9,.41,.14)/(.98+dot(P-vec3(2.5,2.,-4.),P-vec3(2.5,2.,-4.)));
+ }
+ vec3 l=magic-P;
   rgb+=vec3(.69,.29,.041)*(.3+.7*max(0.,dot(n,normalize(l))))/(.37+dot(l,l));
   rgb*=vec3(.93,.89,.93);
   rgb=mix(rgb,fog_col,smoothstep(13.,66.,d));
@@ -47,7 +56,7 @@ void main(){
  vec3 glow=magic-eye;
  if(length(glow)<80. && distance(eye,P)>length(glow)-.3)rgb+=vec3(.72,.42,.035)*exp(-length(normalize(glow)+v)*length(glow)*2.4);
  vec2 a=gl_FragCoord.xy/vec2(SIZE)-.5;
- o=vec4(rgb*(1.065-.39*dot(a,a)),1.);
+ o=vec4(rgb*(1.072-.54*dot(a,a)),1.);
 }"""
 sphere = m._sphere_mesh
 m._sphere_mesh = lambda *_: sphere(12, 9)
@@ -136,7 +145,18 @@ ice = "d9f6ff"
 bulbs = [(1, -0.131, 0.198), warm, aqua, (0.4, -1, 0.39), (1, -0.45, 0.04)]
 
 
-def actor(role, g, mood=0, yaw=0, arms=(-0.19, -0.24), walk=0, voice=None):
+def actor(
+    role,
+    g,
+    mood=0,
+    yaw=0,
+    arms=(-0.19, -0.24),
+    walk=0,
+    voice=None,
+    pitch=0,
+    gaze=0,
+    curl=0,
+):
     s.hands = []
     hair = "382337"
     shirt = {
@@ -157,10 +177,11 @@ def actor(role, g, mood=0, yaw=0, arms=(-0.19, -0.24), walk=0, voice=None):
         palette=pal,
         is_blue=role == "blue",
         mood=mood,
-        yaw=yaw + 0.09 * sin(3 * t),
-        tilt=0.08 * cos(4 * t),
-        look=0.55 * sin(t * 5),
-        t=t,
+        yaw=yaw + 0.021 * sin(3 * t),
+        tilt=pitch + 0.013 * cos(4 * t),
+        look=gaze,
+        arm_curl=curl,
+        t=0 if role == "owner" else t,
         arms=arms,
         elbows=(-0.35, -0.52),
         gait=(t * 1.56, walk, 0, 1, 0),
@@ -180,6 +201,23 @@ def actor(role, g, mood=0, yaw=0, arms=(-0.19, -0.24), walk=0, voice=None):
         B(-0.3, 2.14, 0.345, 0.23, 0.23, 0.07, gold, g=g)
         B(0, 1.39, 0, 1.24, 0.19, 0.74, "121929", g=g)
         B(0, 1.39, 0.4, 0.26, 0.16, 0.08, gold, g=g)
+        if role != "worker":
+            for j in [-1, 1]:
+                B(0.455 * j, 1.91, 0.333, 0.109, 1.06, 0.06, "253454", g=g)
+                B(0.455 * j, 1.52, 0.406, 0.212, 0.26, 0.14, navy, g=g)
+                B(0.32 * j, 2.03, 0.373, 0.25, 0.029, 0.041, cream, g=g)
+            B(0.3, 2.23, 0.398, 0.229, 0.33, 0.119, "13192a", g=g)
+            B(0.362, 2.49, 0.394, 0.038, 0.27, 0.048, navy, g=g)
+            for i in range(3):
+                B(0.293, 2.22 + i * 0.044, 0.463, 0.16, 0.015, 0.016, ice, g=g)
+            B(0, 2.08, -0.336, 1.07, 0.456, 0.085, "0c1229", g=g)
+            for j in [-1, 1]:
+                B(0, 2.08 + j * 0.19, -0.388, 0.98, 0.026, 0.021, ice, g=g)
+            for j in [-1, 1]:
+                B(0.62 * j, 0.514, 0.28, 0.113, 0.045, 0.52, gold, g=h)
+    if role == "agent":
+        for j in [-1, 1]:
+            B(0.15 * j, 2.09, -0.387, 0.16, 0.19, 0.018, cream, g=g)
     if role in ["agent", "son"]:
         B(0, -0.187, 0.556, 0.42, 0.077, 0.064, hair, g=h)
         B(-0.38, -0.06, 0.59, 0.071, 0.066, 0.032, "932e36", g=h)
@@ -250,12 +288,23 @@ def home(new=False, door=0, level=0):
     q(0, 5.28, -0.38, 2.36, 1.46, 0.69, "fff3d8" if new else "388d9c")
     q(0, 4.61, 0.053, 2.64, 0.21, 0.25, cream)
     q(0, 5.22, 0.13, 0.58, 0.27, 0.34, warm)
-    q(0, 2.34, -6, 14, 7, 0.32, "734147")
+    if t < 4.38:
+        interior()
+    else:
+        q(0, 2.34, -6, 14, 7, 0.32, "734147")
+    for j in [-1, 1]:
+        for k in range(5):
+            B(8 * j, 1, 3 + k * 2, 0.29, 2, 0.29, cream)
+            q(8 * j, 1.4, 3 + k * 2, 0.2, 0.25, 2.05, cream)
+        q(5 * j, 2.9, 28, 6, 5.8, 5, "4e7283")
+        for k in range(4):
+            q(5 * j + k - 1.5, 3, 25.46, 0.73, 1.3, 0.12, warm)
     q(0, 0, -3, 13, 0.06, 6, wood)
     h = M(-1.1, 0, 0, b=-door)
     B(1.11, 2.28, 0, 2.23, 4.56, 0.16, "ba243b" if new else wood, g=h)
     for y in [1.17, 3.33]:
         B(1.11, y, 0.096, 1.75, 1.86, 0.075, "e53c45" if new else "ad5835", g=h)
+    B(1.96, 2.09, 0.14, 0.25, 0.57, 0.07, "5a3540", g=h)
     B(1.96, 2.13, 0.194, 0.245, 0.24, 0.25, gold, 1, h)
     B(1.48, 2.3, 0.09, 0.31, 0.64, 0.16, navy)
     B(1.48, 2.23, 0.18, 0.19, 0.21, 0.057, warm if t > 21.83 else cream, 1)
@@ -295,9 +344,92 @@ def room(lab=False):
             B(j * 2.12, 2.34, -1.67, 0.77, 0.61, 0.77, warm)
 
 
+def mouth(u):
+    for start, end, chars in [
+        (29.21, 29.62, "kease"),
+        (29.62, 29.98, "usted"),
+        (29.98, 30.5, "enlacasa"),
+        (30.5, 30.77, "demi"),
+        (30.77, 31.15, "abuelo"),
+    ]:
+        if start <= u < end:
+            return chars[int((u - start) * len(chars) / (end - start))]
+    return None
+
+
+def interior():
+    s.prog["magic"].value = (100, 0, -99)
+    for i in range(20):
+        q(
+            i * 0.56 - 5.32,
+            0.033,
+            -3,
+            0.552,
+            0.035,
+            6,
+            "854438" if i % 2 else "77382f",
+            tex=5,
+        )
+    q(0, 3, -6, 13, 6, 0.22, "15354a")
+    for j in [-1, 1]:
+        q(j * 5.4, 3, -3, 0.22, 6, 6, "2a4751")
+        q(j * 2.84, 2.89, -5.79, 2.69, 3.41, 0.13, cream)
+        q(j * 2.84, 2.89, -5.67, 2.48, 3.18, 0.13, "4696ac")
+        q(j * 2.84, 2.89, -5.55, 0.11, 3.21, 0.13, cream)
+        q(j * 2.84, 2.89, -5.55, 2.49, 0.11, 0.13, cream)
+    B(-2.15, 0.57, -4.88, 4.32, 0.86, 1.57, "547180")
+    B(-2.15, 1.23, -5.4, 4.32, 1.64, 0.45, "426575")
+    for i in range(3):
+        B(-3.45 + 1.3 * i, 1.06, -4.78, 1.26, 0.26, 1.26, "82a3a7")
+        B(-3.45 + 1.3 * i, 1.53, -5, 0.83, 0.83, 0.26, cream, g=M(a=0.015 * i))
+    B(2.43, 0.55, -4.31, 1.47, 1, 1.4, wood)
+    B(2.43, 1.6, -4.31, 0.087, 1.35, 0.087, gold)
+    B(2.43, 2.24, -4.31, 0.82, 0.66, 0.82, warm)
+    actor("owner", M(-1.93, 0.57, -2.91, r=-pi / 2, b=1.37))
+    for i in range(43):
+        v = (i * 1.38 + t * 0.18) % 4
+        q(0.94 * sin(56 * i), v, -1 - i % 4, 0.012, 0.012, 0.012, warm)
+
+
 def shot(u):
     global t, label
-    t = u
+    t = float(
+        np.interp(
+            u,
+            [
+                0,
+                5.35,
+                7.62,
+                10.4,
+                12.79,
+                14.11,
+                15.66,
+                17.13,
+                20.56,
+                23.65,
+                25.87,
+                29.21,
+                31.45,
+                34.6,
+            ],
+            [
+                0,
+                4.38,
+                6.4,
+                9.51,
+                11.76,
+                12,
+                14.33,
+                15.56,
+                18.54,
+                21.15,
+                22.84,
+                26.35,
+                29.66,
+                32.6,
+            ],
+        )
+    )
     label = ""
     s.clear()
     s.objs.append([])
@@ -305,32 +437,71 @@ def shot(u):
     s.prog["magic"].value = (1.9, 2.9, 1.46) if t < 6.4 else (100, 100, 100)
     a = sin(t * 3)
     c = cos(4 * t)
-    if t < 1.43:
-        home(door=1.42 * E(0.05, 1.23, t))
-        actor(
-            "agent",
-            M(-0.24, 0, 1.84 - 0.95 * t, b=pi),
-            -0.15,
-            arms=(-0.3, -1.21),
-            walk=0.66,
-        )
-        cam((1.26 - 0.45 * t, 3.94, 6.82 - 1.77 * t), (0.12, 2.45, 0), 1.47, 0.08 * a)
-    elif t < 4.38:
-        room()
-        actor("owner", M(-1.78, 0.535, 1.36, r=-pi / 2, b=pi / 2), 0)
-        actor(
-            "agent",
-            M(0.2, 0, -1.06 + 0.6 * min(1, t - 1.43)),
-            -0.76,
-            walk=float(t < 2.4),
-        )
-        f = E(1.43, 3.63, t)
-        cam(
-            (1.44 - 0.79 * f, 1.17 + 4.76 * f, 6.02 - 2.22 * f),
-            (0.73 * f, 1.59 - 0.96 * f, 1.32 * f),
-            1.58,
-            -0.14 * f,
-        )
+    if u < 5.35:
+        ang = 1.56 * E(0.19, 1.44, u)
+        home(door=ang)
+        if u < 0.66:
+            # La mano y el pomo comparten pivote hasta que la puerta toma impulso.
+            h = M(-1.1, 0, 0, b=-ang) @ M(1.96, 2.13, 0.194, a=-0.62 * E(0.04, 0.34, u))
+            B(0.092, -0.025, 0.142, 0.27, 0.31, 0.145, "f8aa62", g=h)
+            for k in range(4):
+                B(-0.065, 0.092 - k * 0.061, 0.121, 0.124, 0.058, 0.125, "ffb069", g=h)
+            B(0.038, 0.137, 0.05, 0.116, 0.099, 0.173, "ffb069", g=h)
+            line((0.166, -0.106, 0.163), (0.52, -0.53, 1.39), 0.293, navy, h)
+            ctr = h[:3, 3]
+            cam(
+                tuple(ctr + [-0.71, 0.52, 1.24 + 0.51 * u]),
+                tuple(ctr),
+                1.45,
+                -0.085 + 0.135 * u,
+            )
+        else:
+            f = E(0.66, 2.41, u)
+            z = 1.32 - 1.51 * f
+            actor(
+                "agent",
+                M(0, 0.054, z, b=pi),
+                -0.14 - 0.74 * E(2.75, 3.84, u),
+                yaw=-0.29 * E(1, 2.63, u) + 0.16 * E(3.48, 4.12, u),
+                arms=(-0.57 + 0.44 * f, -0.16),
+                walk=0.37 * sin(pi * f),
+                pitch=0.04 + 0.37 * E(1.04, 3.02, u),
+                gaze=-0.41,
+            )
+            if u < 1.55:
+                v = E(0.66, 1.61, u)
+                cam(
+                    (1.46 - 0.79 * v, 4.46 - 0.73 * v, 5.54 - 3.64 * v),
+                    (-0.13, 2.41 - 1.32 * v, -1.35),
+                    1.43,
+                    -0.04,
+                )
+            elif u < 2.94:
+                v = E(1.55, 2.99, u)
+                cam(
+                    (0.21 + 0.63 * v, 3.07 - 0.74 * v, -0.57 - 0.74 * v),
+                    (-0.59 + 1.74 * v, 0.51, -2.95),
+                    1.22,
+                    -0.14 + 0.23 * v,
+                )
+            elif u < 3.89:
+                v = E(2.94, 3.89, u)
+                cam(
+                    (-0.43 - 0.41 * v, 1.46, -4.84 + 0.58 * v),
+                    (0.27, 1.12 + 1.12 * v, -1.47 + 0.71 * v),
+                    1.24,
+                    0.054,
+                )
+            elif u < 4.57:
+                v = E(3.89, 4.57, u)
+                cam(
+                    (1.01, 3.88 - 0.56 * v, -1.82), (1.09, 0.93, -2.33), 1.34, -0.13 * v
+                )
+            else:
+                v = E(4.57, 5.35, u)
+                cam(
+                    (0.43, 1.81 + 0.38 * v, -3.13 + 0.67 * v), (0, 3, -0.39), 1.52, 0.04
+                )
     elif t < 6.4:
         room()
         p = actor(
@@ -340,7 +511,7 @@ def shot(u):
             0.19 * c,
             arms=(-0.33, -0.81 - 0.97 * E(4.38, 5.53, t)),
         )
-        h = M(*p, a=0.37 * a)
+        h = M(*p, a=0.18 * a)
         for i in range(10):
             B(0, 0.13, 0, 0.082, 0.11, 0.062, gold, g=h @ M(a=i * pi / 5))
         B(0, -0.25, 0, 0.087, 0.35, 0.06, gold, g=h)
@@ -350,6 +521,32 @@ def shot(u):
             (0.28, 2.83, 0.38),
             1.67,
         )
+        if u > 6.61:
+            cam(
+                tuple(p + [0.55, 0.13, 1.82 - 0.42 * E(6.61, 7.57, u)]),
+                tuple(p + [0, -0.12, 0]),
+                1.43,
+                -0.08,
+            )
+    elif u < 8.64:
+        room(True)
+        label = "MORGUE"
+        v = -2.4 + 2.33 * (u - 7.62)
+        for j in [-1, 1]:
+            actor(
+                "doc",
+                M(v + j * 1.1, 0, 0.02, b=-1.25),
+                -0.1,
+                arms=(-1.17, -1.14),
+                walk=0.69,
+            )
+            for k in [-1, 1]:
+                B(v + j * 1.37, 0.63, 0.98 + 0.46 * k, 0.11, 1.13, 0.11, navy)
+                B(v + j * 1.37, 0.22, 0.98 + 0.46 * k, 0.39, 0.39, 0.22, navy, 1)
+        B(v, 1.31, 0.98, 4.15, 0.21, 1.41, navy)
+        B(v, 1.7, 0.98, 3.96, 0.91, 1.37, ice, 1)
+        B(v + 1.38, 1.81, 0.98, 1.13, 0.89, 1.13, cream, 1)
+        cam((1.44, 2.46, 6.53), (v + 0.54, 1.87, 0.73), 1.4, 0.031)
     elif t < 11.76:
         room(True)
         label = "MORGUE" if t < 7.54 else ""
@@ -359,16 +556,16 @@ def shot(u):
         actor("doc", M(-1.16, 0, -0.18, b=-0.45), -0.45, -0.24, arms=(-0.34, -1.1))
         actor(
             "agent",
-            M(0.97, 0, -0.1, b=0.45),
+            M(0.97, 0, -0.1, b=0.65),
             0.22,
             -0.12,
-            arms=(-1.34 + 0.43 * a, -0.6),
+            arms=(-0.83 + 0.27 * a, -0.33),
             voice="amaei"[int(t * 11) % 5] if t < 9.54 else None,
         )
         if t < 9.51:
-            f = E(6.4, 9.51, t)
+            f = E(7.51, 9.51, t)
             cam(
-                (-1.88 + 3 * f, 3.7 - 0.86 * f, 7.25 - 3.94 * f),
+                (-2.18 + 2.55 * f, 3.7 - 0.86 * f, 5.96 - 2.81 * f),
                 (f, 2.55 + 0.47 * f, 0),
                 1.57,
             )
@@ -378,6 +575,28 @@ def shot(u):
                 (-1.1, 2.95, 0.1),
                 1.71,
             )
+        if 11.08 < u < 12.79:
+            label = "¿FAMILIA?   NO" if u > 11.86 else "¿FAMILIA?"
+            for i in range(5):
+                q(0, 1.646, 0.32 + i * 0.075, 0.78, 0.008, 0.024, navy)
+            for j in [-1, 1]:
+                q(j * 0.39, 1.65, 0.91, 0.13, 0.009, 0.13, navy)
+                q(j * 0.39, 1.66, 0.91, 0.101, 0.01, 0.101, cream)
+            f = E(11.13, 12.13, u)
+            line((0.34, 1.68, 0.91), (0.38, 1.68, 0.959), 0.025, red)
+            line(
+                (0.38, 1.68, 0.959),
+                (0.38 + 0.115 * f, 1.68, 0.959 - 0.172 * f),
+                0.026,
+                red,
+            )
+            cam((0.24, 3.38 - 0.33 * f, 1.25), (0.25, 1.62, 0.78), 1.39, -0.06)
+        elif u >= 10.4:
+            label = ""
+    elif u < 14.11:
+        home(False, 1.46 * E(12.79, 14.05, u))
+        actor("son", M(-0.29, 0, 2.44 - 1.45 * (u - 12.79), b=pi), 0.23, walk=0.58)
+        cam((1.91, 2.75, 7.41 - 1.77 * (u - 12.79)), (0.12, 2.09, 0.14), 1.56)
     elif t < 15.56:
         room()
         if t < 14.33:
@@ -393,21 +612,46 @@ def shot(u):
                 0.06 * a,
             )
         else:
-            actor("son", M(0, 0, 0.68 * (t - 14.33)), 0.83, 0.14, walk=0.42)
+            actor(
+                "son",
+                M(0, 0, 0.68 * (t - 14.33)),
+                0.83,
+                0.14,
+                arms=(-1.2, -1.18),
+                walk=0.28,
+            )
+            B(0, 1.94, 0.87 + 0.68 * (t - 14.33), 1.29, 0.97, 0.92, "d37a33")
+            q(0, 2, 0.88 + 0.68 * (t - 14.33), 0.21, 0.88, 0.938, cream)
             for j in [-1, 1]:
                 for i in range(2):
                     B(1.57 * j, 0.63 + i * 1.22, 1, 1.31, 1.19, 1.32, "e79551")
                     q(j * 1.57, 0.63 + i * 1.22, 1.68, 0.23, 1.19, 0.04, cream)
             cam((1.63 * a, 3.91, 7.34), (0, 2.24, 0), 1.64)
+    elif u < 18.29:
+        home()
+        cam((6.55 - 3.48 * (u - 17.13), 6.87, 16.5), (0, 3.54, 0), 1.38)
+        label = "AÑOS DESPUÉS"
+        for i in range(58):
+            B(
+                (i * 1.83 + u * 4) % 16 - 8,
+                8 - (u * 2 + i * 0.47) % 8,
+                i % 4,
+                0.14,
+                0.24,
+                0.05,
+                gold if i % 2 else "f4581a",
+                g=M(a=0.031 * sin(i + t)),
+            )
     elif t < 18.54:
-        room(True)
+        room()
+        B(0, 1.39, 1.82, 6, 0.22, 1.69, "368489")
         label = "PERMISO DE OBRA"
         p = actor("son", M(), 0.62, -0.15, arms=(-0.83, -1.36 + 0.26 * c))
         h = M(*p) @ M(-0.54, 0.12, 0.1, a=0.08 * a)
         B(0, 0, 0, 1.32, 1.64, 0.04, cream, g=h)
         for i in range(6):
             q(0, 0.59 - 0.15 * i, 0.04, 1.04, 0.044, 0.04, navy, g=h)
-        if t > 17.1:
+        if u > 19.31:
             line((-0.37, -0.41, 0.12), (-0.11, -0.61, 0.12), 0.088, green, h)
             line((-0.11, -0.61, 0.12), (0.39, -0.19, 0.12), 0.088, green, h)
         cam(
@@ -427,6 +671,9 @@ def shot(u):
             v = (t + i * 0.037) % 1
             q(sin(i * 132) * 4, 5 * v, 1.31 + cos(i), 0.077, 0.068, 0.074, warm)
         cam((5 - 10 * f, 4 + 4 * f, 13 + 3 * f), (0, 3, 0), 1.49, 0.064 * a)
+        if u > 22.47:
+            v = E(22.47, 23.65, u)
+            cam((2.41 - 0.98 * v, 3.38, 8.7 - 4.61 * v), (0.56, 2.43, 0), 1.48)
     elif t < 22.84:
         home(True)
         f = E(21.15, 21.86, t) - E(22, 22.71, t)
@@ -442,9 +689,10 @@ def shot(u):
             "blue",
             M(0, 0, 1.18),
             -0.53,
-            0.15 * a,
+            0.046 * a,
             arms=(-0.7 + 0.37 * c, -0.61 - 1.25 * f),
-            voice=v[int((t - 26.35) * len(v) / 3.31)] if t >= 26.35 else None,
+            voice=mouth(u),
+            pitch=-0.07,
         )
         h = M(*p) @ M(-0.46, -0.24, 0.12, 0.82, a=0.082 * a)
         photo(h, True)
@@ -462,27 +710,59 @@ def shot(u):
                 1.64,
                 0.04 * a,
             )
+        if 26.91 < u < 28.22:
+            eye = h[:3, 3]
+            cam(
+                tuple(eye + [0.12, 0.13, 2.62 - 0.48 * E(26.91, 28.22, u)]),
+                tuple(eye),
+                1.49,
+                0.048,
+            )
+        elif 28.22 <= u < 29.21 or 31.1 <= u < 31.45:
+            s.clear()
+            s.objs.append([])
+            room()
+            actor("son", M(), -0.24 - 0.73 * E(28.24, 29.16, u), 0.12, pitch=0.09)
+            cam((-0.84 + 0.28 * c, 2.88, 2.85), (0, 3.01, 0.49), 1.56)
     else:
         home(True, 1.4)
         s.prog["magic"].value = (-100, sin(t * 13), 100)
         f = E(29.66, 32, t)
         for j in [-1, 1]:
             actor("guard", M(1.31 * j, 0, 1.06 + f, b=0.13 * j), -0.14, walk=0.39)
-        actor("son", M(0, 0, 1.78 + f), -0.99, 0.22 * a, arms=(-0.73, -0.73), walk=0.43)
+        actor("son", M(0, 0, 1.78 + f), -0.99, 0.22 * a, arms=(-0.93, -0.93), walk=0.24)
         for p in s.hands:
             B(0, -0.35, 0, 0.36, 0.14, 0.36, "a5baca", g=p)
-        line(
-            (s.hands[0] @ [0, -0.35, 0, 1])[:3],
-            (s.hands[1] @ [0, -0.35, 0, 1])[:3],
-            0.067,
-            "c5d3ee",
-        )
+        l, r = [(p @ [0, -0.35, 0, 1])[:3] for p in s.hands]
+        for k in range(15):
+            w = k / 14
+            pos = l * (1 - w) + r * w + [0, -0.22 * sin(pi * w), 0.06]
+            for j in range(8):
+                ang = j * pi / 4
+                B(
+                    0.082 * cos(ang),
+                    0.052 * sin(ang),
+                    0,
+                    0.063,
+                    0.046,
+                    0.045,
+                    "c2d6de",
+                    g=M(*pos, r=0.96 * (k % 2)),
+                )
         cam(
             (1.21 - 1.33 * f, 3.23, 10.77 - 4.26 * f),
             (0, 2.39 + 0.53 * f, 1.7 + f),
             1.64,
             0.05 * c,
         )
+        if 32.25 < u < 33.32:
+            center = np.mean([(p @ [0, -0.35, 0, 1])[:3] for p in s.hands], axis=0)
+            cam(
+                tuple(center + [0.35, 0.48, 2.72 - 0.32 * E(32.25, 33.32, u)]),
+                tuple(center),
+                1.49,
+                0.095,
+            )
     B(0, 0, 0, 195, 195, 195, (-1, 1, 1))
     return s.frame()
 
@@ -533,7 +813,7 @@ def finish(u):
             l,
             font=font(n),
             anchor="mm",
-            fill="#ffe233" if i or 28.4 <= u < 29.66 or u > 31.51 else "white",
+            fill="#ffe233" if i or 30.46 <= u < 31.45 or u > 33.55 else "white",
             stroke_width=max(2, n // 12),
             stroke_fill="#100f23",
         )
@@ -554,65 +834,83 @@ def finish(u):
 
 
 subs = """0 Este policía
-.78 entró a una casa
-1.61 para ver si|el dueño
-2.56 seguía vivo.
-3.41 Lo encontró|muerto…
-4.5 y decidió
-5.16 quedarse|con la casa.
-6.4 En la morgue
-7.34 se hizo pasar
-8.13 por su|mejor amigo.
-9.51 Dijo que|el señor
-10.43 no tenía|familia.
-11.76 Después volvió,
-12.67 robó su|identificación
-14.33 y se mudó.
-15.56 Durante años,
-16.38 hasta consiguió|permisos
-17.54 a nombre|del muerto
-18.54 para remodelar|la casa.
-20.12 Pero cuando|cambiaron
-21.15 la puerta,
-21.82 alguien tocó|el timbre.
-22.84 Era Blue.
-23.86 Traía una foto
-25.19 y una pregunta.
-26.35 ¿Qué hace usted
-27.38 en la casa
-28.41 de mi abuelo?
-29.66 Esta vez,
-30.36 el que salió|esposado
-31.51 fue el policía."""
+.79 entró a una casa
+1.67 para ver si|el dueño
+2.64 seguía vivo.
+3.62 Lo encontró
+4.37 muerto…
+5.35 y decidió
+6.03 quedarse|con la casa.
+7.62 En la morgue
+8.38 se hizo pasar
+9.08 por su|mejor amigo.
+10.4 Dijo que|el señor
+11.35 no tenía|familia.
+12.79 Después volvió,
+14.11 robó su|identificación
+15.66 y se mudó.
+17.13 Durante años,
+18.29 hasta consiguió|permisos
+19.43 a nombre|del muerto
+20.59 para remodelar|la casa.
+22.49 Pero cuando|cambiaron
+23.55 la puerta,
+24.25 alguien tocó|el timbre.
+25.87 Era Blue.
+26.84 Traía una foto
+27.68 y una pregunta.
+29.21 ¿Qué hace usted
+29.98 en la casa
+30.5 de mi abuelo?
+31.45 Esta vez,
+32.23 el que salió|esposado
+33.62 fue el policía."""
 if __name__ == "__main__":
     if check:
-        im = Image.new("RGB", (900, 1280))
-        for i, t0 in enumerate(
+        im = Image.new("RGB", (900, 2240))
+        for i, v in enumerate(
             [
-                0.54,
-                1.97,
-                3.75,
-                5.68,
-                6.64,
-                8.91,
-                10.61,
-                12.19,
-                13.89,
-                15,
-                17.6,
-                19.1,
-                20.4,
-                21.87,
-                23,
-                25.36,
-                27.18,
-                29.31,
-                30.04,
-                32.2,
+                0.11,
+                0.58,
+                0.81,
+                1.32,
+                1.72,
+                2.65,
+                3.11,
+                3.66,
+                4.29,
+                4.94,
+                5.73,
+                7.11,
+                8.22,
+                9.53,
+                10.72,
+                12.13,
+                13.47,
+                14.91,
+                16.5,
+                17.61,
+                19.94,
+                21.39,
+                23.04,
+                24.5,
+                26.32,
+                27.46,
+                28.79,
+                29.64,
+                30.84,
+                31.31,
+                31.75,
+                32.41,
+                33.21,
+                33.57,
+                34.38,
             ]
         ):
-            im.paste(finish(t0).resize((180, 320)), (i % 5 * 180, i // 5 * 320))
-        im.save("check.jpg", quality=93)
+            im.paste(finish(v).resize((180, 320)), (i % 5 * 180, i // 5 * 320))
+        im.save("check.jpg", quality=94)
     else:
-        for i in range(978):
+        for i in range(1038):
             sys.stdout.buffer.write(finish(i / 30).tobytes())
+            if i % 150 == 0:
+                print(i, file=sys.stderr)
