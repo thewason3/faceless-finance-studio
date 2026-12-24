@@ -1,0 +1,79 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Voz,DejaVu Sans,91,&H00FFFFFF,&H00FFFFFF,&H0018090F,&H66080000,-1,0,0,0,100,100,0,0,1,8,4,5,0,0,0,1
+Style: Cap,DejaVu Serif,61,&H007ADFFF,&H00FFFFFF,&H0018090F,&H80090000,-1,0,0,0,100,100,0,0,1,3,1,5,0,0,0,1
+Style: Cita,DejaVu Sans,50,&H00FFFFFF,&H00FFFFFF,&H0018090F,&H80090000,-1,0,0,0,100,100,0,0,1,3,1,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.04,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}ANTES DEL\NDILUVIO,
+Dialogue: 0,0:00:01.04,0:00:01.95,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}LA BIBLIA\NMENCIONA
+Dialogue: 0,0:00:01.95,0:00:02.65,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}QUE EXISTIERON
+Dialogue: 0,0:00:02.65,0:00:03.25,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}GIGANTES
+Dialogue: 0,0:00:03.25,0:00:04.64,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}EN LA TIERRA.
+Dialogue: 0,0:00:04.64,0:00:05.85,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}PERO…
+Dialogue: 0,0:00:05.85,0:00:07.34,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}¿DE DÓNDE\NSALIERON?
+Dialogue: 0,0:00:07.73,0:00:08.82,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}EN EL\NCAPÍTULO SEIS
+Dialogue: 0,0:00:08.82,0:00:09.56,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}DEL GÉNESIS
+Dialogue: 0,0:00:09.56,0:00:10.15,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}SE CUENTA QUE
+Dialogue: 0,0:00:10.15,0:00:11.12,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}LOS HIJOS\NDE DIOS
+Dialogue: 0,0:00:11.12,0:00:12.05,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}VIERON QUE\NLAS HIJAS
+Dialogue: 0,0:00:12.05,0:00:12.76,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}DE LOS HOMBRES
+Dialogue: 0,0:00:12.76,0:00:13.75,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}ERAN HERMOSAS
+Dialogue: 0,0:00:13.75,0:00:14.78,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}Y TOMARON\NESPOSAS
+Dialogue: 0,0:00:14.78,0:00:16.06,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}ENTRE ELLAS.
+Dialogue: 0,0:00:16.06,0:00:17.26,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}Y ENTONCES\NAPARECE
+Dialogue: 0,0:00:17.26,0:00:18.23,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}UNO DE LOS\NMAYORES
+Dialogue: 0,0:00:18.23,0:00:18.84,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}MISTERIOS
+Dialogue: 0,0:00:18.84,0:00:19.91,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}DE LA BIBLIA…
+Dialogue: 0,0:00:19.91,0:00:21.40,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}LOS NEFILIM.
+Dialogue: 0,0:00:21.64,0:00:22.75,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}ALGUNOS\NINTERPRETAN
+Dialogue: 0,0:00:22.75,0:00:23.35,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}QUE AQUELLOS
+Dialogue: 0,0:00:23.35,0:00:24.04,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}HIJOS DE DIOS
+Dialogue: 0,0:00:24.04,0:00:25.53,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}ERAN ÁNGELES\NCAÍDOS.
+Dialogue: 0,0:00:25.84,0:00:26.62,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}OTROS CREEN
+Dialogue: 0,0:00:26.62,0:00:27.16,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}QUE ERAN
+Dialogue: 0,0:00:27.16,0:00:28.35,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}SERES HUMANOS.
+Dialogue: 0,0:00:28.35,0:00:29.40,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}LA BIBLIA\NDESCRIBE
+Dialogue: 0,0:00:29.40,0:00:30.17,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}A LOS\NPODEROSOS
+Dialogue: 0,0:00:30.17,0:00:30.99,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}DE AQUELLA\NÉPOCA
+Dialogue: 0,0:00:30.99,0:00:31.65,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}COMO HOMBRES
+Dialogue: 0,0:00:31.65,0:00:32.92,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}DE GRAN\NRENOMBRE.
+Dialogue: 0,0:00:32.92,0:00:33.87,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}PERO MIENTRAS\NTANTO,
+Dialogue: 0,0:00:33.87,0:00:34.95,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}LA TIERRA\NSE LLENABA
+Dialogue: 0,0:00:34.95,0:00:35.77,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}DE VIOLENCIA.
+Dialogue: 0,0:00:35.77,0:00:36.49,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}Y DIOS DECIDIÓ
+Dialogue: 0,0:00:36.49,0:00:37.42,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}ENVIAR UN\NDILUVIO.
+Dialogue: 0,0:00:37.42,0:00:38.06,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}SIN EMBARGO,
+Dialogue: 0,0:00:38.06,0:00:39.17,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}HAY ALGO\NTODAVÍA
+Dialogue: 0,0:00:39.17,0:00:40.66,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}MÁS EXTRAÑO…
+Dialogue: 0,0:00:40.91,0:00:41.59,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}GENERACIONES
+Dialogue: 0,0:00:41.59,0:00:42.66,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}DESPUÉS\NDEL DILUVIO,
+Dialogue: 0,0:00:42.66,0:00:43.57,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}LOS\NEXPLORADORES
+Dialogue: 0,0:00:43.57,0:00:44.96,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}ENVIADOS\NPOR MOISÉS
+Dialogue: 0,0:00:44.96,0:00:45.72,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}ASEGURARON\NHABER
+Dialogue: 0,0:00:45.72,0:00:46.61,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}VISTO NEFILIM
+Dialogue: 0,0:00:46.61,0:00:47.64,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}OTRA VEZ.
+Dialogue: 0,0:00:47.64,0:00:49.00,Voz,,0,0,0,,{\pos(516,1395)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}¿CÓMO ERA\NPOSIBLE?
+Dialogue: 0,0:00:00.00,0:00:04.37,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}Génesis 6,4
+Dialogue: 0,0:00:07.69,0:00:15.67,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}Génesis 6,1-2
+Dialogue: 0,0:00:07.69,0:00:15.67,Cita,,0,0,0,,{\pos(540,283)\fad(80,80)}«los hijos de Dios vieron\Nque estas eran hermosas»
+Dialogue: 0,0:00:16.04,0:00:21.42,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}Génesis 6,4
+Dialogue: 0,0:00:16.04,0:00:21.42,Cita,,0,0,0,,{\pos(540,283)\fad(80,80)}«había en la tierra gigantes»
+Dialogue: 0,0:00:21.60,0:00:28.21,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}Interpretaciones
+Dialogue: 0,0:00:21.60,0:00:28.21,Cita,,0,0,0,,{\pos(540,283)\fad(80,80)}¿Quiénes eran los hijos de Dios?
+Dialogue: 0,0:00:28.32,0:00:32.83,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}Génesis 6,4
+Dialogue: 0,0:00:28.32,0:00:32.83,Cita,,0,0,0,,{\pos(540,283)\fad(80,80)}«los héroes famosos\Nde la antigüedad»
+Dialogue: 0,0:00:32.90,0:00:35.75,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}Génesis 6,11-13
+Dialogue: 0,0:00:35.77,0:00:38.15,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}Génesis 6,17-18
+Dialogue: 0,0:00:38.17,0:00:40.75,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}Génesis 7,17-18
+Dialogue: 0,0:00:38.17,0:00:40.75,Cita,,0,0,0,,{\pos(540,283)\fad(80,80)}«el arca flotaba en la superficie»
+Dialogue: 0,0:00:40.86,0:00:43.54,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}Números 13,1-3
+Dialogue: 0,0:00:43.55,0:00:46.18,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}Números 13,32
+Dialogue: 0,0:00:43.55,0:00:46.18,Cita,,0,0,0,,{\pos(540,283)\fad(80,80)}El texto habla de «falsos rumores».
+Dialogue: 0,0:00:46.18,0:00:49.00,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}Números 13,33
+Dialogue: 0,0:00:46.18,0:00:49.00,Cita,,0,0,0,,{\pos(540,283)\fad(80,80)}Los exploradores dijeron\N«Vimos a los gigantes»
