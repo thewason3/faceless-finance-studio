@@ -1,0 +1,78 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Voz,DejaVu Sans,93,&H00FFFFFF,&H00FFFFFF,&H0014090F,&H76050000,-1,0,0,0,103,100,0,0,1,8,4,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.28,0:00:00.99,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}EN MI ESCUELA,
+Dialogue: 0,0:00:01.15,0:00:01.76,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}MIENTRAS MÁS
+Dialogue: 0,0:00:01.76,0:00:02.38,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DINERO TIENE
+Dialogue: 0,0:00:02.38,0:00:02.90,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}TU FAMILIA,
+Dialogue: 0,0:00:03.09,0:00:03.81,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}MÁS ALTO
+Dialogue: 0,0:00:03.81,0:00:04.77,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}PUEDES VOLAR.
+Dialogue: 0,0:00:04.77,0:00:05.34,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}Y COMO YO
+Dialogue: 0,0:00:05.34,0:00:05.87,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}SOY POBRE,
+Dialogue: 0,0:00:06.06,0:00:06.36,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}TENGO
+Dialogue: 0,0:00:06.36,0:00:06.87,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}QUE SUBIR
+Dialogue: 0,0:00:06.87,0:00:07.53,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LAS ESCALERAS.
+Dialogue: 0,0:00:07.80,0:00:08.35,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}¡SON OCHO
+Dialogue: 0,0:00:08.35,0:00:09.11,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}MIL ESCALONES!
+Dialogue: 0,0:00:09.56,0:00:09.96,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}TODOS
+Dialogue: 0,0:00:09.96,0:00:10.94,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LOS DÍAS AXEL,
+Dialogue: 0,0:00:10.94,0:00:11.59,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EL CHICO MÁS
+Dialogue: 0,0:00:11.59,0:00:11.84,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}RICO
+Dialogue: 0,0:00:11.84,0:00:12.51,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}DE LA ESCUELA,
+Dialogue: 0,0:00:12.52,0:00:13.16,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ME QUITABA
+Dialogue: 0,0:00:13.16,0:00:13.81,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}LA MOCHILA
+Dialogue: 0,0:00:13.81,0:00:14.66,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}Y LA DEJABA
+Dialogue: 0,0:00:14.66,0:00:15.22,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}FLOTANDO
+Dialogue: 0,0:00:15.22,0:00:15.92,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}SOBRE LAS
+Dialogue: 0,0:00:15.92,0:00:16.33,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}NUBES.
+Dialogue: 0,0:00:16.33,0:00:16.80,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PERO HOY
+Dialogue: 0,0:00:16.80,0:00:17.22,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}SE PASÓ.
+Dialogue: 0,0:00:17.64,0:00:18.17,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}ME EMPUJÓ
+Dialogue: 0,0:00:18.17,0:00:18.49,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DESDE
+Dialogue: 0,0:00:18.49,0:00:19.16,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LA PLATAFORMA
+Dialogue: 0,0:00:19.16,0:00:19.66,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}MÁS ALTA
+Dialogue: 0,0:00:19.66,0:00:20.37,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DE LA CIUDAD.
+Dialogue: 0,0:00:20.76,0:00:21.70,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}MIENTRAS CAÍA,
+Dialogue: 0,0:00:21.70,0:00:22.00,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LÍA,
+Dialogue: 0,0:00:22.00,0:00:22.43,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LA CHICA
+Dialogue: 0,0:00:22.43,0:00:23.06,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}QUE ME GUSTA,
+Dialogue: 0,0:00:23.06,0:00:23.71,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}SALTÓ PARA
+Dialogue: 0,0:00:23.71,0:00:24.18,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}SALVARME.
+Dialogue: 0,0:00:24.53,0:00:25.70,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}INTENTÓ ACTIVAR
+Dialogue: 0,0:00:25.70,0:00:26.44,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}SUS ALAS,
+Dialogue: 0,0:00:26.44,0:00:27.21,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PERO AXEL SE
+Dialogue: 0,0:00:27.21,0:00:27.79,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LAS HABÍA
+Dialogue: 0,0:00:27.79,0:00:28.36,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DESACTIVADO.
+Dialogue: 0,0:00:28.85,0:00:29.89,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}AHORA LOS DOS
+Dialogue: 0,0:00:29.89,0:00:30.52,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ESTÁBAMOS
+Dialogue: 0,0:00:30.52,0:00:31.05,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}CAYENDO.
+Dialogue: 0,0:00:31.05,0:00:31.49,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ENTONCES
+Dialogue: 0,0:00:31.49,0:00:32.08,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}RECORDÉ LO
+Dialogue: 0,0:00:32.08,0:00:32.86,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ÚLTIMO QUE ME
+Dialogue: 0,0:00:32.86,0:00:33.65,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}DIJO MI PADRE
+Dialogue: 0,0:00:33.65,0:00:34.48,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ANTES DE MORIR.
+Dialogue: 0,0:00:34.88,0:00:35.20,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}HIJO,
+Dialogue: 0,0:00:35.54,0:00:36.21,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}NUNCA PERMITAS
+Dialogue: 0,0:00:36.21,0:00:36.69,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}QUE NADIE
+Dialogue: 0,0:00:36.69,0:00:37.08,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DESCUBRA
+Dialogue: 0,0:00:37.08,0:00:37.60,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}QUE PUEDES
+Dialogue: 0,0:00:37.60,0:00:38.12,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}HACER ESTO.
+Dialogue: 0,0:00:38.67,0:00:39.48,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ABRACÉ A LÍA,
+Dialogue: 0,0:00:39.81,0:00:40.39,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}CERRÉ
+Dialogue: 0,0:00:40.39,0:00:41.31,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LOS OJOS…
+Dialogue: 0,0:00:41.31,0:00:41.67,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}Y TODA
+Dialogue: 0,0:00:41.67,0:00:42.16,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LA CIUDAD
+Dialogue: 0,0:00:42.16,0:00:42.53,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}COMENZÓ
+Dialogue: 0,0:00:42.53,0:00:43.07,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}A DESCENDER.
+Dialogue: 0,0:00:43.63,0:00:43.99,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}YO NO
+Dialogue: 0,0:00:43.99,0:00:44.62,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}PODÍA VOLAR,
+Dialogue: 0,0:00:44.81,0:00:45.44,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PERO PODÍA
+Dialogue: 0,0:00:45.44,0:00:45.93,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}CONTROLAR
+Dialogue: 0,0:00:45.93,0:00:46.58,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}LA GRAVEDAD.

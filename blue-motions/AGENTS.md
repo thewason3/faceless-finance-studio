@@ -21,3 +21,7 @@ En diálogos visibles, sincronizar la forma de la boca con las sílabas y las pa
 ## Evolución de cada estreno
 
 El creador quiere seguir mejorando incluso cuando una entrega funciona. Elegir una mejora concreta, comprobarla en el MP4 y documentar el resultado y el siguiente punto débil. Contrastar las portadas y los títulos recientes antes de proponer otros. Cambiar composición, protagonista visual y construcción de la frase cuando repitan un patrón. Evitar promesas de monetización o alcance.
+
+## Academia Aura
+
+Para la línea de la escuela flotante usar [el diseño B de Blue](aura/Blue.jpg) y [el proyecto vectorial](aura/README.md). Conservar la silueta alta, delgada y atlética, la cabeza redonda, la gorra roja, el ala geométrica y la sudadera azul con capucha amarilla. Priorizar Shorts de 40 a 55 segundos con desenlace comprensible. Para una versión de 8 a 9 minutos desarrollar consecuencias y escenas nuevas. Mantener las otras líneas del canal por separado.
