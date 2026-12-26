@@ -1,0 +1,60 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Voz,DejaVu Sans,93,&H00FFFFFF,&H00FFFFFF,&H0014090F,&H76050000,-1,0,0,0,103,100,0,0,1,8,4,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.01,0:00:00.29,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}¡HUZZ!
+Dialogue: 0,0:00:00.29,0:00:00.63,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}¡HUZZ!
+Dialogue: 0,0:00:00.68,0:00:01.00,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ACABO
+Dialogue: 0,0:00:01.00,0:00:01.62,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DE DESTRUIR
+Dialogue: 0,0:00:01.62,0:00:02.21,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}MI ESCUELA
+Dialogue: 0,0:00:02.63,0:00:03.39,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}POR DECIR UNA
+Dialogue: 0,0:00:03.39,0:00:04.04,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}SOLA MENTIRA.
+Dialogue: 0,0:00:04.49,0:00:05.34,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EN MI CIUDAD,
+Dialogue: 0,0:00:05.34,0:00:05.76,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}CADA VEZ
+Dialogue: 0,0:00:05.76,0:00:06.29,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}QUE MIENTES
+Dialogue: 0,0:00:06.29,0:00:06.95,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}AUMENTAS
+Dialogue: 0,0:00:06.95,0:00:07.64,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}DE PESO.
+Dialogue: 0,0:00:07.64,0:00:08.67,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}AYER AXEL DIJO
+Dialogue: 0,0:00:08.67,0:00:09.74,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}QUE TENÍA NOVIA
+Dialogue: 0,0:00:09.74,0:00:10.46,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}Y ATRAVESÓ
+Dialogue: 0,0:00:10.46,0:00:11.23,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}TRES PISOS.
+Dialogue: 0,0:00:11.67,0:00:12.22,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PERO HOY,
+Dialogue: 0,0:00:12.22,0:00:12.58,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DELANTE
+Dialogue: 0,0:00:12.58,0:00:13.00,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DE TODA
+Dialogue: 0,0:00:13.00,0:00:13.53,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}LA ESCUELA,
+Dialogue: 0,0:00:13.53,0:00:14.31,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ME PREGUNTÓ SI
+Dialogue: 0,0:00:14.31,0:00:15.11,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}ME GUSTABA LÍA.
+Dialogue: 0,0:00:15.50,0:00:15.94,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}TODOS ME
+Dialogue: 0,0:00:15.94,0:00:16.29,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ESTABAN
+Dialogue: 0,0:00:16.29,0:00:16.64,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}MIRANDO.
+Dialogue: 0,0:00:17.08,0:00:17.33,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ASÍ
+Dialogue: 0,0:00:17.33,0:00:18.07,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}QUE RESPONDÍ…
+Dialogue: 0,0:00:18.27,0:00:18.79,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}¡NO!
+Dialogue: 0,0:00:19.32,0:00:19.81,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EL SUELO
+Dialogue: 0,0:00:19.81,0:00:20.21,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}COMENZÓ
+Dialogue: 0,0:00:20.21,0:00:20.83,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}A AGRIETARSE.
+Dialogue: 0,0:00:21.23,0:00:21.73,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ATRAVESÉ
+Dialogue: 0,0:00:21.73,0:00:22.40,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}LA ESCUELA,
+Dialogue: 0,0:00:22.49,0:00:23.33,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DOS CALLES
+Dialogue: 0,0:00:23.43,0:00:24.16,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}Y UNA ESTACIÓN
+Dialogue: 0,0:00:24.16,0:00:24.62,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}DE METRO.
+Dialogue: 0,0:00:25.04,0:00:25.38,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}CUANDO
+Dialogue: 0,0:00:25.38,0:00:25.87,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}FINALMENTE
+Dialogue: 0,0:00:25.87,0:00:26.59,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}CONSEGUÍ SALIR,
+Dialogue: 0,0:00:26.76,0:00:27.89,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}LÍA SE ACERCÓ
+Dialogue: 0,0:00:27.89,0:00:28.74,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}Y ME DIJO…
+Dialogue: 0,0:00:28.74,0:00:29.26,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}TRANQUILO,
+Dialogue: 0,0:00:29.26,0:00:30.15,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}TÚ TAMPOCO
+Dialogue: 0,0:00:30.15,0:00:30.99,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ME GUSTAS.
+Dialogue: 0,0:00:30.99,0:00:31.49,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}Y BUENO…
+Dialogue: 0,0:00:31.80,0:00:32.45,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}TODAVÍA ESTÁN
+Dialogue: 0,0:00:32.45,0:00:32.92,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}INTENTANDO
+Dialogue: 0,0:00:32.92,0:00:33.28,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}SACARLA
+Dialogue: 0,0:00:33.28,0:00:33.86,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DEL CENTRO
+Dialogue: 0,0:00:33.86,0:00:34.56,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}DE LA TIERRA.

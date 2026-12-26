@@ -104,6 +104,9 @@ def wingmark(x, y, s=1, col=white):
     end()
 
 
+mouth_open = None
+
+
 def head(w, t, m, look, tilt, shut):
     go(0, 0, 1, tilt)
     a = w == "A"
@@ -192,7 +195,11 @@ def head(w, t, m, look, tilt, shut):
             E("ffafbd", i * 38, 24, 9, 4)
         if dad:
             E("284585ac", x, 3, 21, 17, 2)
-    if m in ["fear", "talk"]:
+    if mouth_open is not None:
+        E(ink, 0, 32, 9 + mouth_open * 6, 1.6 + mouth_open * 11)
+        if mouth_open > 0.4:
+            E("ff6079", 0, 32 + mouth_open * 6, 7 * mouth_open, 3 * mouth_open)
+    elif m in ["fear", "talk"]:
         E(ink, 0, 32, 7, 10 if m == "fear" else 5)
     elif a and m == "smile":
         P(white, "M-18 25 Q0 36 21 26 Q7 52 -18 25Z", 2)
@@ -328,7 +335,7 @@ def actor(
         )
     if pack:
         bag(-77, 151, 0.77, -7)
-    for i in ([1, -1] if legs is not None else []):
+    for i in [1, -1] if legs is not None else []:
         limb(
             i * 30,
             277,
@@ -340,7 +347,8 @@ def actor(
         )
     go(0, 0)
     C.scale(1.18 if ax else 0.92 if li else 1, 1)
-    limb(64, 118, -arms[1], el[1], body, dim, watch=ax)
+    if arms is not None:
+        limb(64, 118, -arms[1], el[1], body, dim, watch=ax)
     P(
         c,
         "M-77 94 L-22 73 L29 75 L74 96 Q81 144 58 190 L51 236 L65 280 Q0 305 -65 279 L-54 229 L-79 145Z",
@@ -370,7 +378,8 @@ def actor(
         P(white, "M-41 81 L10 153 L51 86Z", 2)
         P(gold, "M-8 105 L17 107 L11 122 L20 176 L6 192 L-5 177 L0 121Z", 2)
         wingmark(43, 142, 0.68, gold)
-    limb(-68, 118, -arms[0], el[0], body, dim)
+    if arms is not None:
+        limb(-68, 118, -arms[0], el[0], body, dim)
     P(body, "M-23 50 L23 48 L26 85 Q14 118 -21 92Z", 3)
     end()
     head(w, t, m, look, tilt + sin(t * 4) * 2, shut)
