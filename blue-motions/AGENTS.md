@@ -25,3 +25,5 @@ El creador quiere seguir mejorando incluso cuando una entrega funciona. Elegir u
 ## Academia Aura
 
 Para la línea de la escuela flotante usar [el diseño B de Blue](aura/Blue.jpg) y [el proyecto vectorial](aura/README.md). Conservar la silueta alta, delgada y atlética, la cabeza redonda, la gorra roja, el ala geométrica y la sudadera azul con capucha amarilla. Priorizar Shorts de 40 a 55 segundos con desenlace comprensible. Para una versión de 8 a 9 minutos desarrollar consecuencias y escenas nuevas. Mantener las otras líneas del canal por separado.
+
+Para nuevos planos de Aura partir de [la versión con escenarios 3D](aura3d/README.md). Mantener la profundidad al mover la cámara, con geometría, luz y sombras en el espacio. Elegir la perspectiva de cada zapatilla según el cuerpo y la cámara, separar el giro del tobillo de la rodilla y comprobar ambas suelas en el suelo, en escaleras y al aterrizar.

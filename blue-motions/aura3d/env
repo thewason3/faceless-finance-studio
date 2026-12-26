@@ -1,0 +1,2 @@
+export PYTHONPATH="$(cd .. && pwd)" MESA_SHADER_CACHE_DIR=/tmp/cache OPENBLAS_NUM_THREADS=1 XDG_CACHE_HOME=/tmp/cache
+py=../.venv/bin/python

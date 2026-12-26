@@ -6,6 +6,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 
 | Producción | Ver / descargar | Fuentes | Planos |
 | --- | --- | --- | --- |
+| Academia Aura 01 · Entornos 3D | [47,4 s · Full HD](../videos/Blue_Aura_3D.mp4) · [Móvil](../videos/Blue_Aura_3D_movil.mp4) | [Producción](aura3d/) · [Antes y después](aura3d/comparacion.jpg) · [Portada](aura3d/portada.jpg) | [Planos](aura3d/planos.jpg) |
 | Academia Aura 01 · La escuela flotante | [47,4 s · 1080 × 1920](../videos/Blue_Aura.mp4) · [Móvil](../videos/Blue_Aura_movil.mp4) | [Producción](aura/) · [Blue](aura/Blue.jpg) · [Portada](aura/portada.jpg) | [Planos](aura/planos.jpg) |
 | Prueba 2D · El guante se rinde | [5 s · 1080 × 1920](../videos/Blue_Nube.mp4) | [Fuentes](nube/) | [Planos](nube/planos.jpg) |
 | Prueba 2.5D · Blue y Axel en la academia flotante | [5 s · 1080 × 1920](../videos/Blue_Altura.mp4) | [Fuentes](altura/) | [Planos](altura/planos.jpg) |
