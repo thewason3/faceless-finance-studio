@@ -1,0 +1,2 @@
+source ../aura3d/env
+export PYTHONPATH="$PYTHONPATH:$PYTHONPATH/aura3d"

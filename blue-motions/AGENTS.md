@@ -31,3 +31,5 @@ Para nuevos planos de Aura partir de [la versión con escenarios 3D](aura3d/READ
 En los planos nuevos de Aura usar [la marcha 3D y sus pruebas](aura3d/README.md#movimiento-reutilizable-para-próximos-episodios). Verificar el apoyo en coordenadas de mundo con la cámara en movimiento y revisar el despeje de los escalones.
 
 Para Aura conservar la malla continua de [pantalón y zapatillas](aura3d/pantalon.py). Revisar rodillas y tobillos ampliados durante flexión y evitar articulaciones visibles como bolas.
+
+Para una toma de Blue completamente tridimensional, consultar [Blue 360](blue360/README.md). Mantener el personaje en el mismo render de geometría, luces, sombras y profundidad que los objetos. Comprobar perfil, espalda, apoyos y agarres durante el movimiento. La prueba 360 se conserva por separado de los cortos terminados.
