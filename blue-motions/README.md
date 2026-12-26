@@ -12,6 +12,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 
 | Producción | Ver / descargar | Fuentes | Planos |
 | --- | --- | --- | --- |
+| Fútbol Shaolin · Capítulo 1 | [56,7 s · Full HD](../videos/Blue_Shaolin.mp4) · [Móvil](../videos/Blue_Shaolin_movil.mp4) | [Producción](shaolin/) · [Portada](shaolin/portada.jpg) | [Planos](shaolin/planos.jpg) |
 | El peso de una mentira | [35,3 s · Full HD](../videos/Blue_Mentira.mp4) · [Móvil](../videos/Blue_Mentira_movil.mp4) | [Producción](peso/) · [Huzz](peso/huzz.wav) · [Portada](peso/portada.jpg) | [Planos](peso/planos.jpg) |
 | Academia Aura 01 · Entornos 3D | [47,4 s · Full HD](../videos/Blue_Aura_3D.mp4) · [Móvil](../videos/Blue_Aura_3D_movil.mp4) | [Producción](aura3d/) · [Antes y después](aura3d/comparacion.jpg) · [Portada](aura3d/portada.jpg) | [Planos](aura3d/planos.jpg) |
 | Academia Aura 01 · La escuela flotante | [47,4 s · 1080 × 1920](../videos/Blue_Aura.mp4) · [Móvil](../videos/Blue_Aura_movil.mp4) | [Producción](aura/) · [Blue](aura/Blue.jpg) · [Portada](aura/portada.jpg) | [Planos](aura/planos.jpg) |
@@ -92,6 +93,7 @@ Conservamos al protagonista de gorra roja y las herramientas. Diseñamos desde c
 
 | Historia | Mundo y paleta | Movimiento que cuenta la historia |
 | --- | --- | --- |
+| Fútbol Shaolin | Césped esmeralda entre torres, patio bermellón y estanque de entrenamiento en Dengfeng | Del penal fallido a la órbita sobre postes y la cámara detrás de los once defensores |
 | Penal cósmico | Cancha verde y espacio violeta | El encuadre cambia de escala con cada gol |
 | El niño que robó el Sol | Ciudad helada, central y montaña en azul y oro | La cámara persigue la esfera hasta el amanecer |
 | El niño que rompió el tiempo | Desfiladero de jade, cascada y taller de cobre | El guante oculta el robo y el paso del agua nos lleva a treinta años de recuerdos |

@@ -1,0 +1,308 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Voz,DejaVu Sans,86,&H00FFFFFF,&H00FFFFFF,&H0014090F,&H76050000,-1,0,0,0,103,100,0,0,1,8,4,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.22,0:00:00.93,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}EN MI CIUDAD,
+Dialogue: 0,0:00:01.22,0:00:01.98,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}TODOS NACEN
+Dialogue: 0,0:00:01.98,0:00:02.65,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}CON UN TALENTO
+Dialogue: 0,0:00:02.65,0:00:03.19,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}INCREÍBLE
+Dialogue: 0,0:00:03.19,0:00:03.94,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}PARA EL FÚTBOL.
+Dialogue: 0,0:00:04.34,0:00:04.92,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}TODOS,
+Dialogue: 0,0:00:05.13,0:00:05.85,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}MENOS YO.
+Dialogue: 0,0:00:06.23,0:00:07.01,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}¡ACABO DE FALLAR
+Dialogue: 0,0:00:07.01,0:00:07.48,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}UN PENAL
+Dialogue: 0,0:00:07.48,0:00:08.11,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}SIN PORTERO!
+Dialogue: 0,0:00:08.51,0:00:09.03,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}Y AXEL,
+Dialogue: 0,0:00:09.03,0:00:09.53,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EL MEJOR
+Dialogue: 0,0:00:09.53,0:00:09.99,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}JUGADOR
+Dialogue: 0,0:00:09.99,0:00:10.84,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DE MI ESCUELA,
+Dialogue: 0,0:00:10.93,0:00:11.43,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EMPEZÓ
+Dialogue: 0,0:00:11.43,0:00:12.09,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}A BURLARSE.
+Dialogue: 0,0:00:12.40,0:00:13.10,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}¡HASTA SENTADO
+Dialogue: 0,0:00:13.10,0:00:13.75,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}TE LO PARO!
+Dialogue: 0,0:00:14.17,0:00:14.96,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ASÍ QUE DECIDÍ
+Dialogue: 0,0:00:14.96,0:00:15.70,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}VIAJAR A CHINA
+Dialogue: 0,0:00:15.70,0:00:16.26,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PARA ENTRENAR
+Dialogue: 0,0:00:16.26,0:00:16.84,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}CON LOS MONJES
+Dialogue: 0,0:00:16.84,0:00:17.27,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}SHAOLIN.
+Dialogue: 0,0:00:17.62,0:00:18.20,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PERO CUANDO
+Dialogue: 0,0:00:18.20,0:00:18.61,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LLEGUÉ,
+Dialogue: 0,0:00:18.61,0:00:19.18,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EL MAESTRO
+Dialogue: 0,0:00:19.18,0:00:19.57,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ME QUITÓ
+Dialogue: 0,0:00:19.57,0:00:20.11,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EL BALÓN.
+Dialogue: 0,0:00:20.43,0:00:21.12,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ME HIZO CORRER
+Dialogue: 0,0:00:21.12,0:00:21.78,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}SOBRE EL AGUA,
+Dialogue: 0,0:00:21.78,0:00:22.66,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}ESQUIVAR PIEDRAS
+Dialogue: 0,0:00:22.66,0:00:23.15,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}Y MANTENER
+Dialogue: 0,0:00:23.15,0:00:23.92,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EL EQUILIBRIO
+Dialogue: 0,0:00:23.92,0:00:24.43,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}SOBRE UNOS
+Dialogue: 0,0:00:24.43,0:00:24.82,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}POSTES
+Dialogue: 0,0:00:24.82,0:00:25.38,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DE MADERA.
+Dialogue: 0,0:00:25.78,0:00:26.30,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DESPUÉS DE
+Dialogue: 0,0:00:26.30,0:00:27.08,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}TRES MESES,
+Dialogue: 0,0:00:27.22,0:00:28.02,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LE PREGUNTÉ
+Dialogue: 0,0:00:28.31,0:00:28.90,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}¿Y CUÁNDO
+Dialogue: 0,0:00:28.90,0:00:29.58,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}VAMOS A JUGAR
+Dialogue: 0,0:00:29.58,0:00:30.07,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}AL FÚTBOL?
+Dialogue: 0,0:00:30.46,0:00:31.04,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EL MAESTRO
+Dialogue: 0,0:00:31.04,0:00:31.58,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}SONRIÓ.
+Dialogue: 0,0:00:31.86,0:00:32.69,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}YA ESTÁS LISTO.
+Dialogue: 0,0:00:33.20,0:00:33.97,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}CUANDO REGRESÉ
+Dialogue: 0,0:00:33.97,0:00:34.55,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}A MI CIUDAD,
+Dialogue: 0,0:00:34.57,0:00:35.19,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}AXEL ME RETÓ
+Dialogue: 0,0:00:35.19,0:00:35.74,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}A UN PENAL
+Dialogue: 0,0:00:35.74,0:00:36.15,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}FRENTE A
+Dialogue: 0,0:00:36.15,0:00:37.06,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}TODA LA ESCUELA.
+Dialogue: 0,0:00:37.40,0:00:38.00,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ESTA VEZ,
+Dialogue: 0,0:00:38.02,0:00:38.39,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PUSO A
+Dialogue: 0,0:00:38.39,0:00:39.31,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}11 JUGADORES
+Dialogue: 0,0:00:39.31,0:00:40.16,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EN LA PORTERÍA.
+Dialogue: 0,0:00:40.56,0:00:41.02,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}RESPIRÉ
+Dialogue: 0,0:00:41.02,0:00:41.93,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PROFUNDAMENTE,
+Dialogue: 0,0:00:42.16,0:00:43.14,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}TOMÉ IMPULSO
+Dialogue: 0,0:00:43.22,0:00:43.92,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}Y DISPARÉ.
+Dialogue: 0,0:00:44.34,0:00:44.85,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EL BALÓN
+Dialogue: 0,0:00:44.85,0:00:45.35,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PASÓ ENTRE
+Dialogue: 0,0:00:45.35,0:00:45.79,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}LOS 11
+Dialogue: 0,0:00:45.79,0:00:46.40,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}JUGADORES
+Dialogue: 0,0:00:46.62,0:00:47.11,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}Y ROMPIÓ
+Dialogue: 0,0:00:47.11,0:00:47.52,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}LA RED.
+Dialogue: 0,0:00:47.97,0:00:48.45,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}TODOS
+Dialogue: 0,0:00:48.45,0:00:48.94,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}SE QUEDARON
+Dialogue: 0,0:00:48.94,0:00:49.45,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}EN SILENCIO.
+Dialogue: 0,0:00:49.89,0:00:50.34,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ENTONCES
+Dialogue: 0,0:00:50.34,0:00:50.88,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}APARECIÓ
+Dialogue: 0,0:00:50.88,0:00:51.44,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EL MAESTRO
+Dialogue: 0,0:00:51.44,0:00:51.90,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}Y ME DIJO
+Dialogue: 0,0:00:52.20,0:00:52.64,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}BLUE,
+Dialogue: 0,0:00:53.00,0:00:53.56,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}¿QUIÉN TE DIO
+Dialogue: 0,0:00:53.56,0:00:54.01,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PERMISO
+Dialogue: 0,0:00:54.01,0:00:54.36,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DE USAR
+Dialogue: 0,0:00:54.36,0:00:55.05,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}EL 10 %
+Dialogue: 0,0:00:55.05,0:00:55.94,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}DE TU FUERZA?
+Dialogue: 1,0:00:00.00,0:00:01.23,Voz,,0,0,0,,{\pos(525,345)\fs112\frz4\bord11\shad9\fscx93\fscy93\t(0,150,\fscx109\fscy109)\t(150,300,\fscx98\fscy98)}¿1 CONTRA {\c&H2FD9FF&}11?
+Dialogue: 1,0:00:14.18,0:00:15.72,Voz,,0,0,0,,{\move(375,304,516,304,0,178)\fs68\fad(98,100)\c&H49DDFF&}DENGFENG · CHINA
+Dialogue: 1,0:00:38.87,0:00:40.43,Voz,,0,0,0,,{\pos(509,302)\fs96\fad(90,100)\frz-3}1  VS  11
+Dialogue: 1,0:00:54.43,0:00:56.36,Voz,,0,0,0,,{\pos(506,332)\fs166\bord13\shad10\frz6\c&H34E9FF&\fscx41\fscy41\t(0,105,\fscx108\fscy108)\t(106,205,\fscx98\fscy98)}¿10 %?
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1195 960 l 880 960 1195 992
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1185 1164 l 1034 1117 1179 1196
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1155 1363 l 965 1238 1144 1393
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1107 1550 l 888 1322 1091 1577
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1041 1718 l 810 1368 1021 1743
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 961 1863 l 870 1670 936 1884
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 867 1981 l 772 1685 839 1997
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 764 2068 l 682 1663 733 2079
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 653 2122 l 603 1608 622 2127
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 540 2140 l 540 1909 508 2140
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 426 2122 l 457 1807 394 2116
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 315 2068 l 393 1684 285 2057
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 212 1981 l 351 1549 184 1965
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 118 1863 l 193 1704 94 1843
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 38 1718 l 164 1527 17 1693
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -27 1550 l 158 1356 -43 1522
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -75 1363 l 173 1200 -86 1333
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -105 1164 l 204 1066 -110 1133
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -115 960 l 37 960 -115 928
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -105 755 l 94 818 -99 723
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -75 556 l 161 711 -64 526
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -27 369 l 234 641 -11 342
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 38 201 l 145 363 58 176
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 118 56 l 241 318 143 35
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 212 -61 l 332 312 240 -77
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 315 -148 l 414 341 346 -159
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 426 -202 l 448 24 457 -207
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 539 -220 l 539 99 571 -220
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 653 -202 l 614 201 685 -196
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 764 -148 l 669 320 794 -137
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 867 -61 l 809 117 895 -45
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 961 56 l 854 283 985 76
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1041 201 l 877 450 1062 226
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1107 370 l 878 608 1123 397
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1155 556 l 860 750 1166 586
+Dialogue: 1,0:00:07.04,0:00:07.25,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1185 755 l 1034 802 1190 786
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1195 960 l 880 960 1195 992
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1185 1164 l 1034 1117 1179 1196
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1155 1363 l 965 1238 1144 1393
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1107 1550 l 888 1322 1091 1577
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1041 1718 l 810 1368 1021 1743
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 961 1863 l 870 1670 936 1884
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 867 1981 l 772 1685 839 1997
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 764 2068 l 682 1663 733 2079
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 653 2122 l 603 1608 622 2127
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 540 2140 l 540 1909 508 2140
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 426 2122 l 457 1807 394 2116
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 315 2068 l 393 1684 285 2057
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 212 1981 l 351 1549 184 1965
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 118 1863 l 193 1704 94 1843
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 38 1718 l 164 1527 17 1693
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -27 1550 l 158 1356 -43 1522
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -75 1363 l 173 1200 -86 1333
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -105 1164 l 204 1066 -110 1133
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -115 960 l 37 960 -115 928
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -105 755 l 94 818 -99 723
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -75 556 l 161 711 -64 526
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -27 369 l 234 641 -11 342
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 38 201 l 145 363 58 176
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 118 56 l 241 318 143 35
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 212 -61 l 332 312 240 -77
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 315 -148 l 414 341 346 -159
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 426 -202 l 448 24 457 -207
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 539 -220 l 539 99 571 -220
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 653 -202 l 614 201 685 -196
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 764 -148 l 669 320 794 -137
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 867 -61 l 809 117 895 -45
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 961 56 l 854 283 985 76
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1041 201 l 877 450 1062 226
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1107 370 l 878 608 1123 397
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1155 556 l 860 750 1166 586
+Dialogue: 1,0:00:18.64,0:00:18.81,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1185 755 l 1034 802 1190 786
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1195 960 l 880 960 1195 992
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1185 1164 l 1034 1117 1179 1196
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1155 1363 l 965 1238 1144 1393
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1107 1550 l 888 1322 1091 1577
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1041 1718 l 810 1368 1021 1743
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 961 1863 l 870 1670 936 1884
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 867 1981 l 772 1685 839 1997
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 764 2068 l 682 1663 733 2079
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 653 2122 l 603 1608 622 2127
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 540 2140 l 540 1909 508 2140
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 426 2122 l 457 1807 394 2116
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 315 2068 l 393 1684 285 2057
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 212 1981 l 351 1549 184 1965
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 118 1863 l 193 1704 94 1843
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 38 1718 l 164 1527 17 1693
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -27 1550 l 158 1356 -43 1522
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -75 1363 l 173 1200 -86 1333
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -105 1164 l 204 1066 -110 1133
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -115 960 l 37 960 -115 928
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -105 755 l 94 818 -99 723
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -75 556 l 161 711 -64 526
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -27 369 l 234 641 -11 342
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 38 201 l 145 363 58 176
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 118 56 l 241 318 143 35
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 212 -61 l 332 312 240 -77
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 315 -148 l 414 341 346 -159
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 426 -202 l 448 24 457 -207
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 539 -220 l 539 99 571 -220
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 653 -202 l 614 201 685 -196
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 764 -148 l 669 320 794 -137
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 867 -61 l 809 117 895 -45
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 961 56 l 854 283 985 76
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1041 201 l 877 450 1062 226
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1107 370 l 878 608 1123 397
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1155 556 l 860 750 1166 586
+Dialogue: 1,0:00:43.87,0:00:44.30,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1185 755 l 1034 802 1190 786
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1195 960 l 880 960 1195 992
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1185 1164 l 1034 1117 1179 1196
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1155 1363 l 965 1238 1144 1393
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1107 1550 l 888 1322 1091 1577
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1041 1718 l 810 1368 1021 1743
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 961 1863 l 870 1670 936 1884
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 867 1981 l 772 1685 839 1997
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 764 2068 l 682 1663 733 2079
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 653 2122 l 603 1608 622 2127
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 540 2140 l 540 1909 508 2140
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 426 2122 l 457 1807 394 2116
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 315 2068 l 393 1684 285 2057
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 212 1981 l 351 1549 184 1965
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 118 1863 l 193 1704 94 1843
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 38 1718 l 164 1527 17 1693
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -27 1550 l 158 1356 -43 1522
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -75 1363 l 173 1200 -86 1333
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -105 1164 l 204 1066 -110 1133
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -115 960 l 37 960 -115 928
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -105 755 l 94 818 -99 723
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -75 556 l 161 711 -64 526
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -27 369 l 234 641 -11 342
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 38 201 l 145 363 58 176
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 118 56 l 241 318 143 35
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 212 -61 l 332 312 240 -77
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 315 -148 l 414 341 346 -159
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 426 -202 l 448 24 457 -207
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 539 -220 l 539 99 571 -220
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 653 -202 l 614 201 685 -196
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 764 -148 l 669 320 794 -137
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 867 -61 l 809 117 895 -45
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 961 56 l 854 283 985 76
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1041 201 l 877 450 1062 226
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1107 370 l 878 608 1123 397
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1155 556 l 860 750 1166 586
+Dialogue: 1,0:00:44.32,0:00:45.45,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1185 755 l 1034 802 1190 786
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1195 960 l 880 960 1195 992
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1185 1164 l 1034 1117 1179 1196
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1155 1363 l 965 1238 1144 1393
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1107 1550 l 888 1322 1091 1577
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1041 1718 l 810 1368 1021 1743
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 961 1863 l 870 1670 936 1884
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 867 1981 l 772 1685 839 1997
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 764 2068 l 682 1663 733 2079
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 653 2122 l 603 1608 622 2127
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 540 2140 l 540 1909 508 2140
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 426 2122 l 457 1807 394 2116
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 315 2068 l 393 1684 285 2057
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 212 1981 l 351 1549 184 1965
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 118 1863 l 193 1704 94 1843
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 38 1718 l 164 1527 17 1693
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -27 1550 l 158 1356 -43 1522
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -75 1363 l 173 1200 -86 1333
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -105 1164 l 204 1066 -110 1133
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -115 960 l 37 960 -115 928
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -105 755 l 94 818 -99 723
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -75 556 l 161 711 -64 526
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -27 369 l 234 641 -11 342
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 38 201 l 145 363 58 176
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 118 56 l 241 318 143 35
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 212 -61 l 332 312 240 -77
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 315 -148 l 414 341 346 -159
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 426 -202 l 448 24 457 -207
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 539 -220 l 539 99 571 -220
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 653 -202 l 614 201 685 -196
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 764 -148 l 669 320 794 -137
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 867 -61 l 809 117 895 -45
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 961 56 l 854 283 985 76
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1041 201 l 877 450 1062 226
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1107 370 l 878 608 1123 397
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1155 556 l 860 750 1166 586
+Dialogue: 1,0:00:46.79,0:00:47.29,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1185 755 l 1034 802 1190 786
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1195 960 l 880 960 1195 992
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1185 1164 l 1034 1117 1179 1196
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1155 1363 l 965 1238 1144 1393
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1107 1550 l 888 1322 1091 1577
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1041 1718 l 810 1368 1021 1743
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 961 1863 l 870 1670 936 1884
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 867 1981 l 772 1685 839 1997
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 764 2068 l 682 1663 733 2079
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 653 2122 l 603 1608 622 2127
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 540 2140 l 540 1909 508 2140
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 426 2122 l 457 1807 394 2116
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 315 2068 l 393 1684 285 2057
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 212 1981 l 351 1549 184 1965
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 118 1863 l 193 1704 94 1843
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 38 1718 l 164 1527 17 1693
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -27 1550 l 158 1356 -43 1522
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -75 1363 l 173 1200 -86 1333
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -105 1164 l 204 1066 -110 1133
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -115 960 l 37 960 -115 928
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -105 755 l 94 818 -99 723
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -75 556 l 161 711 -64 526
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m -27 369 l 234 641 -11 342
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 38 201 l 145 363 58 176
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 118 56 l 241 318 143 35
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 212 -61 l 332 312 240 -77
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 315 -148 l 414 341 346 -159
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 426 -202 l 448 24 457 -207
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 539 -220 l 539 99 571 -220
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 653 -202 l 614 201 685 -196
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 764 -148 l 669 320 794 -137
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 867 -61 l 809 117 895 -45
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 961 56 l 854 283 985 76
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1041 201 l 877 450 1062 226
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1107 370 l 878 608 1123 397
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1155 556 l 860 750 1166 586
+Dialogue: 1,0:00:54.43,0:00:54.67,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&H62&\fad(25,130)}m 1185 755 l 1034 802 1190 786
