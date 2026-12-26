@@ -10,6 +10,8 @@ Al terminar, enlazar el MP4 de ../../videos/, la portada, planos.jpg y guion.srt
 
 - Premisa, protagonista, objetivo y obstáculo [completar]
 - Primeros cuatro segundos, prueba sin audio y pregunta pendiente [completar]
+- Blue joven · Regla y pista previa. Blue hizo ___ porque ___ y por eso ___.
+- Dos posturas defendibles sobre su decisión y el coste de cada opción [completar]
 - Reparto, siluetas, emoción y gestos de quien escucha [completar]
 - Mundo, luz y movimiento que distinguen esta historia de las anteriores [completar]
 

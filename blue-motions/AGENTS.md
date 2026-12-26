@@ -10,6 +10,10 @@ Diseña un mundo propio para cada historia. No recicles ciudades, escenarios, to
 
 Priorizar la retención desde el primer fotograma en cada corto. Diseñar juntos acción, primera frase y sonido. Antes del segundo cuatro debe entenderse qué despierta curiosidad, incluso al verlo en silencio. Revisar ese tramo en formato móvil con y sin audio. Reservar la explicación para la historia.
 
+## Guiones de Blue joven
+
+Antes de proponer una idea o enviarla a grabar, aplica la [prueba de claridad y debate](../.agents/skills/blue-motions/references/direccion.md#claridad-y-debate). El público debe entender qué ocurrió y poder discrepar sobre si Blue hizo bien.
+
 ## Actuación facial
 
 En diálogos visibles, sincronizar la forma de la boca con las sílabas y las pausas. Distinguir la voz en off del habla en escena. Animar también a quien escucha con mirada, cejas, parpadeos y gestos de cabeza acordes a cada emoción. Revisar los primeros planos con audio y en silencio. Ver la prueba de isla/gestos.py.

@@ -7,6 +7,10 @@ description: Crea y revisa Shorts originales de animación 3D para BLUE-MOTIONS 
 
 Trabaja en español. Lee primero [las reglas del canal](../../../blue-motions/AGENTS.md), [el catálogo y el entorno](../../../blue-motions/README.md) y las instrucciones aplicables del repositorio. Usa el estudio Python de `blue-motions/`. El proyecto Remotion de finanzas es independiente. Un agente sin soporte de skills puede abrir este archivo y seguirlo desde la raíz.
 
+## Antes de proponer una historia de Blue joven
+
+Aplica [la prueba de claridad y debate](references/direccion.md#claridad-y-debate). Hazla incluso si solo piden una idea. Antes de entregar la voz, comprueba que se entiende el resultado sin explicaciones extra y que hay motivos para discrepar sobre lo que hizo Blue. Si falla, reescribe el guion.
+
 ## Identificar el encargo
 
 - **Ideas o revisión**. Explica el conflicto, qué se ve en los primeros cuatro segundos y cómo se resuelve. Si algo resulta confuso, aclara quién hace qué, qué cambia y por qué. Entrega texto para grabar separado de las indicaciones técnicas. Conserva el alcance pedido.

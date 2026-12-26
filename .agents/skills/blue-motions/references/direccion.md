@@ -16,6 +16,21 @@ La voz elegida es BLUE. Mario aparece en el archivo histórico. Conservar la tom
 
 **Ejemplo inédito de planificación**. En una lavandería, cada calcetín perdido vuelve gigante. El primer fotograma muestra un tambor que se abomba. A los dos segundos una media sale disparada y tapa a BLUE. Al cuarto segundo la máquina marca que falta el otro. La pregunta es dónde aparecerá su pareja. Diseñar el resto de la historia antes de animar.
 
+## Claridad y debate
+
+Criterio de BLUE para adaptar las referencias de Cluster a historias propias. Usar el [Blue joven aprobado](../../../../blue-motions/recuerdos/casting/Blue.jpg) en esta línea. Escribir en primera persona con lenguaje cotidiano, humor y conflictos que también interesen a adolescentes y adultos.
+
+1. En los primeros dos segundos mostrar una regla extraña en acción. Antes del cuarto, hacerla personal. Por ejemplo, «Aquí los ricos pagan para que otro pelee por ellos. El príncipe acaba de contratarme».
+2. Mostrar quién gana, quién paga el precio y por qué Blue aceptaría. En una leyenda, conservar el conflicto humano e inventar una regla social propia. Darle a cada personaje una razón para actuar.
+3. Sembrar una pista visible antes de la revelación. Cada cambio de plano aporta una prueba, una decisión o una reacción. Dejar tiempo para reconocer la pista cuando vuelve.
+4. Mostrar qué elige Blue y a quién afecta. Resolver la promesa del inicio en el mismo episodio. Evitar familiares sorpresa, amenazas nuevas en la última frase o cortes que exigen una segunda parte para entender qué pasó.
+5. Probar el cierre sin la pregunta final. Completar «Blue hizo ___ porque ___ y por eso ___» con hechos del guion. Si hay que inventar un dato, mostrarlo antes. Comprobar también que el plano final permita identificar quién actuó y qué cambió.
+6. Escribir dos opiniones razonables basadas en los mismos hechos. Si una depende de malinterpretar la historia, revisar el dilema. Cuando aporte algo, llevar una pregunta concreta al comentario fijado. Evitar pedir comentarios por rutina o interrumpir una buena última línea.
+
+**Ejemplo del canal.** En [Mi infancia en venta](../../../../blue-motions/recuerdos/voz.txt), vender un recuerdo implica olvidarlo. Los recibos explican el sacrificio de mamá. El intercambio y el saludo final muestran que Blue perdió sus recuerdos de ella para devolvérselos. Se puede discutir si valía la pena invertir la pérdida. En futuros guiones, mostrar también qué entrega cada parte del intercambio.
+
+**Revisión tras publicar.** Distinguir comentarios que toman partido de preguntas sobre qué ocurrió. Registrar ambos junto a los comentarios por mil vistas en ventanas comparables. La retención por sí sola no mide conversación.
+
 ## Dirección de actores
 
 Haz una tabla por plano con tiempo, personaje activo, intención, mirada, pose inicial y final, apoyo, objeto, reacción del testigo y señal sonora. Añade tantos secundarios como necesite el lugar. Distingue edad aparente, proporciones, piel, pelo, accesorios, forma de andar y ritmo de reacción. Evita duplicados sincronizados. Un testigo puede mirar antes del golpe, otro encogerse y un tercero reír después.
