@@ -1,6 +1,7 @@
 # Historias bíblicas
 
 1. [Los nefilim](gigantes/) · [Prueba original](nefilim/)
+2. [David, Goliat y el otro gigante de Gat](goliat/)
 
 ## Criterios de la serie
 

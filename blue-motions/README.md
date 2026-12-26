@@ -6,6 +6,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 
 | Producción | Ver / descargar | Fuentes | Planos |
 | --- | --- | --- | --- |
+| Historias bíblicas 02 · Goliat | [51,5 s · 1080 × 1920](../videos/Goliat.mp4) · [Móvil](../videos/Goliat_movil.mp4) | [Proyecto y pasajes](biblia/goliat/) | [Planos](biblia/goliat/planos.jpg) |
 | Historias bíblicas 01 · Los nefilim | [49 s · 1080 × 1920](../videos/Nefilim.mp4) · [Móvil](../videos/Nefilim_movil.mp4) | [Proyecto y pasajes](biblia/gigantes/) | [Planos](biblia/gigantes/planos.jpg) |
 | Prueba bíblica · Los nefilim | [5 s · 1080 × 1920](../videos/Nefilim_prueba.mp4) | [Código y guía](biblia/nefilim/) | [Planos](biblia/nefilim/planos.jpg) |
 | Piloto · Penal cósmico | [22 s · 720 × 1280](../videos/Penal_Cosmico.mp4) | [Animación](penal/film.py) · [Sonido](penal/score.py) | [Contacto](penal/planos.jpg) |

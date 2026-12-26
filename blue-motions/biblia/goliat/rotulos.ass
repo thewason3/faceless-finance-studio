@@ -1,0 +1,90 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Voz,DejaVu Sans,91,&H00FFFFFF,&H00FFFFFF,&H0018090F,&H66080000,-1,0,0,0,100,100,0,0,1,8,4,5,0,0,0,1
+Style: Cap,DejaVu Serif,61,&H007ADFFF,&H00FFFFFF,&H0018090F,&H80090000,-1,0,0,0,100,100,0,0,1,3,1,5,0,0,0,1
+Style: Cita,DejaVu Sans,50,&H00FFFFFF,&H00FFFFFF,&H0018090F,&H80090000,-1,0,0,0,100,100,0,0,1,3,1,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.83,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}TODOS\NCONOCEMOS
+Dialogue: 0,0:00:00.83,0:00:01.36,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}LA HISTORIA
+Dialogue: 0,0:00:01.36,0:00:02.79,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}DE DAVID\NY GOLIAT.
+Dialogue: 0,0:00:02.79,0:00:03.54,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}PERO\N¿ALGUNA VEZ
+Dialogue: 0,0:00:03.54,0:00:04.25,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}TE PREGUNTASTE
+Dialogue: 0,0:00:04.25,0:00:05.04,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}DE DÓNDE SALIÓ
+Dialogue: 0,0:00:05.04,0:00:06.53,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}AQUEL GIGANTE?
+Dialogue: 0,0:00:06.55,0:00:07.39,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}LA BIBLIA CUENTA
+Dialogue: 0,0:00:07.39,0:00:08.31,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}QUE GOLIAT\NMEDÍA
+Dialogue: 0,0:00:08.31,0:00:09.23,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}CASI TRES\NMETROS
+Dialogue: 0,0:00:09.23,0:00:10.51,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}DE ALTURA.
+Dialogue: 0,0:00:10.51,0:00:11.21,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}PERO HAY ALGO
+Dialogue: 0,0:00:11.21,0:00:11.72,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}TODAVÍA
+Dialogue: 0,0:00:11.72,0:00:13.21,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}MÁS EXTRAÑO…
+Dialogue: 0,0:00:13.38,0:00:14.56,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}ANTES DEL\NDILUVIO,
+Dialogue: 0,0:00:14.56,0:00:15.19,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}EL GÉNESIS
+Dialogue: 0,0:00:15.19,0:00:15.64,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}MENCIONA
+Dialogue: 0,0:00:15.64,0:00:16.26,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}LA EXISTENCIA
+Dialogue: 0,0:00:16.26,0:00:16.98,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}DE GIGANTES
+Dialogue: 0,0:00:16.98,0:00:17.85,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}CONOCIDOS\NCOMO
+Dialogue: 0,0:00:17.85,0:00:18.86,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}NEFILIM.
+Dialogue: 0,0:00:18.86,0:00:20.06,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}GENERACIONES\NDESPUÉS,
+Dialogue: 0,0:00:20.06,0:00:20.94,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}LOS\NEXPLORADORES
+Dialogue: 0,0:00:20.94,0:00:21.57,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}DE MOISÉS
+Dialogue: 0,0:00:21.57,0:00:22.29,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}AFIRMARON\NHABER
+Dialogue: 0,0:00:22.29,0:00:23.15,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}VISTO GIGANTES
+Dialogue: 0,0:00:23.15,0:00:24.57,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}ENTRE LOS\NANAQUITAS.
+Dialogue: 0,0:00:24.57,0:00:25.23,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}AUNQUE\NLA BIBLIA
+Dialogue: 0,0:00:25.23,0:00:25.68,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}ADVIERTE
+Dialogue: 0,0:00:25.68,0:00:26.42,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}QUE\NDIFUNDIERON
+Dialogue: 0,0:00:26.42,0:00:27.57,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}FALSOS\NRUMORES.
+Dialogue: 0,0:00:27.57,0:00:28.16,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}Y AQUÍ VIENE
+Dialogue: 0,0:00:28.16,0:00:29.39,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}LO\NSORPRENDENTE…
+Dialogue: 0,0:00:29.39,0:00:30.36,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}GOLIAT PROVENÍA
+Dialogue: 0,0:00:30.36,0:00:30.99,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}DE UNA CIUDAD
+Dialogue: 0,0:00:30.99,0:00:32.06,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}LLAMADA GAT.
+Dialogue: 0,0:00:32.06,0:00:32.84,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}Y EN ESA MISMA
+Dialogue: 0,0:00:32.84,0:00:33.31,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}CIUDAD,
+Dialogue: 0,0:00:33.31,0:00:34.24,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}LA BIBLIA\NDESCRIBE
+Dialogue: 0,0:00:34.24,0:00:35.16,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}A OTRO HOMBRE
+Dialogue: 0,0:00:35.16,0:00:36.65,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}DE ENORME\NESTATURA
+Dialogue: 0,0:00:36.88,0:00:37.39,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}QUE TENÍA
+Dialogue: 0,0:00:37.39,0:00:38.05,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}SEIS DEDOS
+Dialogue: 0,0:00:38.05,0:00:38.89,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}EN CADA MANO
+Dialogue: 0,0:00:38.89,0:00:40.05,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}Y SEIS EN\NCADA PIE.
+Dialogue: 0,0:00:40.05,0:00:41.15,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}VEINTICUATRO\NDEDOS
+Dialogue: 0,0:00:41.15,0:00:41.93,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}EN TOTAL.
+Dialogue: 0,0:00:41.93,0:00:42.98,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}ENTONCES…
+Dialogue: 0,0:00:42.98,0:00:43.76,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}¿EXISTÍA ALGUNA
+Dialogue: 0,0:00:43.76,0:00:44.62,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}CONEXIÓN ENTRE
+Dialogue: 0,0:00:44.62,0:00:45.24,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}GOLIAT
+Dialogue: 0,0:00:45.24,0:00:45.94,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}Y LOS ANTIGUOS
+Dialogue: 0,0:00:45.94,0:00:46.55,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}NEFILIM?
+Dialogue: 0,0:00:46.55,0:00:47.06,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}LA BIBLIA
+Dialogue: 0,0:00:47.06,0:00:47.89,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)\c&H45DBFF&}NO LO CONFIRMA.
+Dialogue: 0,0:00:47.89,0:00:48.88,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}PERO AQUELLA\NCIUDAD
+Dialogue: 0,0:00:48.88,0:00:49.69,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}GUARDABA MÁS
+Dialogue: 0,0:00:49.69,0:00:51.18,Voz,,0,0,0,,{\pos(516,1455)\fscx90\fscy90\t(0,95,\fscx100\fscy100)}DE UN GIGANTE.
+Dialogue: 0,0:00:00.00,0:00:02.66,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}1 Samuel 17,49
+Dialogue: 0,0:00:02.79,0:00:06.27,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}1 Samuel 17,4-7
+Dialogue: 0,0:00:02.79,0:00:06.27,Cita,,0,0,0,,{\pos(540,283)\fad(80,80)}«un casco de bronce»
+Dialogue: 0,0:00:06.48,0:00:10.37,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}1 Samuel 17,4
+Dialogue: 0,0:00:06.48,0:00:10.37,Cita,,0,0,0,,{\pos(540,283)\fad(80,80)}«medía casi tres metros de altura»
+Dialogue: 0,0:00:13.31,0:00:18.81,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}Génesis 6,4
+Dialogue: 0,0:00:13.31,0:00:18.81,Cita,,0,0,0,,{\pos(540,283)\fad(80,80)}«había en la tierra gigantes»
+Dialogue: 0,0:00:18.87,0:00:21.53,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}Números 13,1-3
+Dialogue: 0,0:00:21.55,0:00:24.54,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}Números 13,33
+Dialogue: 0,0:00:21.55,0:00:24.54,Cita,,0,0,0,,{\pos(540,283)\fad(80,80)}Según los exploradores
+Dialogue: 0,0:00:24.55,0:00:27.51,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}Números 13,32
+Dialogue: 0,0:00:24.55,0:00:27.51,Cita,,0,0,0,,{\pos(540,283)\fad(80,80)}«falsos rumores»
+Dialogue: 0,0:00:29.38,0:00:32.10,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}1 Samuel 17,4
+Dialogue: 0,0:00:29.38,0:00:32.10,Cita,,0,0,0,,{\pos(540,283)\fad(80,80)}«Goliat, de Gat»
+Dialogue: 0,0:00:32.14,0:00:36.83,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}2 Samuel 21,20
+Dialogue: 0,0:00:32.14,0:00:36.83,Cita,,0,0,0,,{\pos(540,283)\fad(80,80)}«un hombre de enorme estatura»
+Dialogue: 0,0:00:36.88,0:00:41.88,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}2 Samuel 21,20
+Dialogue: 0,0:00:36.88,0:00:41.88,Cita,,0,0,0,,{\pos(540,283)\fad(80,80)}«seis dedos en cada\Nmano y seis en cada pie»
+Dialogue: 0,0:00:47.92,0:00:51.50,Cap,,0,0,0,,{\pos(540,192)\fad(80,80)}2 Samuel 21,20-22
+Dialogue: 0,0:00:47.92,0:00:51.50,Cita,,0,0,0,,{\pos(540,283)\fad(80,80)}Gat
