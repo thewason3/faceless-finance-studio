@@ -37,3 +37,29 @@ En mi escuela, el que tiene dinero se compra alas. Axel me empujó al vacío y L
 Comentario sugerido — ¿Qué harías con la pulsera de Axel si pudieras decidir su castigo?
 
 Se verificaron ambos MP4 con decodificación completa y revisión visual por muestreo. Las tres pistas AAC coinciden byte por byte con la mezcla original.
+
+## Movimiento reutilizable para próximos episodios
+
+[Prueba muda de 8 s](marcha.mp4) · [Poses](marcha.jpg) · [Escenas de ejemplo](prueba.py)
+
+El episodio anterior mantiene su montaje. En los nuevos planos, usar [marcha.py](marcha.py) para generar poses en coordenadas de mundo y [rig.py](rig.py) para dibujar las piernas y zapatillas en 3D con el torso vectorial de Aura. La cámara se puede mover independientemente. Ejemplo para la escalera del estudio desde aura3d con el entorno activado.
+
+```python
+from marcha import pose
+from rig import render
+from mundo import S, world
+
+def subir(t):
+    p = pose(t, origin=(-.04,0,0), step=.66, rise=.33, cadence=2.35)
+    S.objs = [row.copy() for row in world["walk"]]
+    S.cam(p.root + [1.8,1.8,5.9], p.root + [0,.15,0], 1.88)
+    return render(p,t)
+```
+
+- 0–3 s. Marcha en horizontal. El talón apoya primero, el pie permanece plantado y la puntera sirve de pivote al salir. El balanceo de la pelvis y los brazos acompaña a cada zancada.
+- 3–6 s. Escalones de 0,66 de fondo y 0,33 de alto. El pie sube antes de avanzar. Ajustar origin a la primera huella, yaw en radianes desde +X hacia +Z y cadence en pasos por segundo. Usar tiempo local por toma.
+- 6–8 s. Con jump=True se prepara el salto, se despega a los 0,32 s y se aterriza a los 1,16 s. Las rodillas amortiguan el impacto. Ajustar spread en grados para abrir los brazos.
+
+Ejecutar `source ./env`, `$py test_marcha.py` y `bash prueba.sh`. Se comprueban puntos de suela, estabilidad del pivote en tres orientaciones y longitud de los huesos en el salto. La demostración usa 720 × 1280 a 30 fps. El motor mantiene 1080 × 1920 por defecto.
+
+La cinemática usa superficies conocidas, sin detección general de obstáculos. Al cambiar las medidas, adaptar las pruebas al nuevo suelo. La sombra del torso se aproxima con volúmenes. Evitar vistas traseras hasta preparar una vista dorsal del personaje.

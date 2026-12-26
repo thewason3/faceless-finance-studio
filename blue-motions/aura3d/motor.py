@@ -4,9 +4,10 @@ import trimesh as tr
 import numpy as np
 from math import *
 import sys
+import os
 
 test = "test" in sys.argv
-W = 360 if test else 1080
+W = 360 if test else int(os.getenv("AURA_WIDTH","1080"))
 H = W * 16 // 9
 m.VERT_SHADER = (
     m.VERT_SHADER.replace("P.x + 0.45 * P.y", "P.x - 0.88 * P.y")
@@ -89,7 +90,7 @@ class Studio(m.StudioV2):
         )
         self.meshes.append(self._make_vao(verts.astype("f4")))
 
-    def draw(self, t):
+    def draw(self, t, visible=None):
         self.prog["clockT"].value = t
         for shadow, fb in [(True, self.shadow_fbo), (False, self.fbo)]:
             fb.use()
@@ -97,11 +98,13 @@ class Studio(m.StudioV2):
             if not shadow:
                 self.shadow_tex.use(0)
             self.prog["shadow"].value = shadow
-            for (buf, vao), rows in zip(self.meshes, self.objs):
+            for idx, ((buf, vao), rows) in enumerate(zip(self.meshes, self.objs)):
                 if rows:
                     if shadow:
                         buf.write(np.asarray(rows, "f4").tobytes())
-                    vao.render(instances=len(rows))
+                    count = len(rows) if shadow or visible is None else visible[idx]
+                    if count:
+                        vao.render(instances=count)
         return (
             np.frombuffer(self.color_tex.read(), np.uint8).reshape(H, W, 3)[::-1].copy()
         )

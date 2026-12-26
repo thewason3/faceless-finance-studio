@@ -2,6 +2,8 @@
 
 ![Portada del canal](marca/PC.jpg)
 
+[Laboratorio de movimiento de Aura](aura3d/README.md#movimiento-reutilizable-para-próximos-episodios) · [Prueba de 8 segundos](aura3d/marcha.mp4)
+
 Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los archivos para publicar. Los cortos se hicieron en Python con geometría 3D programada y shaders GLSL. El proyecto Remotion de la raíz es independiente.
 
 | Producción | Ver / descargar | Fuentes | Planos |

@@ -328,7 +328,7 @@ def actor(
         )
     if pack:
         bag(-77, 151, 0.77, -7)
-    for i in [1, -1]:
+    for i in ([1, -1] if legs is not None else []):
         limb(
             i * 30,
             277,
