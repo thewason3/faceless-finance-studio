@@ -5,6 +5,7 @@ import numpy as np
 import film as g
 from motor import S, B, W, H
 import skia as k
+from pantalon import panels, zapato
 
 
 def axes(origin, x, y, z):
@@ -23,15 +24,16 @@ def lower(p):
         def piece(x, y, l, h, w, c, shape="cube", angle=0):
             B(x, y, 0, l, h, w, c, m, shape=shape, a=angle)
 
-        piece(0.065, -0.146, 0.45, 0.068, 0.246, "172349")
-        piece(0.065, -0.108, 0.444, 0.068, 0.247, "fffaf2")
-        piece(0.065, -0.061, 0.462, 0.197, 0.25, "fffaf2", "round")
-        piece(0.005, 0.008, 0.355, 0.221, 0.249, "1355bf", "round")
-        piece(-0.064, 0.02, 0.192, 0.117, 0.221, "172349")
+        if "shoe0" not in S.cache:
+            for i, vertices in enumerate(zapato()):
+                S.cache["shoe" + str(i)] = len(S.meshes)
+                S.meshes.append(S._make_vao(vertices.astype("f4").reshape(-1, 6)))
+        for i, c in enumerate(["172349", "fffaf2", "1355bf", "172349"]):
+            piece(0, 0, 1, 1, 1, c, "shoe" + str(i))
         for i in range(3):
             piece(
                 0.042 + i * 0.048,
-                0.107 - i * 0.023,
+                0.103 - i * 0.030,
                 0.021,
                 0.024,
                 0.161,
@@ -40,39 +42,26 @@ def lower(p):
             )
         for j in (-1, 1):
             B(0.009, 0.012, 0.114 * j, 0.155, 0.033, 0.025, "ffbf23", m, a=0.31)
-        for i, (top, bot) in enumerate([(leg.hip, leg.knee), (leg.knee, a)]):
-            y = (top - bot) / np.linalg.norm(top - bot)
-            x = np.cross(y, leg.side)
-            x /= np.linalg.norm(x)
-            frame = axes(bot, x, y, np.cross(x, y))
-            width = 0.38 if not i else 0.29
-            B(
-                0,
-                0.43,
-                0,
-                width,
-                1.09,
-                width * 0.92,
-                "303966" if not i else "202a50",
-                frame,
-                shape="round",
+
+    for i, (verts, color) in enumerate(
+        zip(panels(p), ["252f57", "1865d1", "f7f7ff", "15203e"])
+    ):
+        key = "fabric" + str(i)
+        if key not in S.cache:
+            S.cache[key] = len(S.meshes)
+            vbo = S.ctx.buffer(reserve=verts.nbytes, dynamic=True)
+            S.extra[key] = vbo
+            inst = S.ctx.buffer(reserve=88)
+            vao = S.ctx.vertex_array(
+                S.prog,
+                [
+                    (vbo, "3f 3f", "pos", "nor"),
+                    (inst, "16f 3f 3f /i", "model", "col", "matp"),
+                ],
             )
-            B(
-                0,
-                0.06,
-                0,
-                width * 0.71,
-                0.29,
-                width * 0.68,
-                "222c50" if not i else "fafaff",
-                frame,
-                shape="round",
-            )
-            if i:
-                B(0, 0.153, 0, 0.223, 0.045, 0.214, "1366ea", frame, shape="round")
-            else:
-                B(0, 0.72, 0, 0.365, 0.47, 0.33, "303966", frame, shape="round")
-    B(*p.root, 0.68, 0.45, 0.52, "303966", shape="round")
+            S.meshes.append((inst, vao))
+        S.extra[key].write(verts)
+        S.box(0, 0, 0, 1, 1, 1, color, S.cache[key], rough=1)
 
 
 def upper(p, t, who="B", spread=0):

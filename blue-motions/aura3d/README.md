@@ -63,3 +63,7 @@ def subir(t):
 Ejecutar `source ./env`, `$py test_marcha.py` y `bash prueba.sh`. Se comprueban puntos de suela, estabilidad del pivote en tres orientaciones y longitud de los huesos en el salto. La demostración usa 720 × 1280 a 30 fps. El motor mantiene 1080 × 1920 por defecto.
 
 La cinemática usa superficies conocidas, sin detección general de obstáculos. Al cambiar las medidas, adaptar las pruebas al nuevo suelo. La sombra del torso se aproxima con volúmenes. Evitar vistas traseras hasta preparar una vista dorsal del personaje.
+
+### Pantalón continuo
+
+[Comparación ampliada](detalle.jpg) de la marcha, la escalera y el aterrizaje. A la izquierda aparece la prueba inicial de ba7f235 y a la derecha la versión actual. [La geometría del pantalón y el calzado](pantalon.py) se genera en Python. Cada pernera se deforma con la cadera, la rodilla y el tobillo. Las franjas comparten la superficie de la tela. Comprobar el contorno en flexión y el contacto de las zapatillas con cada nueva coreografía. Las pruebas de apoyo usan la base ideal del pie. El borde redondeado del calzado puede despegarse ligeramente al pivotar.

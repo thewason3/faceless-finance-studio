@@ -70,7 +70,7 @@ void main(){
 class Studio(m.StudioV2):
     def __init__(self):
         super().__init__(W, H, (0.88, 0.95, 1.0), (0.04, 0.31, 0.8), (0.69, 0.85, 1.0))
-        self.objs.extend([[] for _ in range(10)])
+        self.objs.extend([[] for _ in range(16)])
         self.cache = {}
         self.extra = {}
         self.add("round", tr.creation.icosphere(subdivisions=2, radius=0.5))

@@ -29,3 +29,5 @@ Para la línea de la escuela flotante usar [el diseño B de Blue](aura/Blue.jpg)
 Para nuevos planos de Aura partir de [la versión con escenarios 3D](aura3d/README.md). Mantener la profundidad al mover la cámara, con geometría, luz y sombras en el espacio. Elegir la perspectiva de cada zapatilla según el cuerpo y la cámara, separar el giro del tobillo de la rodilla y comprobar ambas suelas en el suelo, en escaleras y al aterrizar.
 
 En los planos nuevos de Aura usar [la marcha 3D y sus pruebas](aura3d/README.md#movimiento-reutilizable-para-próximos-episodios). Verificar el apoyo en coordenadas de mundo con la cámara en movimiento y revisar el despeje de los escalones.
+
+Para Aura conservar la malla continua de [pantalón y zapatillas](aura3d/pantalon.py). Revisar rodillas y tobillos ampliados durante flexión y evitar articulaciones visibles como bolas.
