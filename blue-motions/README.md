@@ -2,6 +2,8 @@
 
 ![Portada del canal](marca/PC.jpg)
 
+[Miko · prueba de vestuario Blue](miko/) · [Comparación](miko/comparativa.jpg) · [GLB](miko/Blue_Miko.glb) · [Visor y modelo](miko/Blue_Miko_Studio.zip)
+
 [Blue 360 · prueba de personaje íntegramente 3D](blue360/) · [Ver ocho segundos](blue360/Blue360.mp4) · [Planos](blue360/planos.jpg)
 
 [Laboratorio de movimiento de Aura](aura3d/README.md#movimiento-reutilizable-para-próximos-episodios) · [Prueba de 8 segundos](aura3d/marcha.mp4)
