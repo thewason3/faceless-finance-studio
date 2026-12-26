@@ -6,6 +6,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 
 | Producción | Ver / descargar | Fuentes | Planos |
 | --- | --- | --- | --- |
+| Blue joven 02 · El duelo de los príncipes | [111 s · 1080 × 1920](../videos/Blue_Reino.mp4) · [Móvil](../videos/Blue_Reino_movil.mp4) | [Producción](reino/) · [Portada](reino/portada.jpg) | [Planos](reino/planos.jpg) |
 | Prueba de entorno · El barrio de Blue | [8 s · 1080 × 1920](../videos/Blue_Barrio.mp4) · [Móvil](../videos/Blue_Barrio_movil.mp4) | [Código y licencias](barrio/) | [Planos](barrio/planos.jpg) |
 | Blue joven 01 · Mi infancia en venta | [125 s · 1080 × 1920](../videos/Blue_Recuerdos.mp4) · [Móvil](../videos/Blue_Recuerdos_movil.mp4) | [Proyecto](recuerdos/) · [Portada](recuerdos/portada.jpg) | [Planos](recuerdos/planos.jpg) |
 | Historias bíblicas 02 · Goliat | [51,5 s · 1080 × 1920](../videos/Goliat.mp4) · [Móvil](../videos/Goliat_movil.mp4) | [Proyecto y pasajes](biblia/goliat/) | [Planos](biblia/goliat/planos.jpg) |

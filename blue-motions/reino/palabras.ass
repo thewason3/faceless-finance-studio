@@ -1,0 +1,172 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Voz,DejaVu Sans,93,&H00FFFFFF,&H00FFFFFF,&H0014090F,&H76050000,-1,0,0,0,103,100,0,0,1,8,4,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.77,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EN MI REINO,
+Dialogue: 0,0:00:00.86,0:00:01.46,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}SI TIENES
+Dialogue: 0,0:00:01.46,0:00:01.85,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DINERO,
+Dialogue: 0,0:00:01.97,0:00:02.65,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PUEDES PAGARLE
+Dialogue: 0,0:00:02.65,0:00:03.37,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}A ALGUIEN PARA
+Dialogue: 0,0:00:03.37,0:00:03.83,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}QUE VAYA
+Dialogue: 0,0:00:03.83,0:00:04.43,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}A LA GUERRA
+Dialogue: 0,0:00:04.43,0:00:04.80,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}POR TI.
+Dialogue: 0,0:00:04.98,0:00:05.61,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}Y AYER,
+Dialogue: 0,0:00:05.61,0:00:06.48,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}EL PRÍNCIPE ME
+Dialogue: 0,0:00:06.48,0:00:07.21,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}OFRECIÓ DIEZ
+Dialogue: 0,0:00:07.21,0:00:07.90,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}MIL MONEDAS
+Dialogue: 0,0:00:07.90,0:00:08.35,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}DE ORO
+Dialogue: 0,0:00:08.35,0:00:08.99,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}POR OCUPAR
+Dialogue: 0,0:00:08.99,0:00:09.54,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}SU LUGAR.
+Dialogue: 0,0:00:10.17,0:00:10.79,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ACEPTÉ
+Dialogue: 0,0:00:10.79,0:00:11.90,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}INMEDIATAMENTE.
+Dialogue: 0,0:00:12.30,0:00:13.10,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}CON ESE DINERO
+Dialogue: 0,0:00:13.10,0:00:13.72,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PODÍA PAGAR
+Dialogue: 0,0:00:13.72,0:00:14.36,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LA OPERACIÓN
+Dialogue: 0,0:00:14.36,0:00:14.98,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}DE MI MAMÁ.
+Dialogue: 0,0:00:15.33,0:00:15.97,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}AUNQUE HABÍA
+Dialogue: 0,0:00:15.97,0:00:16.51,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}UN PEQUEÑO
+Dialogue: 0,0:00:16.51,0:00:16.88,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DETALLE
+Dialogue: 0,0:00:16.88,0:00:17.44,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}QUE OLVIDÓ
+Dialogue: 0,0:00:17.44,0:00:17.88,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}MENCIONAR.
+Dialogue: 0,0:00:18.15,0:00:18.51,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}¡TENÍA
+Dialogue: 0,0:00:18.51,0:00:18.77,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}QUE
+Dialogue: 0,0:00:18.77,0:00:19.37,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ENFRENTARME
+Dialogue: 0,0:00:19.37,0:00:20.15,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}A UN GIGANTE
+Dialogue: 0,0:00:20.15,0:00:21.07,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DE SEIS METROS!
+Dialogue: 0,0:00:21.35,0:00:21.93,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}SEGÚN LAS
+Dialogue: 0,0:00:21.93,0:00:22.31,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}REGLAS,
+Dialogue: 0,0:00:22.31,0:00:22.92,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EL PRIMERO
+Dialogue: 0,0:00:22.92,0:00:23.58,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}EN RENDIRSE
+Dialogue: 0,0:00:23.67,0:00:24.19,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PERDERÍA
+Dialogue: 0,0:00:24.19,0:00:24.88,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LA BATALLA
+Dialogue: 0,0:00:24.88,0:00:25.59,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}Y SOLAMENTE
+Dialogue: 0,0:00:25.59,0:00:26.29,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}EL GANADOR
+Dialogue: 0,0:00:26.42,0:00:26.90,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}RECIBIRÍA
+Dialogue: 0,0:00:26.90,0:00:27.44,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EL DINERO.
+Dialogue: 0,0:00:27.71,0:00:28.48,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}APENAS SONÓ
+Dialogue: 0,0:00:28.48,0:00:29.13,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EL CUERNO,
+Dialogue: 0,0:00:29.35,0:00:30.03,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}EL GIGANTE
+Dialogue: 0,0:00:30.03,0:00:30.71,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LEVANTÓ SU
+Dialogue: 0,0:00:30.71,0:00:31.22,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}MARTILLO.
+Dialogue: 0,0:00:31.57,0:00:31.72,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}¡Y
+Dialogue: 0,0:00:31.72,0:00:32.51,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DE UN SOLO
+Dialogue: 0,0:00:32.51,0:00:33.44,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}GOLPE DESTRUYÓ
+Dialogue: 0,0:00:33.44,0:00:34.11,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}MI ESCUDO!
+Dialogue: 0,0:00:34.47,0:00:35.34,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}SALÍ CORRIENDO.
+Dialogue: 0,0:00:35.74,0:00:36.34,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ME ESCONDÍ
+Dialogue: 0,0:00:36.34,0:00:36.71,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DETRÁS
+Dialogue: 0,0:00:36.71,0:00:37.41,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DE UNA ROCA
+Dialogue: 0,0:00:37.57,0:00:38.20,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}Y MIENTRAS
+Dialogue: 0,0:00:38.20,0:00:38.74,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}INTENTABA
+Dialogue: 0,0:00:38.74,0:00:39.27,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}RECUPERAR
+Dialogue: 0,0:00:39.27,0:00:39.93,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EL ALIENTO,
+Dialogue: 0,0:00:40.08,0:00:41.12,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ESCUCHÉ ALGO
+Dialogue: 0,0:00:41.12,0:00:41.73,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EXTRAÑO.
+Dialogue: 0,0:00:41.73,0:00:42.46,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}EL GIGANTE
+Dialogue: 0,0:00:42.46,0:00:42.91,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ESTABA
+Dialogue: 0,0:00:42.91,0:00:43.46,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}LLORANDO.
+Dialogue: 0,0:00:43.84,0:00:44.59,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ME ACERQUÉ
+Dialogue: 0,0:00:44.59,0:00:45.24,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LENTAMENTE
+Dialogue: 0,0:00:45.24,0:00:46.21,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}Y LE PREGUNTÉ
+Dialogue: 0,0:00:46.21,0:00:47.22,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}QUÉ LE PASABA.
+Dialogue: 0,0:00:47.22,0:00:47.82,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PERDÓNAME,
+Dialogue: 0,0:00:47.82,0:00:48.38,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}MUCHACHO.
+Dialogue: 0,0:00:48.38,0:00:48.91,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}NO QUIERO
+Dialogue: 0,0:00:48.91,0:00:49.56,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}HACERTE DAÑO,
+Dialogue: 0,0:00:49.85,0:00:50.69,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}PERO MIS HIJOS
+Dialogue: 0,0:00:50.69,0:00:51.33,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LLEVAN TRES
+Dialogue: 0,0:00:51.33,0:00:52.17,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DÍAS SIN COMER.
+Dialogue: 0,0:00:52.17,0:00:52.58,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}RESULTA
+Dialogue: 0,0:00:52.58,0:00:53.45,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}QUE EL PRÍNCIPE
+Dialogue: 0,0:00:53.45,0:00:54.15,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DE SU REINO
+Dialogue: 0,0:00:54.15,0:00:54.74,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}TAMBIÉN LE
+Dialogue: 0,0:00:54.74,0:00:55.44,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}HABÍA PAGADO
+Dialogue: 0,0:00:55.44,0:00:56.28,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PARA PELEAR EN
+Dialogue: 0,0:00:56.28,0:00:56.79,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}SU LUGAR.
+Dialogue: 0,0:00:56.99,0:00:57.66,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LE CONTÉ LO
+Dialogue: 0,0:00:57.66,0:00:58.28,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}DE MI MAMÁ.
+Dialogue: 0,0:00:58.61,0:00:59.25,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ENTONCES ME
+Dialogue: 0,0:00:59.25,0:00:59.78,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}HIZO UNA
+Dialogue: 0,0:00:59.78,0:01:00.27,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PROPUESTA.
+Dialogue: 0,0:01:00.66,0:01:01.66,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DÉJAME GANAR Y
+Dialogue: 0,0:01:01.66,0:01:02.23,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}TE DARÉ
+Dialogue: 0,0:01:02.23,0:01:02.85,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}LA MITAD
+Dialogue: 0,0:01:02.85,0:01:03.07,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DE
+Dialogue: 0,0:01:03.07,0:01:03.93,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}MI RECOMPENSA.
+Dialogue: 0,0:01:04.26,0:01:04.64,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PERO
+Dialogue: 0,0:01:04.64,0:01:05.52,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LA OPERACIÓN
+Dialogue: 0,0:01:05.52,0:01:06.07,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}COSTABA
+Dialogue: 0,0:01:06.07,0:01:06.80,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EXACTAMENTE
+Dialogue: 0,0:01:06.80,0:01:07.49,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}DIEZ MIL
+Dialogue: 0,0:01:07.49,0:01:08.04,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}MONEDAS.
+Dialogue: 0,0:01:08.37,0:01:09.00,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}MIRÉ HACIA
+Dialogue: 0,0:01:09.00,0:01:09.62,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LAS GRADAS.
+Dialogue: 0,0:01:09.81,0:01:10.33,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LOS DOS
+Dialogue: 0,0:01:10.33,0:01:10.86,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}PRÍNCIPES
+Dialogue: 0,0:01:10.86,0:01:11.31,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ESTABAN
+Dialogue: 0,0:01:11.31,0:01:11.80,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}COMIENDO,
+Dialogue: 0,0:01:11.98,0:01:12.69,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}RIÉNDOSE Y
+Dialogue: 0,0:01:12.69,0:01:13.29,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}APOSTANDO
+Dialogue: 0,0:01:13.29,0:01:13.99,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}POR QUIÉN
+Dialogue: 0,0:01:13.99,0:01:14.50,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}GANARÍA.
+Dialogue: 0,0:01:15.08,0:01:15.83,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}Y ENTONCES SE
+Dialogue: 0,0:01:15.83,0:01:16.41,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ME OCURRIÓ
+Dialogue: 0,0:01:16.41,0:01:16.69,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ALGO.
+Dialogue: 0,0:01:17.36,0:01:18.15,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LE SUSURRÉ
+Dialogue: 0,0:01:18.15,0:01:18.76,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}MI PLAN
+Dialogue: 0,0:01:18.76,0:01:19.55,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}AL GIGANTE.
+Dialogue: 0,0:01:19.55,0:01:19.88,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}AMBOS
+Dialogue: 0,0:01:19.88,0:01:20.34,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}SOLTAMOS
+Dialogue: 0,0:01:20.34,0:01:20.80,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}NUESTRAS
+Dialogue: 0,0:01:20.80,0:01:21.13,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ARMAS
+Dialogue: 0,0:01:21.38,0:01:22.23,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}Y NOS RENDIMOS
+Dialogue: 0,0:01:22.23,0:01:22.76,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}AL MISMO
+Dialogue: 0,0:01:22.76,0:01:23.15,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}TIEMPO.
+Dialogue: 0,0:01:23.73,0:01:25.22,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EL REY, FURIOSO,
+Dialogue: 0,0:01:25.42,0:01:25.73,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}GRITÓ
+Dialogue: 0,0:01:25.73,0:01:26.34,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}QUE ALGUIEN
+Dialogue: 0,0:01:26.34,0:01:26.66,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}TENÍA
+Dialogue: 0,0:01:26.66,0:01:27.31,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}QUE TERMINAR
+Dialogue: 0,0:01:27.31,0:01:27.69,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}AQUELLA
+Dialogue: 0,0:01:27.69,0:01:28.08,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}BATALLA.
+Dialogue: 0,0:01:28.77,0:01:28.98,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ASÍ
+Dialogue: 0,0:01:28.98,0:01:29.72,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}QUE EL GIGANTE
+Dialogue: 0,0:01:29.72,0:01:30.04,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}AGARRÓ
+Dialogue: 0,0:01:30.04,0:01:30.16,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}A
+Dialogue: 0,0:01:30.16,0:01:30.58,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LOS DOS
+Dialogue: 0,0:01:30.58,0:01:31.00,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}PRÍNCIPES
+Dialogue: 0,0:01:31.22,0:01:31.92,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}Y LOS LANZÓ
+Dialogue: 0,0:01:31.92,0:01:32.44,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}AL CAMPO
+Dialogue: 0,0:01:32.44,0:01:33.04,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DE COMBATE.
+Dialogue: 0,0:01:33.66,0:01:34.41,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}¡AHORA PELEEN
+Dialogue: 0,0:01:34.41,0:01:34.85,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}USTEDES!
+Dialogue: 0,0:01:35.11,0:01:35.65,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}¿Y SABEN
+Dialogue: 0,0:01:35.65,0:01:36.42,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}CUÁNTO DURÓ
+Dialogue: 0,0:01:36.42,0:01:37.08,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}LA GUERRA?
+Dialogue: 0,0:01:37.08,0:01:38.16,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EXACTAMENTE
+Dialogue: 0,0:01:38.16,0:01:39.58,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}DOCE SEGUNDOS.
+Dialogue: 0,0:01:39.58,0:01:40.10,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LOS DOS
+Dialogue: 0,0:01:40.10,0:01:40.62,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}PRÍNCIPES
+Dialogue: 0,0:01:40.62,0:01:41.11,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}FIRMARON
+Dialogue: 0,0:01:41.11,0:01:41.57,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}LA PAZ
+Dialogue: 0,0:01:41.57,0:01:41.84,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ANTES
+Dialogue: 0,0:01:41.84,0:01:42.50,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DE QUE SONARA
+Dialogue: 0,0:01:42.50,0:01:42.96,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EL CUERNO.
+Dialogue: 0,0:01:43.46,0:01:44.16,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PERO NOSOTROS
+Dialogue: 0,0:01:44.16,0:01:44.62,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}SEGUÍAMOS
+Dialogue: 0,0:01:44.62,0:01:45.15,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}NECESITANDO
+Dialogue: 0,0:01:45.15,0:01:45.67,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}EL DINERO.
+Dialogue: 0,0:01:46.27,0:01:46.96,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ASÍ QUE LES
+Dialogue: 0,0:01:46.96,0:01:47.67,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}COBRAMOS DIEZ
+Dialogue: 0,0:01:47.67,0:01:48.30,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}MIL MONEDAS
+Dialogue: 0,0:01:48.30,0:01:48.93,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}A CADA UNO…
+Dialogue: 0,0:01:49.34,0:01:49.91,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}POR DEJARLOS
+Dialogue: 0,0:01:49.91,0:01:50.18,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}SALIR
+Dialogue: 0,0:01:50.18,0:01:50.65,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DEL CAMPO
+Dialogue: 0,0:01:50.65,0:01:51.15,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DE BATALLA.

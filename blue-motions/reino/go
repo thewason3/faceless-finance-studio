@@ -1,0 +1,2 @@
+export PYTHONPATH=.. MESA_SHADER_CACHE_DIR=/tmp/cache OPENBLAS_NUM_THREADS=1
+exec ../.venv/bin/python film.py "$@"
