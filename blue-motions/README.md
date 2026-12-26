@@ -43,6 +43,15 @@ La prueba explora el episodio 02. [Guion y plan de escenas del episodio 02](tiem
 
 [Prueba 3D · El umbral](casa/nivel3/README.md) · Fotograma del policía creado en Python y Blender, con escena editable.
 
+## Referencia visual aprobada para Blue
+
+La [prueba del barrio](barrio/README.md) fija el nivel mínimo de detalle y movimiento para BLUE-MOTIONS. Consultar los [planos](barrio/planos.jpg) y el [video](../videos/Blue_Barrio.mp4) a 1080 × 1920 nativos y 30 fps. Conservar el diseño de [Blue joven](recuerdos/casting/Blue.jpg).
+
+- Diseñar un entorno propio para cada historia. Dar profundidad con elementos en primer plano, acción en el plano medio y un fondo reconocible. Cuidar materiales, luz y sombras de contacto.
+- Dar vida al lugar con movimiento y sonido ambiente que tengan sentido en la escena y dejen clara la acción principal.
+- Antes del render completo, revisar a tamaño de móvil un plano general y un seguimiento. Comprobar que los gestos se lean, que los pies apoyen bien y que ningún objeto atraviese al personaje o tape una acción clave.
+- Documentar una mejora visual por episodio con un plano que permita comprobarla.
+
 ## Mejora continua
 
 En cada episodio, elegir un detalle del anterior que se pueda mejorar. Probarlo en movimiento y comprobarlo en el archivo comprimido, también en pantalla pequeña. Registrar en el README del corto qué cambió y qué falta por pulir.
