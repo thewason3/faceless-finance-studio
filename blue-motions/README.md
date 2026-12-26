@@ -6,6 +6,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 
 | Producción | Ver / descargar | Fuentes | Planos |
 | --- | --- | --- | --- |
+| Prueba de entorno · El barrio de Blue | [8 s · 1080 × 1920](../videos/Blue_Barrio.mp4) · [Móvil](../videos/Blue_Barrio_movil.mp4) | [Código y licencias](barrio/) | [Planos](barrio/planos.jpg) |
 | Blue joven 01 · Mi infancia en venta | [125 s · 1080 × 1920](../videos/Blue_Recuerdos.mp4) · [Móvil](../videos/Blue_Recuerdos_movil.mp4) | [Proyecto](recuerdos/) · [Portada](recuerdos/portada.jpg) | [Planos](recuerdos/planos.jpg) |
 | Historias bíblicas 02 · Goliat | [51,5 s · 1080 × 1920](../videos/Goliat.mp4) · [Móvil](../videos/Goliat_movil.mp4) | [Proyecto y pasajes](biblia/goliat/) | [Planos](biblia/goliat/planos.jpg) |
 | Historias bíblicas 01 · Los nefilim | [49 s · 1080 × 1920](../videos/Nefilim.mp4) · [Móvil](../videos/Nefilim_movil.mp4) | [Proyecto y pasajes](biblia/gigantes/) | [Planos](biblia/gigantes/planos.jpg) |
