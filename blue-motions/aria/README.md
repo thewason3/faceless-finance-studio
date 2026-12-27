@@ -1,6 +1,6 @@
 # Blue y la princesa Aria
 
-[Película 16:9](https://github.com/thewason3/faceless-finance-studio/releases/download/blue-aria-01/Blue_y_Aria.mp4) · [Móvil](../../videos/Blue_y_Aria_movil.mp4) · [Portada](portada.jpg) · [Planos](planos.jpg) · [Subtítulos en español](Aria.srt) · [Guion temporizado](voz.txt) · [Voz](voz.mp3)
+[Película 16:9 en partes](https://github.com/thewason3/faceless-finance-studio/tree/archivo-aria-01) · [Móvil](../../videos/Blue_y_Aria_movil.mp4) · [Portada](portada.jpg) · [Planos](planos.jpg) · [Subtítulos en español](Aria.srt) · [Guion temporizado](voz.txt) · [Voz](voz.mp3)
 
 ## Para YouTube
 

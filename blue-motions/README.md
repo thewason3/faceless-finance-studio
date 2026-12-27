@@ -12,7 +12,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 
 | Producción | Ver / descargar | Fuentes | Planos |
 | --- | --- | --- | --- |
-| Blue y la princesa Aria · Película | [11:47 · 16:9](https://github.com/thewason3/faceless-finance-studio/releases/download/blue-aria-01/Blue_y_Aria.mp4) · [Móvil](../videos/Blue_y_Aria_movil.mp4) | [Producción](aria/) · [Portada](aria/portada.jpg) · [SRT](aria/Aria.srt) | [Planos](aria/planos.jpg) |
+| Blue y la princesa Aria · Película | [11:47 · 16:9 en partes](https://github.com/thewason3/faceless-finance-studio/tree/archivo-aria-01) · [Móvil](../videos/Blue_y_Aria_movil.mp4) | [Producción](aria/) · [Portada](aria/portada.jpg) · [SRT](aria/Aria.srt) | [Planos](aria/planos.jpg) |
 | Blue y la princesa | [38,6 s · Full HD](../videos/Blue_Ogro.mp4) · [Móvil](../videos/Blue_Ogro_movil.mp4) | [Producción](ogro/) · [Portada](ogro/portada.jpg) · [Desarrollo horizontal](ogro/largo.md) | [Planos](ogro/planos.jpg) |
 | Fútbol Shaolin · Capítulo 1 | [56,7 s · Full HD](../videos/Blue_Shaolin.mp4) · [Móvil](../videos/Blue_Shaolin_movil.mp4) | [Producción](shaolin/) · [Portada](shaolin/portada.jpg) | [Planos](shaolin/planos.jpg) |
 | El peso de una mentira | [35,3 s · Full HD](../videos/Blue_Mentira.mp4) · [Móvil](../videos/Blue_Mentira_movil.mp4) | [Producción](peso/) · [Huzz](peso/huzz.wav) · [Portada](peso/portada.jpg) | [Planos](peso/planos.jpg) |
