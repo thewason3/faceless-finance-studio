@@ -12,6 +12,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 
 | Producción | Ver / descargar | Fuentes | Planos |
 | --- | --- | --- | --- |
+| Blue y la princesa Aria · Película | [11:47 · 16:9](https://github.com/thewason3/faceless-finance-studio/releases/download/blue-aria-01/Blue_y_Aria.mp4) · [Móvil](../videos/Blue_y_Aria_movil.mp4) | [Producción](aria/) · [Portada](aria/portada.jpg) · [SRT](aria/Aria.srt) | [Planos](aria/planos.jpg) |
 | Blue y la princesa | [38,6 s · Full HD](../videos/Blue_Ogro.mp4) · [Móvil](../videos/Blue_Ogro_movil.mp4) | [Producción](ogro/) · [Portada](ogro/portada.jpg) · [Desarrollo horizontal](ogro/largo.md) | [Planos](ogro/planos.jpg) |
 | Fútbol Shaolin · Capítulo 1 | [56,7 s · Full HD](../videos/Blue_Shaolin.mp4) · [Móvil](../videos/Blue_Shaolin_movil.mp4) | [Producción](shaolin/) · [Portada](shaolin/portada.jpg) | [Planos](shaolin/planos.jpg) |
 | El peso de una mentira | [35,3 s · Full HD](../videos/Blue_Mentira.mp4) · [Móvil](../videos/Blue_Mentira_movil.mp4) | [Producción](peso/) · [Huzz](peso/huzz.wav) · [Portada](peso/portada.jpg) | [Planos](peso/planos.jpg) |
@@ -93,6 +94,7 @@ Abrir en plena acción con una imagen que plantee una pregunta concreta. La prim
 Conservamos al protagonista de gorra roja y las herramientas. Diseñamos desde cero la localización, la acción principal, la puesta en escena y la música de cada corto. Cambiar solo el color, los textos o la voz de una secuencia anterior incumple esta regla del canal.
 
 | Historia | Mundo y paleta | Movimiento que cuenta la historia |
+| Blue y Aria · Película | Taller, poblado, puente, torre, precipicio y posada | El salto inicial se completa con la llegada de Bruno. La silla reparada resuelve el romance. |
 | --- | --- | --- |
 | Blue y la princesa | Patio ámbar, bosque de hongos, puente de lava y torre de vitrales | La silla oculta el corte. La cámara gira con el caballo para descubrir la persecución. |
 | Fútbol Shaolin | Césped esmeralda entre torres, patio bermellón y estanque de entrenamiento en Dengfeng | Del penal fallido a la órbita sobre postes y la cámara detrás de los once defensores |
