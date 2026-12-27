@@ -1,0 +1,77 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Voz,DejaVu Sans,86,&H00FFFFFF,&H00FFFFFF,&H0014090F,&H76050000,-1,0,0,0,103,100,0,0,1,8,4,5,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.52,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}EL REY
+Dialogue: 0,0:00:00.52,0:00:01.03,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ME OFRECIÓ
+Dialogue: 0,0:00:01.03,0:00:01.76,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}MIL MONEDAS
+Dialogue: 0,0:00:01.76,0:00:02.23,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DE ORO
+Dialogue: 0,0:00:02.30,0:00:02.96,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}POR RESCATAR
+Dialogue: 0,0:00:02.96,0:00:03.79,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}A UNA PRINCESA.
+Dialogue: 0,0:00:04.15,0:00:04.54,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}HABÍA UN
+Dialogue: 0,0:00:04.54,0:00:04.91,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PEQUEÑO
+Dialogue: 0,0:00:04.91,0:00:05.31,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PROBLEMA.
+Dialogue: 0,0:00:05.52,0:00:05.95,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}¡YO ERA
+Dialogue: 0,0:00:05.95,0:00:06.45,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}UN OGRO!
+Dialogue: 0,0:00:06.91,0:00:07.41,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ATRAVESÉ
+Dialogue: 0,0:00:07.41,0:00:07.85,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}UN BOSQUE
+Dialogue: 0,0:00:07.85,0:00:08.37,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}ENCANTADO,
+Dialogue: 0,0:00:08.50,0:00:09.23,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}CRUCÉ UN PUENTE
+Dialogue: 0,0:00:09.23,0:00:09.68,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}DE LAVA
+Dialogue: 0,0:00:09.86,0:00:10.44,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}Y DERROTÉ
+Dialogue: 0,0:00:10.44,0:00:10.99,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}A UN ENORME
+Dialogue: 0,0:00:10.99,0:00:11.48,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}DRAGÓN.
+Dialogue: 0,0:00:11.87,0:00:12.34,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}PERO CUANDO
+Dialogue: 0,0:00:12.34,0:00:12.70,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ENTRÉ EN
+Dialogue: 0,0:00:12.70,0:00:13.06,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LA TORRE,
+Dialogue: 0,0:00:13.12,0:00:13.65,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}LA PRINCESA
+Dialogue: 0,0:00:13.65,0:00:14.08,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ME LANZÓ
+Dialogue: 0,0:00:14.08,0:00:14.63,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}UNA SILLA.
+Dialogue: 0,0:00:14.93,0:00:15.70,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}¿¡OTRO MÁS!?
+Dialogue: 0,0:00:15.88,0:00:16.41,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}RESULTA QUE
+Dialogue: 0,0:00:16.41,0:00:16.86,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}YA HABÍA
+Dialogue: 0,0:00:16.86,0:00:17.33,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}RECHAZADO A
+Dialogue: 0,0:00:17.33,0:00:18.68,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}37 CABALLEROS.
+Dialogue: 0,0:00:18.73,0:00:19.24,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DURANTE EL
+Dialogue: 0,0:00:19.24,0:00:19.56,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}CAMINO
+Dialogue: 0,0:00:19.56,0:00:20.06,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DE REGRESO,
+Dialogue: 0,0:00:20.09,0:00:20.74,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DESCUBRIMOS
+Dialogue: 0,0:00:20.74,0:00:21.34,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}QUE TENÍAMOS
+Dialogue: 0,0:00:21.34,0:00:22.20,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}MUCHO EN COMÚN.
+Dialogue: 0,0:00:22.40,0:00:23.05,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}LE ENCANTABA
+Dialogue: 0,0:00:23.05,0:00:23.54,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}COMER,
+Dialogue: 0,0:00:23.74,0:00:24.93,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ODIABA BAÑARSE
+Dialogue: 0,0:00:24.94,0:00:25.46,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}Y RONCABA
+Dialogue: 0,0:00:25.46,0:00:26.01,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}MÁS FUERTE
+Dialogue: 0,0:00:26.01,0:00:26.72,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}QUE YO.
+Dialogue: 0,0:00:26.89,0:00:27.45,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}CREO QUE
+Dialogue: 0,0:00:27.45,0:00:28.22,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}ME ENAMORÉ.
+Dialogue: 0,0:00:28.40,0:00:29.09,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}CUANDO LLEGAMOS
+Dialogue: 0,0:00:29.09,0:00:29.66,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}AL CASTILLO,
+Dialogue: 0,0:00:29.66,0:00:30.01,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}EL REY
+Dialogue: 0,0:00:30.01,0:00:30.53,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ME ENTREGÓ
+Dialogue: 0,0:00:30.53,0:00:31.33,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}MI RECOMPENSA.
+Dialogue: 0,0:00:31.49,0:00:32.18,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}PERO LA PRINCESA
+Dialogue: 0,0:00:32.18,0:00:32.85,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}SACÓ UNA BOLSA
+Dialogue: 0,0:00:32.85,0:00:33.24,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DE DINERO
+Dialogue: 0,0:00:33.24,0:00:33.55,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}Y ME DIJO
+Dialogue: 0,0:00:33.68,0:00:34.22,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}TE DOY
+Dialogue: 0,0:00:34.49,0:00:34.93,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}DOS MIL
+Dialogue: 0,0:00:34.93,0:00:35.55,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}SI ME SACAS
+Dialogue: 0,0:00:35.55,0:00:36.01,Voz,,0,0,0,,{\pos(512,1525)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}DE AQUÍ.
+Dialogue: 0,0:00:36.16,0:00:36.55,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}¡Y AHORA
+Dialogue: 0,0:00:36.55,0:00:37.06,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}EL EJÉRCITO
+Dialogue: 0,0:00:37.06,0:00:37.39,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}ENTERO
+Dialogue: 0,0:00:37.39,0:00:37.77,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)}NOS ESTÁ
+Dialogue: 0,0:00:37.77,0:00:38.38,Voz,,0,0,0,,{\pos(512,1360)\fscx91\fscy91\t(0,70,\fscx101\fscy100)\c&H45E5FF&}PERSIGUIENDO!
+Dialogue: 1,0:00:01.03,0:00:02.29,Voz,,0,0,0,,{\pos(530,315)\fs132\bord10\frz5\c&H40DEFF&\fad(44,92)\fscx69\fscy69\t(0,110,\fscx108\fscy108)\t(110,188,\fscx100\fscy100)}+1.000
+Dialogue: 1,0:00:17.34,0:00:18.67,Voz,,0,0,0,,{\pos(530,315)\fs132\bord10\frz5\c&H40DEFF&\fad(44,92)\fscx69\fscy69\t(0,110,\fscx108\fscy108)\t(110,188,\fscx100\fscy100)}×37
+Dialogue: 1,0:00:34.53,0:00:35.99,Voz,,0,0,0,,{\pos(530,315)\fs132\bord10\frz5\c&H40DEFF&\fad(44,92)\fscx69\fscy69\t(0,110,\fscx108\fscy108)\t(110,188,\fscx100\fscy100)}+2.000
+Dialogue: 1,0:00:11.07,0:00:11.18,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&HA4&\fad(5,86)}m 0 0 l 1080 0 1080 1920 0 1920
+Dialogue: 1,0:00:14.42,0:00:14.51,Voz,,0,0,0,,{\an7\pos(0,0)\p1\bord0\shad0\alpha&HA4&\fad(5,86)}m 0 0 l 1080 0 1080 1920 0 1920

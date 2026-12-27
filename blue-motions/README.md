@@ -12,6 +12,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 
 | Producción | Ver / descargar | Fuentes | Planos |
 | --- | --- | --- | --- |
+| Blue y la princesa | [38,6 s · Full HD](../videos/Blue_Ogro.mp4) · [Móvil](../videos/Blue_Ogro_movil.mp4) | [Producción](ogro/) · [Portada](ogro/portada.jpg) · [Desarrollo horizontal](ogro/largo.md) | [Planos](ogro/planos.jpg) |
 | Fútbol Shaolin · Capítulo 1 | [56,7 s · Full HD](../videos/Blue_Shaolin.mp4) · [Móvil](../videos/Blue_Shaolin_movil.mp4) | [Producción](shaolin/) · [Portada](shaolin/portada.jpg) | [Planos](shaolin/planos.jpg) |
 | El peso de una mentira | [35,3 s · Full HD](../videos/Blue_Mentira.mp4) · [Móvil](../videos/Blue_Mentira_movil.mp4) | [Producción](peso/) · [Huzz](peso/huzz.wav) · [Portada](peso/portada.jpg) | [Planos](peso/planos.jpg) |
 | Academia Aura 01 · Entornos 3D | [47,4 s · Full HD](../videos/Blue_Aura_3D.mp4) · [Móvil](../videos/Blue_Aura_3D_movil.mp4) | [Producción](aura3d/) · [Antes y después](aura3d/comparacion.jpg) · [Portada](aura3d/portada.jpg) | [Planos](aura3d/planos.jpg) |
@@ -93,6 +94,7 @@ Conservamos al protagonista de gorra roja y las herramientas. Diseñamos desde c
 
 | Historia | Mundo y paleta | Movimiento que cuenta la historia |
 | --- | --- | --- |
+| Blue y la princesa | Patio ámbar, bosque de hongos, puente de lava y torre de vitrales | La silla oculta el corte. La cámara gira con el caballo para descubrir la persecución. |
 | Fútbol Shaolin | Césped esmeralda entre torres, patio bermellón y estanque de entrenamiento en Dengfeng | Del penal fallido a la órbita sobre postes y la cámara detrás de los once defensores |
 | Penal cósmico | Cancha verde y espacio violeta | El encuadre cambia de escala con cada gol |
 | El niño que robó el Sol | Ciudad helada, central y montaña en azul y oro | La cámara persigue la esfera hasta el amanecer |
