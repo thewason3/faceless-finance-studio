@@ -1,5 +1,7 @@
 # Blue V3 · 500 km/h
 
+[Versión 2 de este episodio, en Full HD](carrera/)
+
 [Short](../../videos/Blue500.mp4) · [Portada](portada.jpg) · [Planos](planos.jpg) · [Guion temporizado](voz.txt) · [Subtítulos](Blue500.srt)
 
 ## Publicación

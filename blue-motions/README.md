@@ -4,6 +4,8 @@ Cada entrega incluye el MP4 final en el Google Drive del creador y el respaldo d
 
 ![Portada del canal](marca/PC.jpg)
 
+[Estudio reutilizable Blue V3](estudio_v3/) · [Prueba de luces](estudio_v3/Luces.jpg) · [500 km/h V2](velocidad/carrera/) · [Ver vídeo](velocidad/carrera/Blue500_V2.mp4)
+
 [Blue V3 · En este pueblo todos trabajan menos yo](colchon/) · [Short](colchon/Blue_Colchones_V2.mp4) · [Capturas](colchon/Capturas_V2.jpg)
 
 [Blue V3 en el mercado · prueba EEVEE de 5 segundos](paseo/) · [MP4](paseo/Blue_Paseo.mp4) · [Fotogramas](paseo/Paseo.jpg)

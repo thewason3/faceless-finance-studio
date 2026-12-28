@@ -7,6 +7,10 @@ description: Crea y revisa Shorts originales de animación 3D para BLUE-MOTIONS 
 
 Trabaja en español. Lee primero [las reglas del canal](../../../blue-motions/AGENTS.md), [el catálogo y el entorno](../../../blue-motions/README.md) y las instrucciones aplicables del repositorio. Usa el estudio Python de `blue-motions/`. El proyecto Remotion de finanzas es independiente. Un agente sin soporte de skills puede abrir este archivo y seguirlo desde la raíz.
 
+## Blue V3 y continuidad
+
+Para el Blue de kimono, consulta el [estudio 3D](../../../blue-motions/estudio_v3/README.md). La actuación se prepara en orden. Haz la prueba de luz con el reparto y revisa el gesto del oyente. Toma la salida por la puerta de Colchones como ejemplo de despeje y de continuidad. Cambia de escenario cuando avance la acción, conserva la dirección de carrera y evita la oscilación lateral. Diseña el mundo de cada episodio desde cero. El render interno usa coma flotante y la entrega habitual es SDR. El Blue de bloques conserva su recorrido de producción propio.
+
 ## Antes de proponer una historia de Blue joven
 
 Aplica [la prueba de claridad y debate](references/direccion.md#claridad-y-debate). Hazla incluso si solo piden una idea. Antes de entregar la voz, comprueba que se entiende el resultado sin explicaciones extra y que hay motivos para discrepar sobre lo que hizo Blue. Si falla, reescribe el guion.
