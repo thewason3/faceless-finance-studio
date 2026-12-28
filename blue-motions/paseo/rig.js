@@ -1,0 +1,94 @@
+import * as T from 'three'
+import {loadMikoReal} from '../velocidad/references/MikoReal.js'
+import {glove} from '../velocidad/gloves.js'
+const m=await loadMikoReal('../velocidad/assets/blue.glb',null,1),g=m.group,h=[glove(g,-1),glove(g,1)],b={},S=Math.sin,C=Math.cos
+let objects=[],data=[],idx=[],offset=0,body
+m.model.traverse(o=>{if(o.isBone)b[o.name]=o})
+g.children[1].visible=false
+const image=map=>{let q=document.createElement('canvas'),d=map.image;q.width=d.width;q.height=d.height;q.getContext('2d').drawImage(d,0,0);return q.toDataURL()}
+g.traverseVisible(o=>{
+ if(!o.isMesh||o.material.side===T.BackSide)return
+ const a=o.geometry.attributes,mat=o.material,kind=mat.map?o.name.includes('Face')?2:1:0
+ if(kind===1)body=image(mat.map)
+ objects.push(o)
+ let n=data.length/20
+ for(let i of o.geometry.index.array)idx.push(i+n)
+ for(let j=0;j<a.position.count;j++){
+ let col=mat.color.clone()
+ if(a.color)col.multiply(new T.Color().fromBufferAttribute(a.color,j))
+ const read=(v,n)=>Array.from({length:n},(_,k)=>v.getComponent(j,k))
+ data.push(...read(a.position,3),...read(a.normal,3),...(a.uv?read(a.uv,2):[0,0]),...col.convertLinearToSRGB().toArray(),kind,...(a.skinIndex?read(a.skinIndex,4).map(i=>i+offset):[offset,0,0,0]),...(a.skinWeight?read(a.skinWeight,4):[1,0,0,0]))
+ }
+ offset+=o.skeleton?.bones.length||1
+})
+function encode(q){
+ const a=new Uint8Array(q.buffer);let out=''
+ for(let j=0;j<a.length;j+=16384)out+=String.fromCharCode(...a.subarray(j,j+16384))
+ return btoa(out)
+}
+window.init=()=>[encode(new Float32Array(data)),encode(new Uint32Array(idx)),body,offset]
+let small=document.createElement('canvas');small.width=small.height=256
+const clamp=t=>Math.min(1,Math.max(0,t)),E=x=>(x=clamp(x),x*x*(3-2*x))
+const orig=Object.values(b).map(o=>[o,o.quaternion.clone(),o.position.clone()])
+const B=b,V=(...a)=>new T.Vector3(...a),Q=()=>new T.Quaternion(),pos=b=>b.getWorldPosition(V()),ori=b=>b.getWorldQuaternion(Q()),rest={},cap=null
+g.updateMatrixWorld(true)
+for(let [o,q,p] of orig)rest[o.name]=[p,q,ori(o)]
+const setQ=(b,q)=>b.quaternion.copy(ori(b.parent).invert().multiply(q));
+function aim(a,b,p){let q=Q().setFromUnitVectors(pos(b).sub(pos(a)).normalize(),p.clone().sub(pos(a)).normalize());setQ(a,q.multiply(ori(a)))}
+function leg(s,target,roll){
+ let a=B['thigh_'+s],b=B['calf_'+s],f=B['foot_'+s],A=pos(a),dir=target.clone().sub(A),l=pos(b).distanceTo(A),r=pos(b).distanceTo(pos(f)),d=Math.min(dir.length(),l+r-.00001);dir.normalize()
+ let D=s=='l'?1:-1,base=D==1?12:0
+ let pole=V(D*.053,0,1)
+ if(cap){
+  const thigh=V(...cap.slice(base+6,base+9)),shin=V(...cap.slice(base+9,base+12)).normalize()
+  let hint=thigh.addScaledVector(shin,-thigh.dot(shin))
+  pole.x+=Math.max(-.22,Math.min(.22,hint.x*.76))
+  pole.y+=hint.y*.36
+ }
+ pole.addScaledVector(dir,-dir.dot(pole)).normalize()
+ let u=(l*l-r*r+d*d)/(2*d)
+ aim(a,b,A.addScaledVector(dir,u).addScaledVector(pole,Math.sqrt(Math.max(0,l*l-u*u))))
+ aim(b,f,target)
+ B['jointFlex_'+s].quaternion.copy(rest[b.name][1]).slerp(b.quaternion,.5)
+ setQ(f,Q().setFromAxisAngle(V(1,0,0),roll).multiply(rest[f.name][2]))
+}
+window.sample=t=>{
+ for(let [o,q,p] of orig){o.quaternion.copy(q);o.position.copy(p)}
+ let e=(a,z)=>E((t-a)/(z-a)),P=(a,l)=>E(1-Math.abs(t-a)/l)
+ const f=1.36*t
+
+ let shock=P(2.82,.53),watch=e(1.52,2.5)-e(3.69,4.53)
+ let cycle=t/.99,angle=cycle*6.283185, wave=P(3.92,.8)
+ b.Root.position.add(V(.033*S(angle),-.048-.028*C(2*angle)-.062*shock,.017*S(2*angle)))
+ b.pelvis.rotateY(.115*C(angle))
+ b.spine_02.rotateX(.07)
+ b.head.rotateY(.11*S(t*3)+.41*P(.79,.68)-.48*P(2.16,.68)+.54*P(3.56,.81))
+ b.head.rotateX(.05*C(8*t)-watch*.14-.18*shock)
+ b.head.rotateZ(.16*P(3.87,.69))
+ b.spine_02.rotateX(-.27*shock)
+ b.spine_03.rotateY(.11*S(f*4.1888))
+ let mood=shock>.18?'surprised':t>3.32?'smirk':'cocky'
+ g.updateMatrixWorld(true)
+ for(let [i,s] of ['r','l'].entries()){
+ let pos=k=>b[k+'_'+s].getWorldPosition(new T.Vector3())
+ let d=i?1:-1,u=(cycle+.5*i)%1,v=clamp((u-.52)/.48)
+ let dz=.309-1.188*u+1.188*E(v)
+ leg(s,V(d*.099,.096+.134*S(Math.PI*v)**1.4,dz),.31*S(2*Math.PI*v))
+ let swing=-C(angle-i*Math.PI),lift=i?0:wave
+ let up=b['upperarm_'+s],lo=b['lowerarm_'+s],hand=b['hand_'+s]
+ aim(up,lo,pos('upperarm').add(V(d*(.18+.36*shock+.95*lift),-.99+.81*lift,.44*swing-.16+.27*shock)))
+ aim(lo,hand,pos('lowerarm').add(V(.08*S(26*t)*lift,-.93+2.08*lift+1.22*shock,.36+.46*swing+.58*shock)))
+ g.updateMatrixWorld(true)
+ h[i].update(pos('lowerarm'),pos('hand'),(.45-.35*lift),.21*S(t*7))
+ }
+ m.setExpression({mood,blink:Math.max(P(.46,.112),P(1.52,.112),P(3.23,.124),P(4.33,.12)),blush:P(3.8,.66),mouthOpen:.33*shock,lookX:.55*P(.7,.63)-.71*P(2.3,.6)+.75*P(3.39,.6),lookY:-watch*.65})
+ small.getContext('2d').drawImage(m.faceCanvas.canvas,0,0,256,256)
+ let arr=[]
+ for(let o of objects){
+ if(!o.skeleton){arr.push(...o.matrixWorld.elements);continue}
+ o.skeleton.update()
+ let f=new T.Matrix4(),l=o.matrixWorld.clone().multiply(o.bindMatrixInverse)
+ for(let i=0;i<o.skeleton.bones.length;i++)arr.push(...f.fromArray(o.skeleton.boneMatrices,16*i).premultiply(l).multiply(o.bindMatrix).elements)
+ }
+ return [encode(new Float32Array(arr)),small.toDataURL(),['head','hand_r','hand_l','foot_r','foot_l'].map(n=>b[n].getWorldPosition(new T.Vector3()).toArray())]
+}

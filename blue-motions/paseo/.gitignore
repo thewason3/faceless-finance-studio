@@ -1,0 +1,6 @@
+cache/
+frames/
+focus/
+audio.wav
+scene.py
+__pycache__/

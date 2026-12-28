@@ -4,6 +4,8 @@ Cada entrega incluye el MP4 final en el Google Drive del creador y el respaldo d
 
 ![Portada del canal](marca/PC.jpg)
 
+[Blue V3 en el mercado · prueba EEVEE de 5 segundos](paseo/) · [MP4](paseo/Blue_Paseo.mp4) · [Fotogramas](paseo/Paseo.jpg)
+
 [Miko · prueba de vestuario Blue](miko/) · [Comparación](miko/comparativa.jpg) · [GLB](miko/Blue_Miko.glb) · [Visor y modelo](miko/Blue_Miko_Studio.zip)
 
 [Blue 360 · prueba de personaje íntegramente 3D](blue360/) · [Ver ocho segundos](blue360/Blue360.mp4) · [Planos](blue360/planos.jpg)
