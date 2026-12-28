@@ -1,0 +1,135 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 720
+PlayResY: 1280
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Blue,DejaVu Sans,58,&H00FFFFFF,&H00FFFFFF,&H0022130D,&HA0000011,-1,0,0,0,100,100,0,0,1,5,4,2,45,45,203,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.34,Blue,,0,0,0,,{\an5\pos(349,981)\fs69\bord5\shad4}{\c&H3BDAFF&}EN {\c&HFFFFFF&}ESTE {\c&HFFFFFF&}PUEBLO
+Dialogue: 0,0:00:00.34,0:00:00.52,Blue,,0,0,0,,{\an5\pos(349,981)\fs69\bord5\shad4}{\c&HFFFFFF&}EN {\c&H3BDAFF&}ESTE {\c&HFFFFFF&}PUEBLO
+Dialogue: 0,0:00:00.52,0:00:00.76,Blue,,0,0,0,,{\an5\pos(349,981)\fs69\bord5\shad4}{\c&HFFFFFF&}EN {\c&HFFFFFF&}ESTE {\c&H3BDAFF&}PUEBLO
+Dialogue: 0,0:00:00.76,0:00:01.06,Blue,,0,0,0,,{\an5\pos(349,981)\fs65\bord5\shad4}{\c&H3BDAFF&}TODOS {\c&HFFFFFF&}LE {\c&HFFFFFF&}TIENEN
+Dialogue: 0,0:00:01.06,0:00:01.24,Blue,,0,0,0,,{\an5\pos(349,981)\fs65\bord5\shad4}{\c&HFFFFFF&}TODOS {\c&H3BDAFF&}LE {\c&HFFFFFF&}TIENEN
+Dialogue: 0,0:00:01.24,0:00:01.40,Blue,,0,0,0,,{\an5\pos(349,981)\fs65\bord5\shad4}{\c&HFFFFFF&}TODOS {\c&HFFFFFF&}LE {\c&H3BDAFF&}TIENEN
+Dialogue: 0,0:00:01.40,0:00:01.72,Blue,,0,0,0,,{\an5\pos(349,981)\fs63\bord5\shad4}{\c&H3BDAFF&}MIEDO {\c&HFFFFFF&}A {\c&HFFFFFF&}MI {\c&HFFFFFF&}MAMÁ
+Dialogue: 0,0:00:01.72,0:00:01.84,Blue,,0,0,0,,{\an5\pos(349,981)\fs63\bord5\shad4}{\c&HFFFFFF&}MIEDO {\c&H3BDAFF&}A {\c&HFFFFFF&}MI {\c&HFFFFFF&}MAMÁ
+Dialogue: 0,0:00:01.84,0:00:01.92,Blue,,0,0,0,,{\an5\pos(349,981)\fs63\bord5\shad4}{\c&HFFFFFF&}MIEDO {\c&HFFFFFF&}A {\c&H3BDAFF&}MI {\c&HFFFFFF&}MAMÁ
+Dialogue: 0,0:00:01.92,0:00:02.51,Blue,,0,0,0,,{\an5\pos(349,981)\fs63\bord5\shad4}{\c&HFFFFFF&}MIEDO {\c&HFFFFFF&}A {\c&HFFFFFF&}MI {\c&H3BDAFF&}MAMÁ
+Dialogue: 0,0:00:02.51,0:00:02.92,Blue,,0,0,0,,{\an5\pos(349,981)\fs63\bord5\shad4}{\c&H3BDAFF&}INCLUIDO {\c&HFFFFFF&}MI {\c&HFFFFFF&}PAPÁ
+Dialogue: 0,0:00:02.92,0:00:03.08,Blue,,0,0,0,,{\an5\pos(349,981)\fs63\bord5\shad4}{\c&HFFFFFF&}INCLUIDO {\c&H3BDAFF&}MI {\c&HFFFFFF&}PAPÁ
+Dialogue: 0,0:00:03.08,0:00:03.50,Blue,,0,0,0,,{\an5\pos(349,981)\fs63\bord5\shad4}{\c&HFFFFFF&}INCLUIDO {\c&HFFFFFF&}MI {\c&H3BDAFF&}PAPÁ
+Dialogue: 0,0:00:03.50,0:00:03.60,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}Y {\c&HFFFFFF&}ESO {\c&HFFFFFF&}QUE
+Dialogue: 0,0:00:03.60,0:00:03.78,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}Y {\c&H3BDAFF&}ESO {\c&HFFFFFF&}QUE
+Dialogue: 0,0:00:03.78,0:00:03.88,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}Y {\c&HFFFFFF&}ESO {\c&H3BDAFF&}QUE
+Dialogue: 0,0:00:03.88,0:00:04.02,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}MI {\c&HFFFFFF&}PAPÁ {\c&HFFFFFF&}ES
+Dialogue: 0,0:00:04.02,0:00:04.24,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}MI {\c&H3BDAFF&}PAPÁ {\c&HFFFFFF&}ES
+Dialogue: 0,0:00:04.24,0:00:04.36,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}MI {\c&HFFFFFF&}PAPÁ {\c&H3BDAFF&}ES
+Dialogue: 0,0:00:04.36,0:00:04.46,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}EL {\c&HFFFFFF&}JEFE
+Dialogue: 0,0:00:04.46,0:00:04.72,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}EL {\c&H3BDAFF&}JEFE
+Dialogue: 0,0:00:04.72,0:00:04.82,Blue,,0,0,0,,{\an5\pos(349,981)\fs81\bord5\shad4}{\c&H3BDAFF&}DE {\c&HFFFFFF&}LA {\c&HFFFFFF&}POLICÍA
+Dialogue: 0,0:00:04.82,0:00:04.90,Blue,,0,0,0,,{\an5\pos(349,981)\fs81\bord5\shad4}{\c&HFFFFFF&}DE {\c&H3BDAFF&}LA {\c&HFFFFFF&}POLICÍA
+Dialogue: 0,0:00:04.90,0:00:05.69,Blue,,0,0,0,,{\an5\pos(349,981)\fs81\bord5\shad4}{\c&HFFFFFF&}DE {\c&HFFFFFF&}LA {\c&H3BDAFF&}POLICÍA
+Dialogue: 0,0:00:05.70,0:00:05.88,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}UNA {\c&HFFFFFF&}VEZ
+Dialogue: 0,0:00:05.88,0:00:06.32,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}UNA {\c&H3BDAFF&}VEZ
+Dialogue: 0,0:00:06.32,0:00:06.46,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}UN {\c&HFFFFFF&}LADRÓN
+Dialogue: 0,0:00:06.46,0:00:06.74,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}UN {\c&H3BDAFF&}LADRÓN
+Dialogue: 0,0:00:06.74,0:00:07.00,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}ENTRÓ {\c&HFFFFFF&}A
+Dialogue: 0,0:00:07.00,0:00:07.08,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}ENTRÓ {\c&H3BDAFF&}A
+Dialogue: 0,0:00:07.08,0:00:07.22,Blue,,0,0,0,,{\an5\pos(349,981)\fs76\bord5\shad4}{\c&H3BDAFF&}NUESTRA {\c&HFFFFFF&}CASA
+Dialogue: 0,0:00:07.22,0:00:08.00,Blue,,0,0,0,,{\an5\pos(349,981)\fs76\bord5\shad4}{\c&HFFFFFF&}NUESTRA {\c&H3BDAFF&}CASA
+Dialogue: 0,0:00:08.00,0:00:08.10,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}MI {\c&HFFFFFF&}MAMÁ
+Dialogue: 0,0:00:08.10,0:00:08.32,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}MI {\c&H3BDAFF&}MAMÁ
+Dialogue: 0,0:00:08.32,0:00:08.44,Blue,,0,0,0,,{\an5\pos(349,981)\fs81\bord5\shad4}{\c&H3BDAFF&}LO {\c&HFFFFFF&}ENCONTRÓ
+Dialogue: 0,0:00:08.44,0:00:08.80,Blue,,0,0,0,,{\an5\pos(349,981)\fs81\bord5\shad4}{\c&HFFFFFF&}LO {\c&H3BDAFF&}ENCONTRÓ
+Dialogue: 0,0:00:08.80,0:00:09.18,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}CAMINANDO
+Dialogue: 0,0:00:09.18,0:00:09.44,Blue,,0,0,0,,{\an5\pos(349,981)\fs77\bord5\shad4}{\c&H3BDAFF&}SOBRE {\c&HFFFFFF&}EL {\c&HFFFFFF&}PISO
+Dialogue: 0,0:00:09.44,0:00:09.58,Blue,,0,0,0,,{\an5\pos(349,981)\fs77\bord5\shad4}{\c&HFFFFFF&}SOBRE {\c&H3BDAFF&}EL {\c&HFFFFFF&}PISO
+Dialogue: 0,0:00:09.58,0:00:09.80,Blue,,0,0,0,,{\an5\pos(349,981)\fs77\bord5\shad4}{\c&HFFFFFF&}SOBRE {\c&HFFFFFF&}EL {\c&H3BDAFF&}PISO
+Dialogue: 0,0:00:09.80,0:00:10.12,Blue,,0,0,0,,{\an5\pos(349,935)\fs62\bord5\shad4}{\c&H3BDAFF&}RECIÉN {\c&HFFFFFF&}TRAPEADO
+Dialogue: 0,0:00:10.12,0:00:10.89,Blue,,0,0,0,,{\an5\pos(349,935)\fs62\bord5\shad4}{\c&HFFFFFF&}RECIÉN {\c&H3BDAFF&}TRAPEADO
+Dialogue: 0,0:00:10.89,0:00:11.00,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}Y {\c&HFFFFFF&}TERMINÓ
+Dialogue: 0,0:00:11.00,0:00:11.42,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}Y {\c&H3BDAFF&}TERMINÓ
+Dialogue: 0,0:00:11.42,0:00:12.02,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}LIMPIANDO
+Dialogue: 0,0:00:12.02,0:00:12.16,Blue,,0,0,0,,{\an5\pos(349,981)\fs79\bord5\shad4}{\c&H3BDAFF&}TODA {\c&HFFFFFF&}LA {\c&HFFFFFF&}CASA
+Dialogue: 0,0:00:12.16,0:00:12.32,Blue,,0,0,0,,{\an5\pos(349,981)\fs79\bord5\shad4}{\c&HFFFFFF&}TODA {\c&H3BDAFF&}LA {\c&HFFFFFF&}CASA
+Dialogue: 0,0:00:12.32,0:00:13.08,Blue,,0,0,0,,{\an5\pos(349,981)\fs79\bord5\shad4}{\c&HFFFFFF&}TODA {\c&HFFFFFF&}LA {\c&H3BDAFF&}CASA
+Dialogue: 0,0:00:13.08,0:00:13.24,Blue,,0,0,0,,{\an5\pos(349,981)\fs73\bord5\shad4}{\c&H3BDAFF&}CUANDO {\c&HFFFFFF&}TENGO
+Dialogue: 0,0:00:13.24,0:00:13.52,Blue,,0,0,0,,{\an5\pos(349,981)\fs73\bord5\shad4}{\c&HFFFFFF&}CUANDO {\c&H3BDAFF&}TENGO
+Dialogue: 0,0:00:13.52,0:00:13.82,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}MALAS
+Dialogue: 0,0:00:13.82,0:00:14.61,Blue,,0,0,0,,{\an5\pos(349,981)\fs71\bord5\shad4}{\c&H3BDAFF&}CALIFICACIONES
+Dialogue: 0,0:00:14.72,0:00:14.80,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}MI {\c&HFFFFFF&}PAPÁ
+Dialogue: 0,0:00:14.80,0:00:15.28,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}MI {\c&H3BDAFF&}PAPÁ
+Dialogue: 0,0:00:15.28,0:00:15.44,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}ME {\c&HFFFFFF&}AYUDA
+Dialogue: 0,0:00:15.44,0:00:15.64,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}ME {\c&H3BDAFF&}AYUDA
+Dialogue: 0,0:00:15.64,0:00:15.78,Blue,,0,0,0,,{\an5\pos(349,981)\fs70\bord5\shad4}{\c&H3BDAFF&}A {\c&HFFFFFF&}ESCONDERLAS
+Dialogue: 0,0:00:15.78,0:00:16.57,Blue,,0,0,0,,{\an5\pos(349,981)\fs70\bord5\shad4}{\c&HFFFFFF&}A {\c&H3BDAFF&}ESCONDERLAS
+Dialogue: 0,0:00:16.69,0:00:16.84,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}PORQUE {\c&HFFFFFF&}SABE
+Dialogue: 0,0:00:16.84,0:00:17.14,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}PORQUE {\c&H3BDAFF&}SABE
+Dialogue: 0,0:00:17.14,0:00:17.28,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}QUE {\c&HFFFFFF&}TAMBIÉN
+Dialogue: 0,0:00:17.28,0:00:17.58,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}QUE {\c&H3BDAFF&}TAMBIÉN
+Dialogue: 0,0:00:17.58,0:00:17.70,Blue,,0,0,0,,{\an5\pos(349,981)\fs71\bord5\shad4}{\c&H3BDAFF&}LE {\c&HFFFFFF&}VAN {\c&HFFFFFF&}A {\c&HFFFFFF&}PEGAR
+Dialogue: 0,0:00:17.70,0:00:17.80,Blue,,0,0,0,,{\an5\pos(349,981)\fs71\bord5\shad4}{\c&HFFFFFF&}LE {\c&H3BDAFF&}VAN {\c&HFFFFFF&}A {\c&HFFFFFF&}PEGAR
+Dialogue: 0,0:00:17.80,0:00:17.88,Blue,,0,0,0,,{\an5\pos(349,981)\fs71\bord5\shad4}{\c&HFFFFFF&}LE {\c&HFFFFFF&}VAN {\c&H3BDAFF&}A {\c&HFFFFFF&}PEGAR
+Dialogue: 0,0:00:17.88,0:00:18.02,Blue,,0,0,0,,{\an5\pos(349,981)\fs71\bord5\shad4}{\c&HFFFFFF&}LE {\c&HFFFFFF&}VAN {\c&HFFFFFF&}A {\c&H3BDAFF&}PEGAR
+Dialogue: 0,0:00:18.02,0:00:18.20,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}UN {\c&HFFFFFF&}GRITO
+Dialogue: 0,0:00:18.20,0:00:18.42,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}UN {\c&H3BDAFF&}GRITO
+Dialogue: 0,0:00:18.42,0:00:18.52,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}A {\c&HFFFFFF&}ÉL
+Dialogue: 0,0:00:18.52,0:00:19.18,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}A {\c&H3BDAFF&}ÉL
+Dialogue: 0,0:00:19.18,0:00:19.24,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}PERO {\c&HFFFFFF&}AYER
+Dialogue: 0,0:00:19.24,0:00:19.52,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}PERO {\c&H3BDAFF&}AYER
+Dialogue: 0,0:00:19.52,0:00:20.10,Blue,,0,0,0,,{\an5\pos(349,981)\fs72\bord5\shad4}{\c&H3BDAFF&}DESCUBRÍ {\c&HFFFFFF&}ALGO
+Dialogue: 0,0:00:20.10,0:00:20.38,Blue,,0,0,0,,{\an5\pos(349,981)\fs72\bord5\shad4}{\c&HFFFFFF&}DESCUBRÍ {\c&H3BDAFF&}ALGO
+Dialogue: 0,0:00:20.38,0:00:20.58,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}QUE {\c&HFFFFFF&}JAMÁS
+Dialogue: 0,0:00:20.58,0:00:20.92,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}QUE {\c&H3BDAFF&}JAMÁS
+Dialogue: 0,0:00:20.92,0:00:21.70,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}IMAGINÉ
+Dialogue: 0,0:00:21.70,0:00:22.06,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}EXISTE
+Dialogue: 0,0:00:22.06,0:00:22.20,Blue,,0,0,0,,{\an5\pos(349,981)\fs80\bord5\shad4}{\c&H3BDAFF&}UNA {\c&HFFFFFF&}PERSONA
+Dialogue: 0,0:00:22.20,0:00:22.54,Blue,,0,0,0,,{\an5\pos(349,981)\fs80\bord5\shad4}{\c&HFFFFFF&}UNA {\c&H3BDAFF&}PERSONA
+Dialogue: 0,0:00:22.54,0:00:22.72,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}A {\c&HFFFFFF&}LA {\c&HFFFFFF&}QUE
+Dialogue: 0,0:00:22.72,0:00:22.74,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}A {\c&H3BDAFF&}LA {\c&HFFFFFF&}QUE
+Dialogue: 0,0:00:22.74,0:00:22.86,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}A {\c&HFFFFFF&}LA {\c&H3BDAFF&}QUE
+Dialogue: 0,0:00:22.86,0:00:23.14,Blue,,0,0,0,,{\an5\pos(349,981)\fs62\bord5\shad4}{\c&H3BDAFF&}INCLUSO {\c&HFFFFFF&}MI {\c&HFFFFFF&}MAMÁ
+Dialogue: 0,0:00:23.14,0:00:23.36,Blue,,0,0,0,,{\an5\pos(349,981)\fs62\bord5\shad4}{\c&HFFFFFF&}INCLUSO {\c&H3BDAFF&}MI {\c&HFFFFFF&}MAMÁ
+Dialogue: 0,0:00:23.36,0:00:23.54,Blue,,0,0,0,,{\an5\pos(349,981)\fs62\bord5\shad4}{\c&HFFFFFF&}INCLUSO {\c&HFFFFFF&}MI {\c&H3BDAFF&}MAMÁ
+Dialogue: 0,0:00:23.54,0:00:23.66,Blue,,0,0,0,,{\an5\pos(349,981)\fs73\bord5\shad4}{\c&H3BDAFF&}LE {\c&HFFFFFF&}TIENE {\c&HFFFFFF&}MIEDO
+Dialogue: 0,0:00:23.66,0:00:23.82,Blue,,0,0,0,,{\an5\pos(349,981)\fs73\bord5\shad4}{\c&HFFFFFF&}LE {\c&H3BDAFF&}TIENE {\c&HFFFFFF&}MIEDO
+Dialogue: 0,0:00:23.82,0:00:24.54,Blue,,0,0,0,,{\an5\pos(349,981)\fs73\bord5\shad4}{\c&HFFFFFF&}LE {\c&HFFFFFF&}TIENE {\c&H3BDAFF&}MIEDO
+Dialogue: 0,0:00:24.54,0:00:24.96,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}ESTÁBAMOS
+Dialogue: 0,0:00:24.96,0:00:25.46,Blue,,0,0,0,,{\an5\pos(349,981)\fs81\bord5\shad4}{\c&H3BDAFF&}ALMORZANDO
+Dialogue: 0,0:00:25.46,0:00:25.68,Blue,,0,0,0,,{\an5\pos(349,981)\fs65\bord5\shad4}{\c&H3BDAFF&}CUANDO {\c&HFFFFFF&}ALGUIEN
+Dialogue: 0,0:00:25.68,0:00:25.96,Blue,,0,0,0,,{\an5\pos(349,981)\fs65\bord5\shad4}{\c&HFFFFFF&}CUANDO {\c&H3BDAFF&}ALGUIEN
+Dialogue: 0,0:00:25.96,0:00:26.36,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}GOLPEÓ
+Dialogue: 0,0:00:26.36,0:00:26.46,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}LA {\c&HFFFFFF&}PUERTA
+Dialogue: 0,0:00:26.46,0:00:26.66,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}LA {\c&H3BDAFF&}PUERTA
+Dialogue: 0,0:00:26.66,0:00:26.86,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}Y {\c&HFFFFFF&}GRITÓ…
+Dialogue: 0,0:00:26.86,0:00:27.28,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}Y {\c&H3BDAFF&}GRITÓ…
+Dialogue: 0,0:00:27.57,0:00:27.92,Blue,,0,0,0,,{\an5\pos(352,946)\fs88\bord6\shad5\fscx85\fscy85\t(0,85,\fscx100\fscy100)}{\c&H3BDAFF&}¡MARÍA
+Dialogue: 0,0:00:27.92,0:00:28.12,Blue,,0,0,0,,{\an5\pos(352,946)\fs88\bord6\shad5\fscx85\fscy85\t(0,85,\fscx100\fscy100)}{\c&H3BDAFF&}DEL {\c&HFFFFFF&}CARMEN!
+Dialogue: 0,0:00:28.12,0:00:28.87,Blue,,0,0,0,,{\an5\pos(352,946)\fs88\bord6\shad5\fscx85\fscy85\t(0,85,\fscx100\fscy100)}{\c&HFFFFFF&}DEL {\c&H3BDAFF&}CARMEN!
+Dialogue: 0,0:00:29.03,0:00:29.20,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}MI {\c&HFFFFFF&}MAMÁ
+Dialogue: 0,0:00:29.20,0:00:29.50,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}MI {\c&H3BDAFF&}MAMÁ
+Dialogue: 0,0:00:29.50,0:00:29.56,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}SE {\c&HFFFFFF&}LEVANTÓ
+Dialogue: 0,0:00:29.56,0:00:29.90,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}SE {\c&H3BDAFF&}LEVANTÓ
+Dialogue: 0,0:00:29.90,0:00:30.69,Blue,,0,0,0,,{\an5\pos(349,981)\fs65\bord5\shad4}{\c&H3BDAFF&}INMEDIATAMENTE
+Dialogue: 0,0:00:30.76,0:00:31.12,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}ESCONDIÓ
+Dialogue: 0,0:00:31.12,0:00:31.20,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}EL {\c&HFFFFFF&}CELULAR
+Dialogue: 0,0:00:31.20,0:00:31.52,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}EL {\c&H3BDAFF&}CELULAR
+Dialogue: 0,0:00:31.52,0:00:31.70,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}Y {\c&HFFFFFF&}EMPEZÓ
+Dialogue: 0,0:00:31.70,0:00:32.00,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}Y {\c&H3BDAFF&}EMPEZÓ
+Dialogue: 0,0:00:32.00,0:00:32.06,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}A {\c&HFFFFFF&}LAVAR
+Dialogue: 0,0:00:32.06,0:00:32.20,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}A {\c&H3BDAFF&}LAVAR
+Dialogue: 0,0:00:32.20,0:00:32.34,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}LOS {\c&HFFFFFF&}PLATOS
+Dialogue: 0,0:00:32.34,0:00:33.13,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}LOS {\c&H3BDAFF&}PLATOS
+Dialogue: 0,0:00:33.14,0:00:33.32,Blue,,0,0,0,,{\an5\pos(349,981)\fs75\bord5\shad4}{\c&H3BDAFF&}ERA {\c&HFFFFFF&}MI {\c&HFFFFFF&}ABUELA
+Dialogue: 0,0:00:33.32,0:00:33.46,Blue,,0,0,0,,{\an5\pos(349,981)\fs75\bord5\shad4}{\c&HFFFFFF&}ERA {\c&H3BDAFF&}MI {\c&HFFFFFF&}ABUELA
+Dialogue: 0,0:00:33.46,0:00:34.25,Blue,,0,0,0,,{\an5\pos(349,981)\fs75\bord5\shad4}{\c&HFFFFFF&}ERA {\c&HFFFFFF&}MI {\c&H3BDAFF&}ABUELA
+Dialogue: 0,0:00:34.36,0:00:34.44,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}Y {\c&HFFFFFF&}MI {\c&HFFFFFF&}PAPÁ
+Dialogue: 0,0:00:34.44,0:00:34.54,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}Y {\c&H3BDAFF&}MI {\c&HFFFFFF&}PAPÁ
+Dialogue: 0,0:00:34.54,0:00:34.82,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&HFFFFFF&}Y {\c&HFFFFFF&}MI {\c&H3BDAFF&}PAPÁ
+Dialogue: 0,0:00:34.82,0:00:35.26,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}APROVECHÓ
+Dialogue: 0,0:00:35.26,0:00:35.40,Blue,,0,0,0,,{\an5\pos(349,981)\fs71\bord5\shad4}{\c&H3BDAFF&}PARA {\c&HFFFFFF&}CONTARLE
+Dialogue: 0,0:00:35.40,0:00:35.88,Blue,,0,0,0,,{\an5\pos(349,981)\fs71\bord5\shad4}{\c&HFFFFFF&}PARA {\c&H3BDAFF&}CONTARLE
+Dialogue: 0,0:00:35.88,0:00:36.67,Blue,,0,0,0,,{\an5\pos(349,981)\fs82\bord5\shad4}{\c&H3BDAFF&}TODO

@@ -4,6 +4,8 @@ Cada entrega incluye el MP4 final en el Google Drive del creador y el respaldo d
 
 ![Portada del canal](marca/PC.jpg)
 
+[Mamá y la abuela · Blue de bloques](mama/) · [Short](mama/Mama_Abuela.mp4) · [Capturas](mama/Planos.jpg) · [Portada](mama/Portada.jpg)
+
 [Estudio reutilizable Blue V3](estudio_v3/) · [Prueba de luces](estudio_v3/Luces.jpg) · [500 km/h V2](velocidad/carrera/) · [Ver vídeo](velocidad/carrera/Blue500_V2.mp4)
 
 [Blue V3 · En este pueblo todos trabajan menos yo](colchon/) · [Short](colchon/Blue_Colchones_V2.mp4) · [Capturas](colchon/Capturas_V2.jpg)
