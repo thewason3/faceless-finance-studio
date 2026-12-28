@@ -1,3 +1,4 @@
+import {act} from './face.js'
 import * as T from 'three'
 import {loadMikoReal} from '../velocidad/references/MikoReal.js'
 import {glove} from '../velocidad/gloves.js'
@@ -62,15 +63,15 @@ window.sample=t=>{
  let cycle=(x+14)/1.20,angle=cycle*6.283185
  let shrug=P(1.96,.72)+P(14.82,1.01)+P(17.42,.66)+P(23.04,.77)+P(30.36,1.22)
  let sleep=e(35.4,36.42),tray=e(17.99,18.28)-e(19.63,20.09),load=e(20.3,20.8)-e(22.36,22.89)
- let wave=P(11.55,1.13)+P(24.85,1.13)+P(32.96,1.13)+P(37.64,.78)
+ let wave=P(11.98,.72)+P(24.85,1.13)+P(32.96,1.13)+P(37.64,.78)
  let shock=P(19.76,.52)+P(22.83,.84)+P(28.43,.95)+P(35.62,.59)
  let mood=shock>.27?'surprised':(t>28.9&&t<31.1||t>20.4&&t<22.7)?'grit':t<15||t>32?'smirk':'cocky'
  b.Root.position.add(V(.03*S(angle)*w,-.052-.022*C(2*angle)*w-.052*shock,.016*S(2*angle)*w))
  b.pelvis.rotateY(.112*C(angle)*w)
  b.spine_02.rotateX(.045+.041*S(t*4)*(1-sleep)+.21*load-.16*shock-.09*sleep)
- b.head.rotateY(.15*S(t*4)-.46*w+.38*P(2.56,.62)-.35*P(27.86,1.55)+.39*P(30.48,.74))
- b.head.rotateX(.061*C(7*t)*(1-sleep)+.19*load-.2*shock+.12*P(27.91,.72))
- b.head.rotateZ(.21*shrug+.11*S(t*3)+.19*sleep)
+ b.head.rotateY(.045*S(t*3)-.42*w*e(11.68,12.92)+.38*P(2.56,.62)-.35*P(27.86,1.55)+.39*P(30.48,.74))
+ b.head.rotateX(.027*C(5*t)*(1-sleep)+.14*load-.09*shock+.12*P(27.91,.72))
+ b.head.rotateZ(.13*shrug+.035*S(t*2)+.19*sleep)
  g.updateMatrixWorld(true)
  for(let [i,s] of ['r','l'].entries()){
  let pos=k=>b[k+'_'+s].getWorldPosition(new T.Vector3())
@@ -80,11 +81,11 @@ window.sample=t=>{
  let swing=-C(angle-i*Math.PI)*w,lift=i?0:wave,H=i?0:tray
  let up=b['upperarm_'+s],lo=b['lowerarm_'+s],hand=b['hand_'+s]
  aim(up,lo,pos('upperarm').add(V(d*(.18+.76*shrug+.83*lift+.3*shock+.95*H),-.99+.77*lift+.26*shrug,.49*swing-.16+.3*shock+.45*load+.56*H+.09*S(t))))
- aim(lo,hand,pos('lowerarm').add(V(d*(.07+.13*shrug-.46*load)+.25*S(19*t)*lift,-.94+1.99*lift+1.38*shrug+.91*shock+.37*H+.61*load+.11*S(6*t),.36+.47*swing+.45*shock+.55*shrug+.7*load+.62*H)))
+ aim(lo,hand,pos('lowerarm').add(V(d*(.07+.13*shrug-.46*load)+.14*S(13*t)*lift,-.94+1.99*lift+1.38*shrug+.91*shock+.37*H+.61*load+.11*S(6*t),.36+.47*swing+.45*shock+.55*shrug+.7*load+.62*H)))
  g.updateMatrixWorld(true)
  h[i].update(pos('lowerarm'),pos('hand'),(.49-.37*lift),.21*S(t*7))
  }
- m.setExpression({mood,blink:Math.max(P(t%2.43,0.115),P((t%2.43)-2.43,.115),sleep),blush:.62*shrug,mouthOpen:mouth*(1-sleep)+.24*shock,lookX:.54*S(3*t),lookY:.38*load})
+ act(m.faceCanvas.canvas.getContext('2d'),t,motion,shock,shrug,load,sleep)
  small.getContext('2d').clearRect(0,0,256,256)
  small.getContext('2d').drawImage(m.faceCanvas.canvas,0,0,256,256)
  let arr=[]

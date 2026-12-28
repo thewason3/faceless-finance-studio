@@ -61,6 +61,8 @@ t=time(.58);put(36.31,.088*osc(t,194+96*np.sin(39*t)*np.exp(-3*t))*np.exp(-6*t))
 swish(36.69,.7,.017)
 for i in range(4):chime(37.99+i*.102,1984,.044,.28)
 t=time(.54);put(39.94,(.049*osc(t,125-42*t)+.016*noise(t,240,940))*np.sin(t*np.pi/.54)**2*(.6+.4*osc(t,23)))
+swish(10.30,.61,.022,-.25);swish(11.89,.65,.016,.25)
+chime(10.41,1244,.056,.58,-.21);chime(10.61,932,.041,.59,.21)
 v=np.pad(voice,(0,len(a)-len(voice)))
 mix=.92*v[:,None]+a+tune*.77
 mix=np.tanh(mix*1.14)*.945

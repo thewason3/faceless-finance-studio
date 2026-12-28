@@ -4,7 +4,7 @@ Cada entrega incluye el MP4 final en el Google Drive del creador y el respaldo d
 
 ![Portada del canal](marca/PC.jpg)
 
-[Blue V3 · En este pueblo todos trabajan menos yo](colchon/) · [Short](colchon/Blue_Colchones.mp4) · [Capturas](colchon/Capturas.jpg)
+[Blue V3 · En este pueblo todos trabajan menos yo](colchon/) · [Short](colchon/Blue_Colchones_V2.mp4) · [Capturas](colchon/Capturas_V2.jpg)
 
 [Blue V3 en el mercado · prueba EEVEE de 5 segundos](paseo/) · [MP4](paseo/Blue_Paseo.mp4) · [Fotogramas](paseo/Paseo.jpg)
 
