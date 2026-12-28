@@ -1,5 +1,7 @@
 # BLUE-MOTIONS | Cómo producimos los cortos
 
+Cada entrega incluye el MP4 final en el Google Drive del creador y el respaldo de producción en GitHub. [Procedimiento de entrega](../.agents/skills/blue-motions/references/entrega.md).
+
 ![Portada del canal](marca/PC.jpg)
 
 [Miko · prueba de vestuario Blue](miko/) · [Comparación](miko/comparativa.jpg) · [GLB](miko/Blue_Miko.glb) · [Visor y modelo](miko/Blue_Miko_Studio.zip)

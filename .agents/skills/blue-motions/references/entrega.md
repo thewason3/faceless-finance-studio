@@ -1,5 +1,11 @@
 # Verificar, archivar y publicar
 
+## Google Drive del creador
+
+El creador ha pedido que subamos siempre cada vídeo terminado a su Google Drive. Al entregar un Short o un largo, subir el MP4 final verificado sin pedir otra confirmación. Usar la carpeta privada indicada por el creador o, en su ausencia, Mi unidad. Mantener los permisos privados y conservar el respaldo en GitHub.
+
+Comprobar si ya existe una copia idéntica para evitar duplicados. Conservar las versiones anteriores. Verificar el archivo remoto por nombre, tamaño y, si está disponible, suma de comprobación. Entregar el enlace de Drive. Si falta acceso o falla la carga, indicar qué vídeo queda pendiente y facilitar el enlace de descarga disponible.
+
 ## Control previo
 
 - Abrir el MP4 final y observar los primeros cuatro segundos con sonido y en silencio. Revisar un fotograma entero en móvil y los planos de contacto a resolución original. Confirmar que la escena se lee antes de la explicación.

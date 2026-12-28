@@ -1,5 +1,7 @@
 # Producciones de BLUE-MOTIONS
 
+El creador autoriza y solicita subir siempre cada MP4 final verificado a su Google Drive, además de archivarlo en GitHub. Aplicar el procedimiento de [entrega](../.agents/skills/blue-motions/references/entrega.md).
+
 Para los trabajos del canal, consulta README.md y conserva las versiones anteriores. El creador quiere archivar cada producción en este repositorio junto con sus fuentes, guion, narración autorizada, música, efectos reproducibles, montaje, planos, instrucciones y ficha editorial. Actualiza el índice del estudio y verifica el render y la subida cuando esté autorizada. Distingue pruebas de episodios terminados. No afirmes que una etiqueta es tendencia sin fuente actual, fecha y mercado. No guardes credenciales, entornos virtuales ni archivos temporales.
 
 ## Regla creativa permanente del canal
