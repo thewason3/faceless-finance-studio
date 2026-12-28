@@ -1,0 +1,6 @@
+cache/
+motion.json
+mezcla.wav
+escena.mp4
+*.tmp
+__pycache__/
