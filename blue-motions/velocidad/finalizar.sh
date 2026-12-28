@@ -1,0 +1,7 @@
+set -eo pipefail
+for v in intro:7 take0:402 take216:53 take402:147 take549:421 take970:544 take817:80;do
+ test "$(ffprobe -v error -select_streams v -show_entries stream=nb_frames -of default=nw=1:nk=1 "${v%:*}.mp4")" = "${v#*:}"
+done
+ffmpeg -v error -y -i intro.mp4 -i take0.mp4 -i take216.mp4 -i take402.mp4 -i take549.mp4 -i take970.mp4 -i take817.mp4 -i mix.wav -filter_complex "[1:v]split=2[one][two];[one]trim=start_frame=7:end_frame=216,setpts=PTS-STARTPTS[a];[two]trim=start_frame=269,setpts=PTS-STARTPTS[b];[4:v]split=2[aa][bb];[aa]trim=end_frame=268,setpts=PTS-STARTPTS[first];[bb]trim=start_frame=348,setpts=PTS-STARTPTS[last];[0:v][a][2:v][b][3:v][first][6:v][last][5:v]concat=n=9:v=1:a=0,settb=1/30,setpts=N,scale=in_range=full:out_range=tv,format=yuv420p,ass=titulos.ass,eq=saturation=1.09:contrast=1.03[v]" -map "[v]" -map 7:a -r 30 -threads 4 -c:v libx264 -preset veryfast -crf 16 -color_range tv -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart Blue500.mp4
+python ../../.agents/skills/blue-motions/scripts/verificar.py Blue500.mp4 Blue500.srt 1514/30 --fps 30 --size 720x1280
+ffmpeg -v error -y -i Blue500.mp4 -vf "select='eq(n,0)+eq(n,8)+eq(n,33)+eq(n,133)+eq(n,236)+eq(n,313)+eq(n,366)+eq(n,534)+eq(n,570)+eq(n,647)+eq(n,696)+eq(n,778)+eq(n,813)+eq(n,878)+eq(n,933)+eq(n,1007)+eq(n,1056)+eq(n,1141)+eq(n,1246)+eq(n,1284)+eq(n,1371)+eq(n,1421)+eq(n,1465)+eq(n,1504)',scale=270:480,tile=6x4" -frames:v 1 -q:v 2 planos.jpg

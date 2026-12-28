@@ -12,6 +12,7 @@ Aquí se conservan las escenas 3D, la música, los efectos, el montaje y los arc
 
 | Producción | Ver / descargar | Fuentes | Planos |
 | --- | --- | --- | --- |
+| Blue V3 · 500 km/h | [50,47 s · 720 × 1280](../videos/Blue500.mp4) | [Producción](velocidad/) · [Portada](velocidad/portada.jpg) · [SRT](velocidad/Blue500.srt) | [Planos](velocidad/planos.jpg) |
 | Blue y la princesa Aria · Película | [11:47 · 16:9 en partes](https://github.com/thewason3/faceless-finance-studio/tree/archivo-aria-01) · [Móvil](../videos/Blue_y_Aria_movil.mp4) | [Producción](aria/) · [Portada](aria/portada.jpg) · [SRT](aria/Aria.srt) | [Planos](aria/planos.jpg) |
 | Blue y la princesa | [38,6 s · Full HD](../videos/Blue_Ogro.mp4) · [Móvil](../videos/Blue_Ogro_movil.mp4) | [Producción](ogro/) · [Portada](ogro/portada.jpg) · [Desarrollo horizontal](ogro/largo.md) | [Planos](ogro/planos.jpg) |
 | Fútbol Shaolin · Capítulo 1 | [56,7 s · Full HD](../videos/Blue_Shaolin.mp4) · [Móvil](../videos/Blue_Shaolin_movil.mp4) | [Producción](shaolin/) · [Portada](shaolin/portada.jpg) | [Planos](shaolin/planos.jpg) |
@@ -94,6 +95,7 @@ Abrir en plena acción con una imagen que plantee una pregunta concreta. La prim
 Conservamos al protagonista de gorra roja y las herramientas. Diseñamos desde cero la localización, la acción principal, la puesta en escena y la música de cada corto. Cambiar solo el color, los textos o la voz de una secuencia anterior incumple esta regla del canal.
 
 | Historia | Mundo y paleta | Movimiento que cuenta la historia |
+| 500 km/h | Avenida coral y turquesa, cocina, mar, aeropuerto y pista de atletismo | Cámara fija, cruce cenital de 139 m en un segundo y remate con bastón |
 | Blue y Aria · Película | Taller, poblado, puente, torre, precipicio y posada | El salto inicial se completa con la llegada de Bruno. La silla reparada resuelve el romance. |
 | --- | --- | --- |
 | Blue y la princesa | Patio ámbar, bosque de hongos, puente de lava y torre de vitrales | La silla oculta el corte. La cámara gira con el caballo para descubrir la persecución. |
