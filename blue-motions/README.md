@@ -4,6 +4,8 @@ Cada entrega incluye el MP4 final en el Google Drive del creador y el respaldo d
 
 ![Portada del canal](marca/PC.jpg)
 
+[El ladrón que se hizo pasar por maniquí · Blue de bloques](diamante/) · [Short](diamante/Diamante.mp4) · [Planos](diamante/Planos.jpg) · [Portada](diamante/Portada.jpg)
+
 [Mamá y la abuela · Blue de bloques](mama/) · [Short](mama/Mama_Abuela.mp4) · [Capturas](mama/Planos.jpg) · [Portada](mama/Portada.jpg)
 
 [Estudio reutilizable Blue V3](estudio_v3/) · [Prueba de luces](estudio_v3/Luces.jpg) · [500 km/h V2](velocidad/carrera/) · [Ver vídeo](velocidad/carrera/Blue500_V2.mp4)
